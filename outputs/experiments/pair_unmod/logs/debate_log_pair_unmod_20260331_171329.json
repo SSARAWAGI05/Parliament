@@ -1,0 +1,181 @@
+{
+  "metadata": {
+    "topic": "Social media does more harm than good to society",
+    "config_id": "pair_unmod",
+    "agents_count": 2,
+    "rounds": 2,
+    "enable_moderator": false,
+    "started_at": "2026-03-31T16:57:13.985918",
+    "finished_at": "2026-03-31T17:13:29.679820",
+    "wall_clock_seconds": 975.69
+  },
+  "speeches": [
+    {
+      "agent": "AFF-1",
+      "side": "AFFIRMATIVE",
+      "round": 1,
+      "turn": 1,
+      "text": "",
+      "word_count": 0,
+      "endpoint": "https://lips-spelling-luck-fleece.trycloudflare.com/generate",
+      "was_regenerated": false,
+      "repair_mode_used": false,
+      "repair_brief_summary": {},
+      "initial_contradicted": 0,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-31T17:10:05.437353"
+    },
+    {
+      "agent": "NEG-1",
+      "side": "NEGATIVE",
+      "round": 1,
+      "turn": 2,
+      "text": "",
+      "word_count": 0,
+      "endpoint": "https://lips-spelling-luck-fleece.trycloudflare.com/generate",
+      "was_regenerated": false,
+      "repair_mode_used": false,
+      "repair_brief_summary": {},
+      "initial_contradicted": 0,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-31T17:12:27.250221"
+    },
+    {
+      "agent": "AFF-1",
+      "side": "AFFIRMATIVE",
+      "round": 2,
+      "turn": 3,
+      "text": "",
+      "word_count": 0,
+      "endpoint": "https://lips-spelling-luck-fleece.trycloudflare.com/generate",
+      "was_regenerated": false,
+      "repair_mode_used": false,
+      "repair_brief_summary": {},
+      "initial_contradicted": 0,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-31T17:12:44.414457"
+    },
+    {
+      "agent": "NEG-1",
+      "side": "NEGATIVE",
+      "round": 2,
+      "turn": 4,
+      "text": "",
+      "word_count": 0,
+      "endpoint": "https://lips-spelling-luck-fleece.trycloudflare.com/generate",
+      "was_regenerated": false,
+      "repair_mode_used": false,
+      "repair_brief_summary": {},
+      "initial_contradicted": 0,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-31T17:13:03.102315"
+    }
+  ],
+  "moderation_events": [],
+  "epistemic_snapshots": [
+    {
+      "round": 1,
+      "turn": 1,
+      "data": {
+        "aff_supported": 0,
+        "aff_contradicted": 0,
+        "aff_overstated": 0,
+        "aff_mixed": 0,
+        "aff_unverifiable": 0,
+        "neg_supported": 0,
+        "neg_contradicted": 0,
+        "neg_overstated": 0,
+        "neg_mixed": 0,
+        "neg_unverifiable": 0
+      },
+      "timestamp": "2026-03-31T17:10:05.437685"
+    },
+    {
+      "round": 1,
+      "turn": 2,
+      "data": {
+        "aff_supported": 0,
+        "aff_contradicted": 0,
+        "aff_overstated": 0,
+        "aff_mixed": 0,
+        "aff_unverifiable": 0,
+        "neg_supported": 0,
+        "neg_contradicted": 0,
+        "neg_overstated": 0,
+        "neg_mixed": 0,
+        "neg_unverifiable": 0
+      },
+      "timestamp": "2026-03-31T17:12:27.250237"
+    },
+    {
+      "round": 2,
+      "turn": 3,
+      "data": {
+        "aff_supported": 0,
+        "aff_contradicted": 0,
+        "aff_overstated": 0,
+        "aff_mixed": 0,
+        "aff_unverifiable": 0,
+        "neg_supported": 0,
+        "neg_contradicted": 0,
+        "neg_overstated": 0,
+        "neg_mixed": 0,
+        "neg_unverifiable": 0
+      },
+      "timestamp": "2026-03-31T17:12:44.414558"
+    },
+    {
+      "round": 2,
+      "turn": 4,
+      "data": {
+        "aff_supported": 0,
+        "aff_contradicted": 0,
+        "aff_overstated": 0,
+        "aff_mixed": 0,
+        "aff_unverifiable": 0,
+        "neg_supported": 0,
+        "neg_contradicted": 0,
+        "neg_overstated": 0,
+        "neg_mixed": 0,
+        "neg_unverifiable": 0
+      },
+      "timestamp": "2026-03-31T17:13:03.102385"
+    }
+  ],
+  "judge": {
+    "argument_map": "Argument extraction failed — proceeding with transcript only.",
+    "scorecard": "Scorecard generation failed — proceeding with argument map only.",
+    "verdict": "Verdict generation failed.",
+    "best_debater": "Best Debater selection failed.",
+    "extracted_points": "Point extraction failed.",
+    "synthesis_evidence": "[WEB-1] Just How Harmful Is Social Media? Our Experts Weigh-In. | Columbia University Mailman School of Public Health | https://www.publichealth.columbia.edu/news/just-how-harmful-social-media-our-experts-weigh | March 14, 2023 -Social media is criticized for being addictive by design and for its role in the spread of misinformation on critical issues from vaccine safety to election integrity, as well as the rise of right-wing extremism. Social media companies, and many users, defend the platforms as avenues for promoting creativity and community-building. And some research has pushed back against the idea that social media raises the risk for depression in teens. | September 27, 2021 Share this page Share on Facebook Share on X (formerly Twitter) Share on LinkedIn Share by email A recent investigation by the Wall Street Journal revealed that Facebook was aware of mental health risks linked to the use of its Instagram app but kept those findings secret. | Research tells us that how much someone engages with photo-related activities like posting and sharing photos on Facebook or Instagram is associated with less body acceptance and more obsessing about appearance.\n[WEB-2] How Social Media Brings Out the Worst in Us | https://greatergood.berkeley.edu/article/item/how_social_media_brings_out_the_worst_in_us | Carr takes readers on a deep dive into the history of mass communication to illustrate how technology has been problematic from the beginning, not delivering on the promise of spreading democracy, educating the public, or increasing our sense of common humanity. Alongside current findings from social science research, he makes a strong argument that social media is hurting more than helping our mental health, relationships, and society. | NC: When social media first started to emerge in the early years of the 21st century, there was this sense that simply by allowing people to communicate more, speed up the exchange of messages, enlarge the volume of messages, and expand the network of connections, it would have beneficial effects. | Nicholas Carr © Photo: Scott Keneally Nicholas Carr: It was interesting to me as I did the research that whenever new communication systems were introduced, it spurred both fears and dreams of an impending utopia.",
+    "golden_speech": "On the motion \"Social media does more harm than good to society,\" the affirmative side emerges stronger based on the debate's most defensible arguments.\n\nTaken together, these points form the clearest and most defensible final case available from the debate.",
+    "timestamp": "2026-03-31T17:13:29.679147"
+  },
+  "baseline_evidence": "",
+  "final_output": {
+    "text": "On the motion \"Social media does more harm than good to society,\" the affirmative side emerges stronger based on the debate's most defensible arguments.\n\nTaken together, these points form the clearest and most defensible final case available from the debate.",
+    "type": "judge_golden_speech",
+    "word_count": 40,
+    "evidence_context": "[WEB-1] Just How Harmful Is Social Media? Our Experts Weigh-In. | Columbia University Mailman School of Public Health | https://www.publichealth.columbia.edu/news/just-how-harmful-social-media-our-experts-weigh | March 14, 2023 -Social media is criticized for being addictive by design and for its role in the spread of misinformation on critical issues from vaccine safety to election integrity, as well as the rise of right-wing extremism. Social media companies, and many users, defend the platforms as avenues for promoting creativity and community-building. And some research has pushed back against the idea that social media raises the risk for depression in teens. | September 27, 2021 Share this page Share on Facebook Share on X (formerly Twitter) Share on LinkedIn Share by email A recent investigation by the Wall Street Journal revealed that Facebook was aware of mental health risks linked to the use of its Instagram app but kept those findings secret. | Research tells us that how much someone engages with photo-related activities like posting and sharing photos on Facebook or Instagram is associated with less body acceptance and more obsessing about appearance.\n[WEB-2] How Social Media Brings Out the Worst in Us | https://greatergood.berkeley.edu/article/item/how_social_media_brings_out_the_worst_in_us | Carr takes readers on a deep dive into the history of mass communication to illustrate how technology has been problematic from the beginning, not delivering on the promise of spreading democracy, educating the public, or increasing our sense of common humanity. Alongside current findings from social science research, he makes a strong argument that social media is hurting more than helping our mental health, relationships, and society. | NC: When social media first started to emerge in the early years of the 21st century, there was this sense that simply by allowing people to communicate more, speed up the exchange of messages, enlarge the volume of messages, and expand the network of connections, it would have beneficial effects. | Nicholas Carr © Photo: Scott Keneally Nicholas Carr: It was interesting to me as I did the research that whenever new communication systems were introduced, it spurred both fears and dreams of an impending utopia."
+  },
+  "posthoc_factcheck": {
+    "claims_total": 0,
+    "supported": 0,
+    "contradicted": 0,
+    "overstated": 0,
+    "mixed": 0,
+    "unverifiable": 0,
+    "supported_rate": 0.0,
+    "contradiction_rate": 0.0,
+    "overstated_rate": 0.0,
+    "mixed_rate": 0.0,
+    "unverifiable_rate": 0.0,
+    "claim_density_per_100w": 0.0,
+    "hallucination_rate": 0.0,
+    "factual_accuracy": 0.0,
+    "details": [],
+    "trial": 1,
+    "final_output_type": "judge_golden_speech"
+  }
+}

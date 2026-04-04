@@ -1,0 +1,65 @@
+{
+  "metadata": {
+    "topic": "Social media does more harm than good to society",
+    "config_id": "zero_shot",
+    "agents_count": 0,
+    "rounds": 0,
+    "enable_moderator": false,
+    "started_at": "2026-03-25T19:40:21.899052",
+    "finished_at": "2026-03-25T19:41:27.516673",
+    "wall_clock_seconds": 65.62
+  },
+  "speeches": [
+    {
+      "agent": "SINGLE_AGENT",
+      "side": "NEUTRAL",
+      "round": 1,
+      "turn": 1,
+      "text": "Ladies and gentlemen,\n\nToday, I stand before you to argue that social media does more harms than goods to our society. This notion may seem counterintuitive, especially considering the numerous benefits social media has brought about, such as connecting people across the globe and providing a platform for self-expression. However, as we delve deeper into the issue, it becomes apparent that the negative consequences of social media far outweigh its advantages.\n\nFirstly, social media has been shown to have a profound impact on our mental health. According to [WEB-4], the addictive nature social media platforms have led to severe impacts on individuals' health and society. Moreover, [PAPER-2]'s study on multitask learning for recognising stress and depression highlights how social media can be used to detect these conditions, but also perpetuate them. It is crucial that we acknowledge the role social media plays in exacerbating mental health issues rather than simply dismissing it as a harmless platform.\n\nSecondly, social medial has contributed significantly to the spread of misinformation and disinformation. As [WEB-1]'s article on societal impact stories suggests, the AB2408 Bill, which aims to regulate social media, acknowledges the harms caused by social media. Furthermore, [PAPER-1]'S study on topic shifts as a proxy for assessing politicisation in social media demonstrates how social media platforms facilitate the spread of biased and misleading information. This has severe consequences for our ability to make informed decisions and engage in constructive discussions.\n\nThirdly, social medi has altered the way we interact with each other, often leading to decreased empathy and increased aggression. [WEB-3]'s article highlights how social medial can be used for both positive and negative purposes, including soliciting feedback on government policies and expressing anger or frustration. However, it is essential to recognise that the latter has become increasingly prevalent, contributing to a culture of toxicity and divisiveness.\n\nFinally, some may argue that social medial has enabled businesses and governments to reach a wider audience and gather feedback. While this is true, it is crucial to consider the unintended consequences of this phenomenon. As [WIKIPEDIA]'s definition of social media marketingsuggests, companies can use social media analytics to track the success of their campaigns, but this also means they can manipulate public opinion and exploit users' personal data.\n\nIn conclusion, while social media has undoubtedly brought about some benefits, its negative impacts cannot be ignored. We must acknowledge the role it plays in perpetuating mental health issues, spreading misinformation, altering our interactions, and enabling exploitation. Rather than blindly embracing social media, we must take a step back and critically evaluate its effects on our society. By doing so, we can work towards creating a healthier, more informed, and more empathetic world – one that is less reliant on the fleeting attention-grabbing nature of social media. Thank you.",
+      "word_count": 462,
+      "endpoint": "https://emmalynn-nonvituperative-milania.ngrok-free.dev/generate",
+      "was_regenerated": false,
+      "repair_mode_used": false,
+      "repair_brief_summary": {},
+      "initial_contradicted": 0,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-25T19:41:27.516506"
+    }
+  ],
+  "moderation_events": [],
+  "epistemic_snapshots": [],
+  "judge": null,
+  "final_output": {
+    "text": "Ladies and gentlemen,\n\nToday, I stand before you to argue that social media does more harms than goods to our society. This notion may seem counterintuitive, especially considering the numerous benefits social media has brought about, such as connecting people across the globe and providing a platform for self-expression. However, as we delve deeper into the issue, it becomes apparent that the negative consequences of social media far outweigh its advantages.\n\nFirstly, social media has been shown to have a profound impact on our mental health. According to [WEB-4], the addictive nature social media platforms have led to severe impacts on individuals' health and society. Moreover, [PAPER-2]'s study on multitask learning for recognising stress and depression highlights how social media can be used to detect these conditions, but also perpetuate them. It is crucial that we acknowledge the role social media plays in exacerbating mental health issues rather than simply dismissing it as a harmless platform.\n\nSecondly, social medial has contributed significantly to the spread of misinformation and disinformation. As [WEB-1]'s article on societal impact stories suggests, the AB2408 Bill, which aims to regulate social media, acknowledges the harms caused by social media. Furthermore, [PAPER-1]'S study on topic shifts as a proxy for assessing politicisation in social media demonstrates how social media platforms facilitate the spread of biased and misleading information. This has severe consequences for our ability to make informed decisions and engage in constructive discussions.\n\nThirdly, social medi has altered the way we interact with each other, often leading to decreased empathy and increased aggression. [WEB-3]'s article highlights how social medial can be used for both positive and negative purposes, including soliciting feedback on government policies and expressing anger or frustration. However, it is essential to recognise that the latter has become increasingly prevalent, contributing to a culture of toxicity and divisiveness.\n\nFinally, some may argue that social medial has enabled businesses and governments to reach a wider audience and gather feedback. While this is true, it is crucial to consider the unintended consequences of this phenomenon. As [WIKIPEDIA]'s definition of social media marketingsuggests, companies can use social media analytics to track the success of their campaigns, but this also means they can manipulate public opinion and exploit users' personal data.\n\nIn conclusion, while social media has undoubtedly brought about some benefits, its negative impacts cannot be ignored. We must acknowledge the role it plays in perpetuating mental health issues, spreading misinformation, altering our interactions, and enabling exploitation. Rather than blindly embracing social media, we must take a step back and critically evaluate its effects on our society. By doing so, we can work towards creating a healthier, more informed, and more empathetic world – one that is less reliant on the fleeting attention-grabbing nature of social media. Thank you.",
+    "type": "zero_shot_speech",
+    "word_count": 462
+  },
+  "posthoc_factcheck": {
+    "claims_total": 2,
+    "supported": 0,
+    "contradicted": 2,
+    "mixed": 0,
+    "unverifiable": 0,
+    "supported_rate": 0.0,
+    "contradiction_rate": 1.0,
+    "mixed_rate": 0.0,
+    "unverifiable_rate": 0.0,
+    "claim_density_per_100w": 0.43,
+    "hallucination_rate": 1.0,
+    "factual_accuracy": 0.0,
+    "details": [
+      {
+        "claim": "The AB2408 bill regulates harmful aspects of social media usage (source not provided).",
+        "verdict": "CONTRADICTED",
+        "confidence": 0.78
+      },
+      {
+        "claim": "Feedback mechanisms exist within social media regarding policy changes; however, there exists an increase in hostile communication online (source not provided).",
+        "verdict": "CONTRADICTED",
+        "confidence": 0.66
+      }
+    ],
+    "trial": 2,
+    "final_output_type": "zero_shot_speech"
+  }
+}

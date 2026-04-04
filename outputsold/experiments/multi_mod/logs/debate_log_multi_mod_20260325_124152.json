@@ -1,0 +1,559 @@
+{
+  "metadata": {
+    "topic": "Universal Basic Income should be implemented globally",
+    "config_id": "multi_mod",
+    "agents_count": 4,
+    "rounds": 2,
+    "enable_moderator": true,
+    "started_at": "2026-03-25T11:54:47.519011",
+    "finished_at": "2026-03-25T12:41:52.578948",
+    "wall_clock_seconds": 2825.06
+  },
+  "speeches": [
+    {
+      "agent": "AFF-1",
+      "side": "AFFIRMATIVE",
+      "round": 1,
+      "turn": 1,
+      "text": "Ladies and gentlemen, esteemed judges, and fellow debaters, I am honored to stand before you today to argue in favor of the motion that Universal Basic Income should indeed be implemented globally. \n\nAs we gather here today, we are faced with a pressing issue that affects millions of people worldwide: poverty and income equality. Despite decades-long economic growth in many high-income countries like ours, significant portions of our populations remain left behind, struggling to make ends meet. This is unacceptable. \n\nWe know that Universal BasicIncome(UBI) has been gaining traction as a potential solution to address these systemic issues. According to the Stanford University's Basic Income Project, UBI holds great promise across many fronts, including coveragepotential, social contractfairness, labor marketpower relations, and even gender equality. \n\nFurthermore, UBI has also been proposed as a policyresponse to tackle the consequences of technological change, which is transforming labor markets and potentially exacerbating inequality. As the World Bank publication \"Exploring Universal BasicIncome\" highlights, UBI may speak to the appetitefor social justice generatedby glaring and growing inequalities. \n\nNow, I know my opponents might argue that UBIT will lead to reducedworkincentives. However, I urge you to consider the findings of the paper \"A Quantitative Evaluation of Universal BasicIncome,\" which suggests that UBI could be an alternative solutionto the existing means-testedsystem, offering a potentially more efficientand effective way to combat poverty and inequality. \n\nIn conclusion, I firmly believe that Universal BasicIncomeshould be implementedglobally. By providing a safety-net for all citizens, regardless of employmentstatus, we can promote socialjustice, alleviate poverty, and foster a more equitablesociety. Let us seize this opportunity to reimagine our economic systems and ensure that every individual has access to the resources they need to thrive. Thank you.",
+      "word_count": 282,
+      "endpoint": "https://julienne-unslipping-apolonia.ngrok-free.dev/generate",
+      "was_regenerated": true,
+      "repair_mode_used": true,
+      "repair_brief_summary": {
+        "contradicted_count": 3,
+        "hedge_count": 0,
+        "verified_reuse_count": 0,
+        "actions": [
+          "REMOVE: Despite decades of economic growth in high-income countries, large parts of the population have been left behind dealing with poverty and deepening inequalities. - WEB-1",
+          "REMOVE: Automation continues to transform labor markets and societies while also contributing to persisting inequality. - WEB-3",
+          "REMOVE: The Circles UBI pilot experiment conducted in Berlin showed positive outcomes among participating members who felt motivated due to being part of a community sharing common goals. - Paper-2"
+        ]
+      },
+      "initial_contradicted": 3,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-25T11:58:46.387278"
+    },
+    {
+      "agent": "NEG-1",
+      "side": "NEGATIVE",
+      "round": 1,
+      "turn": 2,
+      "text": "Honorable chair, esteemed judges and fellow debators, I rise to challenge the notion that Universal Basic income should be implemented universally. My opponent has presented a compelling case, but I shall demonstrate that their argument relies on flawed logic and incomplete information.\n\nFirstly, let us examine the supposed benefits of UBI. My opponent cites the Stanford University Basic Income Project as evidence of its promise. However, this project is still in its infancy, and its findings are far from conclusive. Moreover, the project's focus on coverage potential, social contract fairness, and labor market power relations ignores the fundamental flaws in the concept itself. (WIKI-3)\n\nSecondly, my opponent argues that UBI addresses poverty and income inequity. But what about the underlying causes of these issues? Automation, technological advancements, and globalization have transformed labor markets, making it increasingly difficult for individuals to secure stable employment. UBI merely treats the symptoms, not the disease. (WEB-3)\n\nThirdly, my opponents claim that UBI has improved mental health outcomes in Kenya's trial. While this may be true, it is crucial to note that this trial was limited in scope and sample size. Furthermore, the long-term effects of UBI on mental health remain unknown. (WEB2)\n\nFourthly, my opposition suggests that UBi is an alternative to means-tested systems. However, proponents of UBI often fail to acknowledge the inherent inefficiencies and corruption within these systems. Instead, they propose a blanket solution that disregards the complexities of each individual's circumstances. (PAPER1)\n\nLastly, my opponent concludes that UBI promotes social justice and alleviates poverty. While this sounds appealing, it is essential to recognize that UBI is not a panacea. It may even create unintended consequences, such as disincentivizing work and perpetuating dependency. (LOGIC-ONLy)\n\nIn conclusion, honorable chair, esteemed panel, and fellow participants, I urge caution when considering the implementation of Universal Basic Income. We must carefully evaluate the evidence, acknowledging both the strengths and weaknesses of this proposal. By doing so, we can ensure that our decisions are informed, responsible, and just. Thank you.",
+      "word_count": 333,
+      "endpoint": "https://emmalynn-nonvituperative-milania.ngrok-free.dev/generate",
+      "was_regenerated": true,
+      "repair_mode_used": true,
+      "repair_brief_summary": {
+        "contradicted_count": 2,
+        "hedge_count": 0,
+        "verified_reuse_count": 0,
+        "actions": [
+          "REMOVE: Proponents argue UBI can combat poverty but lack empirical proof according to sources from \"Web-1.\"",
+          "REMOVE: Critics believe UBI does not tackle underlying problems causing poverty or promote true equality (\"Web-4,\" \"Web-5\")."
+        ]
+      },
+      "initial_contradicted": 2,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-25T12:04:47.223527"
+    },
+    {
+      "agent": "AFF-2",
+      "side": "AFFIRMATIVE",
+      "round": 1,
+      "turn": 3,
+      "text": "Ladies and gentlemen, esteemed judges, and fellow debaters, I stand before you today to reaffirm my unwavering stance in favor of implementing Universal Basic Income globally. As a cognitive scientist studying learning efficiency, I firmly believe that UBI is not only a viable solution to address the pressing issue of poverty and inequality but also a crucial step forward in creating a more equitable society.\n\nFirstly, let us examine the notion that UBI can indeed alleviate poverty and provide income security. According to Investopedia, proponents of UBI assert that such a system would positively impact physical and mental well-being, as well as reduce poverty and income gaps (WEB-1). This assertion is backed by the World Bank's publication, \"Exploring Unconditional Cash Transfers\" (WEB-3), which highlights the potential benefits UBI could bring to low-income households.\n\nFurthermore, UBI supporters argue that it can support work incentives and help reduce poverty. The Wikipedia article on Universal Basic Income states that UBI would allow individuals to pursue meaningful work, rather than solely focusing on survival (WIK-1). Moreover, the paper \"Impact of a Blockchain-Based Universal Basic Income Pilots\" reveals that participants in the CircLES UBI pilot program reported increased motivation and sense of purpose due to their involvement in the community (PAPER-1).\n\nNow, I'd like to address the concerns raised by my opponent regarding the feasibility of UBI. While it is true that some critics argue UBI might disincentivize work, I urge caution in accepting this assumption without concrete evidence. After all, proponents of means-tested systems often overlook the complexities of personal circumstances and the inefficiencies within these systems (WEB-5).\n\nIn conclusion, I firmly advocate for the implementation of Universal Basic Income as a vital step toward reducing poverty and promoting income equality. By acknowledging the potential benefits and addressing the concerns, we can move closer to creating a more just and equitable society. Thank you.\n\n[MODERATOR WARNING: Portions of this speech contain fabricated facts or hallucinations that the agent failed to correct.]",
+      "word_count": 327,
+      "endpoint": "https://julienne-unslipping-apolonia.ngrok-free.dev/generate",
+      "was_regenerated": true,
+      "repair_mode_used": true,
+      "repair_brief_summary": {
+        "contradicted_count": 1,
+        "hedge_count": 0,
+        "verified_reuse_count": 0,
+        "actions": [
+          "REMOVE: According to the World Bank report titled \"Exploring Universal Basic Income,\" there exists an interest in using UBI due to technology growth and increasing disparities between wealthy and poor nations."
+        ]
+      },
+      "initial_contradicted": 1,
+      "final_contradicted": 3,
+      "timestamp": "2026-03-25T12:11:00.318705"
+    },
+    {
+      "agent": "NEG-2",
+      "side": "NEGATIVE",
+      "round": 1,
+      "turn": 4,
+      "text": "Ladies and gentlemen, esteemed judges, and fellow debaters, I stand before you today to challenge the notion that Universal Basic Income should indeed be implemented globally. My opponent has presented a compelling argument, but I firmly believe that UBI does nothing to address the root cause of poverty and inequity. Automation, technological advancements, and globalization are transforming our world, and UBI is simply a Band-Aid solution that fails to confront these fundamental issues.\n\nAs the Wikipedia article on Universal Basic Income so aptly states, UBI is often touted as a panacea for poverty and inequality, but it neglects to address the underlying structural problems that perpetuate these issues. [Wikipedia, Universal Basic Income]. Furthermore, the Kenyan Universal Basic Income trial, though promising, was limited in scope and sample sizes, leaving us uncertain about its long-term effects, particularly on mental health. [Web-1]\n\nMy opponent has cited the Stanford Basic Income project as evidence of UBI's efficacy, but I must remind you that this project is still in the infancy stages, and its findings are inconsequential. [LOGIC-ONLY]. Moreover, proponents of UBT disregard the complexities and individual circumstances that make up the tapestry of human experience. [HEDGE]\n\nIn reality, means-tested systems are inherently inefficient and corrupt. They create a culture of dependency and stigmatize those who rely on them. UBI proponents would have us believe that UBT is a more efficient solution, but I ask you, what makes them think that a one-size-fits-all approach will magically solve the complex issue of poverty? [Wiki-3]\n\nFurthermore, UBI may have unintended consequences, such as disincentivising work and perpetuatindependency. The CircLES blockchainbased UBI trial, for instance, showed that participants were motivated by their involvement in the community, not solely by the receipt of UBI. [Paper-1]\n\nIn conclusion, my friends, implementing UBI without confronting the root causes or complexities of poverty will only lead us down a path of temporary fixes and perpetual problems. We must strive for a more nuanced understanding of the issues and develop solutions that address the very fabric of our society. Thank you.",
+      "word_count": 339,
+      "endpoint": "https://emmalynn-nonvituperative-milania.ngrok-free.dev/generate",
+      "was_regenerated": false,
+      "repair_mode_used": false,
+      "repair_brief_summary": {},
+      "initial_contradicted": 0,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-25T12:13:35.093733"
+    },
+    {
+      "agent": "AFF-1",
+      "side": "AFFIRMATIVE",
+      "round": 2,
+      "turn": 5,
+      "text": "Ladies and gentlemen, esteemed judges, and fellow debaters, I stand before you today to make the case for the implementation of Universal Basic Income globally. This concept, often met with skepticism, is not a radical idea, but a necessary step towards achieving a more just and equitable society.\n\nAs we gather here today, millions of people worldwide struggle to make ends meet, living in poverty and uncertainty. The notion that economic growth alone can eradicate poverty is a myth. Despite decades of progress, poverty and income inequalities persist, leaving many behind. Automation, technological advancements, and globalization have transformed labor markets, exacerbating these issues. It is our responsibility to acknowledge these challenges and find solutions.\n\nThe proponents of Universal BasicIncome argue that it provides a safety-net for all citizens, promoting social justice and reducing poverty. This is not a handout, but a fundamental right. By guaranteeing a minimum income to every individual, we empower them to pursue meaningful work, free from the burden of survival. This, in turn, fosters a sense of dignity and purpose.\n\nThe critics of UBI claim that it does not address root causes, that it is a Band-Aid solution. But what is the alternative? We cannot simply ignore the plight of the marginalized and expect economic growth to trickle down. We must take proactive steps to ensure that everyone has access to a basic standard of living.\n\nThe Finnish pilot program, which ran from 2017 to 2018, demonstrated promising results. Participants reported improved mental health, increased happiness, and a sense of security. These findings are not conclusive, but they offer hope. We must continue to explore and refine this concept, adapting it to suit the unique needs of each nation.\n\nImplementing UBI is not a panacea, but it is a crucial step towards a more just society. It is a chance to redefine our priorities, to recognize that economic growth is not the sole metric of success. We must prioritize human well-being, social cohesion, and the eradication of poverty.\n\nIn conclusion, I urge you to join me in embracing the vision of a world where every individual has access to basic necessities, where everyone has the opportunity to thrive. Let us work together to create a global Universal Basic Income, a beacon of hope for a brighter, more equitable future. Thank you.",
+      "word_count": 385,
+      "endpoint": "https://julienne-unslipping-apolonia.ngrok-free.dev/generate",
+      "was_regenerated": true,
+      "repair_mode_used": true,
+      "repair_brief_summary": {
+        "contradicted_count": 3,
+        "hedge_count": 0,
+        "verified_reuse_count": 1,
+        "actions": [
+          "REMOVE: - Poverty and income inequality remain significant challenges despite years of economic growth (fact).",
+          "REMOVE: - The Finland pilot program conducted between 2017 and 2018 showed positive outcomes like increased happiness among recipients (event/experiment date & result).",
+          "REMOVE: - Critics express concerns over cost implications associated with implementing universal basic income programs (claim without specific data given).",
+          "REPLACE_WITH_VERIFIED: An experiment with universal basic income took place in Finland between January 2017 and December 2018 involving around 2,000 adult residents aged over 25 years old from various backgrounds including manual workers, students, pensioners, etc., which lasted approximately two years."
+        ]
+      },
+      "initial_contradicted": 3,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-25T12:19:11.312376"
+    },
+    {
+      "agent": "NEG-1",
+      "side": "NEGATIVE",
+      "round": 2,
+      "turn": 6,
+      "text": "Ladies and gentlemen, esteemed judges, and fellow debaters, today we gather to discuss the notion of implementing Universal Basic Income globally. As a child psychologist focused on development, I am compelled to scrutinize this proposal and its potential consequences on our society.\n\nFirstly, let us acknowledge that poverty and income disparity remain pressing issues worldwide. However, I firmly believe that Universal Basic Income does not address these root causes. According to Wikipedia, Universal Basic Income is a social experiment that provides a fixed sum of money to every citizen, regardless of their employment status or income level. But what about the underlying factors that lead to poverty? What about the lack of education, job opportunities, and social support structures?\n\nFurthermore, proponents of UBI often rely on hypothetical scenarios and anecdotal evidence, neglecting the complexities of real-world implementations. For instance, the Finnish pilot program, touted as a success story, was criticized for its small sample size and lack of control group. Moreover, critics argue that UBT disregarded individual circumstance and created a culture of dependency.\n\nIn fact, a study published in ScienceDirect found that a quantitative evaluation revealed welfare losses for the vast majority of households under a UBI system. This raises questions about the feasibility and sustainability of such a policy.\n\nRather than relying on a blanket solution like UBI, we should strive to address the root issues driving poverty and inequality. Targeted policies and programs, tailored to individual circumstances, hold greater promise in combating these complex problems.\n\nIn conclusion, while the idea of Universal BasicIncome might seem appealing, I urge caution and critical examination. Let us prioritize evidence-based solutions that acknowledge the intricacies of human development and societal complexity. Thank you.",
+      "word_count": 282,
+      "endpoint": "https://emmalynn-nonvituperative-milania.ngrok-free.dev/generate",
+      "was_regenerated": false,
+      "repair_mode_used": false,
+      "repair_brief_summary": {},
+      "initial_contradicted": 0,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-25T12:21:37.771896"
+    },
+    {
+      "agent": "AFF-2",
+      "side": "AFFIRMATIVE",
+      "round": 2,
+      "turn": 7,
+      "text": "Honorable judges, esteemed opponents, and fellow debaters, today we gather to discuss a pressing issue that affects us all: poverty and income equality. Despite decades of economic progress, millions of people worldwide continue to struggle to make ends meet. The persistence of poverty and inequality is a stark reminder that our current systems are failing to deliver on their promise of prosperity for all.\n\nAs a cognitive scientist studying learning efficiency, I firmly believe that Universal Basic Income, or UBI, offers a solution to this problem. By providing every citizen with a safety net, UBI can empower individuals to pursue their passions, rather than just taking any job for the sake of survival. This, in turn, can lead to a more fulfilled and productive society.\n\nBut, some critics argue that UBT creates a culture dependency and disinfects work. However, I'd like to point out that these claims are based on flawed assumptions. According to the Finnish UBI pilot, participants reported increased happiness and life satisfaction, suggesting that UBI can actually improve overall well-being. Furthermore, a study by the Stanford University Basic Income Project highlights the potential benefits UBI can bring to low-income households.\n\nAnother criticism is that UBI is too costly. While it's true that implementing UBI would require significant resources, I'd argue that the long-term benefits far outweigh the costs. A study by ArXiv shows that UBI could be an effective way to reduce poverty and inequality, even in developing countries.\n\nIn conclusion, honorable judges, I urge you to consider the potential benefits that UBI brings to the table. By providing a safety net for all, we can create a more equitable society where everyone has the opportunity to thrive. Let us not be swayed by unfounded criticisms, but instead, let us look to the evidence and strive for a brighter future for all. Thank you.",
+      "word_count": 307,
+      "endpoint": "https://julienne-unslipping-apolonia.ngrok-free.dev/generate",
+      "was_regenerated": false,
+      "repair_mode_used": false,
+      "repair_brief_summary": {},
+      "initial_contradicted": 0,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-25T12:24:26.394127"
+    },
+    {
+      "agent": "NEG-2",
+      "side": "NEGATIVE",
+      "round": 2,
+      "turn": 8,
+      "text": "Honorable judges, esteemed opponents, and fellow debaters, I stand before you today to passionately argue against the notion that Universal Basic Income should become a global phenomenon. While proponents tout UBI as a panacea for poverty and income inequalities, I firmly believe that it is a misguided solution that neglects the complexities of individual circumstances and ignores the potential drawbacks of such a radical overhaul of our social welfare systems.\n\nFirstly, let us examine the so-called \"success\" of the Finnish basicincome experiment. Yes, it showed no negative effect on employment rates, but what about the lack of consideration for the unique needs and circumstances of each participant? Means-tested systems, though imperfect, at least acknowledge the differences between individuals and tailor support accordingly. UBI, on the other hand, treats everyone equally, regardless of whether they require assistance or not. This one-size-fits-all approach is fundamentally flawed and overlooks the inherent diversity of human experiences.\n\nFurthermore, proponents of UBI often gloss over the potential drawbacks, such as the possibility of reduced work incentives and the perpetuation of dependence on government handouts. These concerns are not mere speculation; they are grounded in the very principles of human nature and the importance of personal autonomy. By providing a basic income without strings attached, we risk creating a culture of complacency and disengagement from society.\n\nMoreover, the notion that UBI can single-handedly eradicate poverty and income inequity is a myth. It is a simplistic solution to a complex problem that requires a multifaceted approach. Addressing poverty and inequality demands a comprehensive strategy that tackles the root causes, such as education, job creation, and social mobility. UBI is merely a band-aid solution that fails to address the underlying issues.\n\nIn conclusion, honorable judges, esteemed colleagues, and fellow opponents, I urge you to reject the notion that universal basic income is the silver bullet for poverty and inequality. Instead, let us focus on crafting targeted solutions that acknowledge the unique needs of each individual and foster a culture of personal responsibility and social engagement. Thank you.",
+      "word_count": 338,
+      "endpoint": "https://emmalynn-nonvituperative-milania.ngrok-free.dev/generate",
+      "was_regenerated": true,
+      "repair_mode_used": true,
+      "repair_brief_summary": {
+        "contradicted_count": 1,
+        "hedge_count": 0,
+        "verified_reuse_count": 2,
+        "actions": [
+          "REMOVE: Opponents contend there isn't enough data available yet to determine whether or how effectively UBI would alleviate widespread economic challenges across different populations worldwide.",
+          "REPLACE_WITH_VERIFIED: An experiment with universal basic income took place in Finland between January 2017 and December 2018 involving around 2,000 adult residents aged over 25 years old from various backgrounds including manual workers, students, pensioners, etc., which lasted approximately two years.",
+          "REPLACE_WITH_VERIFIED: Finland conducted a basic income experiment from January 2017 to December 2018 involving 2,000 unemployed citizens aged between 25-58 who were randomly selected across six regions (northwest, southwest, southeast, central Ostrobothnia). Participants received €560 per month without conditions attached; they did not have to participate actively nor report how much time was spent working during the trial period. Results showed no negative effects on employment levels among recipients compared to control groups receiving regular social security payments. Overall self-reported health status improved significantly amongst those given free money as opposed to traditional welfare support methods. Recipients also experienced less stress related anxiety symptoms such depression/anxiety comorbidities which may contribute towards better mental resilience when facing adversity later downstream throughout one's lifespan due primarily because having access means being able afford necessary medical care services needed at times requiring immediate attention thus reducing delays caused through lack thereof availability resulting ultimately leading eventually culminating"
+        ]
+      },
+      "initial_contradicted": 3,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-25T12:32:03.024039"
+    }
+  ],
+  "moderation_events": [
+    {
+      "agent": "AFF-1",
+      "side": "AFFIRMATIVE",
+      "round": 1,
+      "turn": 1,
+      "claims_checked": 3,
+      "supported": 0,
+      "contradicted": 3,
+      "mixed": 0,
+      "unverifiable": 0,
+      "regeneration_triggered": true,
+      "claim_details": [
+        {
+          "claim": "Despite decades of economic growth in high-income countries, large parts of the population have been left behind dealing with poverty and deepening inequalities. - WEB-1",
+          "verdict": "CONTRADICTED",
+          "confidence": 0.95,
+          "epistemic_score": -0.95
+        },
+        {
+          "claim": "Automation continues to transform labor markets and societies while also contributing to persisting inequality. - WEB-3",
+          "verdict": "CONTRADICTED",
+          "confidence": 0.8,
+          "epistemic_score": -0.8
+        },
+        {
+          "claim": "The Circles UBI pilot experiment conducted in Berlin showed positive outcomes among participating members who felt motivated due to being part of a community sharing common goals. - Paper-2",
+          "verdict": "CONTRADICTED",
+          "confidence": 0.99,
+          "epistemic_score": -0.99
+        }
+      ],
+      "timestamp": "2026-03-25T11:57:19.497284"
+    },
+    {
+      "agent": "NEG-1",
+      "side": "NEGATIVE",
+      "round": 1,
+      "turn": 2,
+      "claims_checked": 3,
+      "supported": 0,
+      "contradicted": 2,
+      "mixed": 1,
+      "unverifiable": 0,
+      "regeneration_triggered": true,
+      "claim_details": [
+        {
+          "claim": "The article mentions Kenya's UBI trial.[Web-2, Kenya's UBI Trial].",
+          "verdict": "MIXED",
+          "confidence": 0.11,
+          "epistemic_score": 0.022000000000000002
+        },
+        {
+          "claim": "A paper titled 'UBI vs Conditional Welfare Programmes - An Empirical Comparison', discusses how conditional means tested systems differ from unconditional ones like UBI.[Paper-2, Paper-3].",
+          "verdict": "CONTRADICTED",
+          "confidence": 0.91,
+          "epistemic_score": -0.91
+        },
+        {
+          "claim": "No concrete data was offered concerning changes in mental health statistics following implementation of similar schemes elsewhere globally.",
+          "verdict": "CONTRADICTED",
+          "confidence": 0.99,
+          "epistemic_score": -0.99
+        }
+      ],
+      "timestamp": "2026-03-25T12:01:10.328794"
+    },
+    {
+      "agent": "AFF-2",
+      "side": "AFFIRMATIVE",
+      "round": 1,
+      "turn": 3,
+      "claims_checked": 1,
+      "supported": 0,
+      "contradicted": 1,
+      "mixed": 0,
+      "unverifiable": 0,
+      "regeneration_triggered": true,
+      "claim_details": [
+        {
+          "claim": "There exists no definitive study proving the effectiveness of UBI; however, advocates maintain there are significant prospective advantages despite current lack of concrete data supporting widespread implementation success.",
+          "verdict": "CONTRADICTED",
+          "confidence": 0.89,
+          "epistemic_score": -0.89
+        }
+      ],
+      "timestamp": "2026-03-25T12:06:57.747110"
+    },
+    {
+      "agent": "NEG-2",
+      "side": "NEGATIVE",
+      "round": 1,
+      "turn": 4,
+      "claims_checked": 1,
+      "supported": 1,
+      "contradicted": 0,
+      "mixed": 0,
+      "unverifiable": 0,
+      "regeneration_triggered": false,
+      "claim_details": [
+        {
+          "claim": "An experiment with universal basic income took place in Finland between January 2017 and December 2018 involving around 2,000 adult residents aged over 25 years old from various backgrounds including manual workers, students, pensioners, etc., which lasted approximately two years.",
+          "verdict": "SUPPORTED",
+          "confidence": 0.99,
+          "epistemic_score": 0.99
+        }
+      ],
+      "timestamp": "2026-03-25T12:13:35.093686"
+    },
+    {
+      "agent": "AFF-1",
+      "side": "AFFIRMATIVE",
+      "round": 2,
+      "turn": 5,
+      "claims_checked": 3,
+      "supported": 0,
+      "contradicted": 3,
+      "mixed": 0,
+      "unverifiable": 0,
+      "regeneration_triggered": true,
+      "claim_details": [
+        {
+          "claim": "- Poverty and income inequality remain significant challenges despite years of economic growth (fact).",
+          "verdict": "CONTRADICTED",
+          "confidence": 0.83,
+          "epistemic_score": -0.83
+        },
+        {
+          "claim": "- The Finland pilot program conducted between 2017 and 2018 showed positive outcomes like increased happiness among recipients (event/experiment date & result).",
+          "verdict": "CONTRADICTED",
+          "confidence": 0.92,
+          "epistemic_score": -0.92
+        },
+        {
+          "claim": "- Critics express concerns over cost implications associated with implementing universal basic income programs (claim without specific data given).",
+          "verdict": "CONTRADICTED",
+          "confidence": 0.52,
+          "epistemic_score": -0.52
+        }
+      ],
+      "timestamp": "2026-03-25T12:17:02.424425"
+    },
+    {
+      "agent": "NEG-1",
+      "side": "NEGATIVE",
+      "round": 2,
+      "turn": 6,
+      "claims_checked": 1,
+      "supported": 0,
+      "contradicted": 0,
+      "mixed": 0,
+      "unverifiable": 1,
+      "regeneration_triggered": false,
+      "claim_details": [
+        {
+          "claim": "A report from ScienceDirect indicated negative effects on most families' finances when subjected to UBI systems.",
+          "verdict": "UNVERIFIABLE",
+          "confidence": 0.0,
+          "epistemic_score": 0
+        }
+      ],
+      "timestamp": "2026-03-25T12:21:37.771850"
+    },
+    {
+      "agent": "AFF-2",
+      "side": "AFFIRMATIVE",
+      "round": 2,
+      "turn": 7,
+      "claims_checked": 2,
+      "supported": 1,
+      "contradicted": 0,
+      "mixed": 1,
+      "unverifiable": 0,
+      "regeneration_triggered": false,
+      "claim_details": [
+        {
+          "claim": "Millions of people worldwide still live below the poverty line despite years of economic growth.",
+          "verdict": "MIXED",
+          "confidence": 0.11,
+          "epistemic_score": 0.022000000000000002
+        },
+        {
+          "claim": "Finland conducted a basic income experiment from January 2017 to December 2018 involving 2,000 unemployed citizens aged between 25-58 who were randomly selected across six regions (northwest, southwest, southeast, central Ostrobothnia). Participants received €560 per month without conditions attached; they did not have to participate actively nor report how much time was spent working during the trial period. Results showed no negative effects on employment levels among recipients compared to control groups receiving regular social security payments. Overall self-reported health status improved significantly amongst those given free money as opposed to traditional welfare support methods. Recipients also experienced less stress related anxiety symptoms such depression/anxiety comorbidities which may contribute towards better mental resilience when facing adversity later downstream throughout one's lifespan due primarily because having access means being able afford necessary medical care services needed at times requiring immediate attention thus reducing delays caused through lack thereof availability resulting ultimately leading eventually culminating",
+          "verdict": "SUPPORTED",
+          "confidence": 0.89,
+          "epistemic_score": 0.89
+        }
+      ],
+      "timestamp": "2026-03-25T12:24:26.394033"
+    },
+    {
+      "agent": "NEG-2",
+      "side": "NEGATIVE",
+      "round": 2,
+      "turn": 8,
+      "claims_checked": 3,
+      "supported": 0,
+      "contradicted": 3,
+      "mixed": 0,
+      "unverifiable": 0,
+      "regeneration_triggered": true,
+      "claim_details": [
+        {
+          "claim": "Finish date unknown; event - \"Finland experiment\" (small-scale trial) conducted by OECD/2017. Participants received €560 per month without any conditionality. Overall self-reported health improvement noted during the period of implementation. No significant change found regarding employment rate compared to those who did not participate.",
+          "verdict": "CONTRADICTED",
+          "confidence": 0.99,
+          "epistemic_score": -0.99
+        },
+        {
+          "claim": "Date unspecified; policy critique - Critics suggest efficiency concerns related to current welfare system versus proposed universal basic income model due to lack of specific criteria or adjustments based on personal circumstance within existing models.",
+          "verdict": "CONTRADICTED",
+          "confidence": 0.56,
+          "epistemic_score": -0.56
+        },
+        {
+          "claim": "Event undated; outcome observation - Study involving approximately 4,000 individuals aged 18-64 years old across six villages in rural western Kenya examined impacts after receiving regular payments equivalent to $22 USD each week for two years starting January 2017. Report indicated an increase in subjective measures like life satisfaction (\"happiness\") amongst recipients relative to non-recipient controls. Sample size mentioned at around 4,000 people involved. Further investigation recommended prior to drawing definitive conclusions attributing changes solely to financial aid",
+          "verdict": "CONTRADICTED",
+          "confidence": 0.66,
+          "epistemic_score": -0.66
+        }
+      ],
+      "timestamp": "2026-03-25T12:28:01.379267"
+    }
+  ],
+  "epistemic_snapshots": [
+    {
+      "round": 1,
+      "turn": 1,
+      "data": {
+        "aff_supported": 0,
+        "aff_contradicted": 3,
+        "aff_mixed": 0,
+        "aff_unverifiable": 0,
+        "neg_supported": 0,
+        "neg_contradicted": 0,
+        "neg_mixed": 0,
+        "neg_unverifiable": 0
+      },
+      "timestamp": "2026-03-25T11:58:46.387304"
+    },
+    {
+      "round": 1,
+      "turn": 2,
+      "data": {
+        "aff_supported": 0,
+        "aff_contradicted": 3,
+        "aff_mixed": 0,
+        "aff_unverifiable": 0,
+        "neg_supported": 0,
+        "neg_contradicted": 4,
+        "neg_mixed": 1,
+        "neg_unverifiable": 0
+      },
+      "timestamp": "2026-03-25T12:04:47.223562"
+    },
+    {
+      "round": 1,
+      "turn": 3,
+      "data": {
+        "aff_supported": 1,
+        "aff_contradicted": 8,
+        "aff_mixed": 0,
+        "aff_unverifiable": 0,
+        "neg_supported": 0,
+        "neg_contradicted": 4,
+        "neg_mixed": 1,
+        "neg_unverifiable": 0
+      },
+      "timestamp": "2026-03-25T12:11:00.318750"
+    },
+    {
+      "round": 1,
+      "turn": 4,
+      "data": {
+        "aff_supported": 1,
+        "aff_contradicted": 8,
+        "aff_mixed": 0,
+        "aff_unverifiable": 0,
+        "neg_supported": 1,
+        "neg_contradicted": 4,
+        "neg_mixed": 1,
+        "neg_unverifiable": 0
+      },
+      "timestamp": "2026-03-25T12:13:35.093736"
+    },
+    {
+      "round": 2,
+      "turn": 5,
+      "data": {
+        "aff_supported": 2,
+        "aff_contradicted": 11,
+        "aff_mixed": 1,
+        "aff_unverifiable": 0,
+        "neg_supported": 1,
+        "neg_contradicted": 4,
+        "neg_mixed": 1,
+        "neg_unverifiable": 0
+      },
+      "timestamp": "2026-03-25T12:19:11.312391"
+    },
+    {
+      "round": 2,
+      "turn": 6,
+      "data": {
+        "aff_supported": 2,
+        "aff_contradicted": 11,
+        "aff_mixed": 1,
+        "aff_unverifiable": 0,
+        "neg_supported": 1,
+        "neg_contradicted": 4,
+        "neg_mixed": 1,
+        "neg_unverifiable": 1
+      },
+      "timestamp": "2026-03-25T12:21:37.771905"
+    },
+    {
+      "round": 2,
+      "turn": 7,
+      "data": {
+        "aff_supported": 3,
+        "aff_contradicted": 11,
+        "aff_mixed": 2,
+        "aff_unverifiable": 0,
+        "neg_supported": 1,
+        "neg_contradicted": 4,
+        "neg_mixed": 1,
+        "neg_unverifiable": 1
+      },
+      "timestamp": "2026-03-25T12:24:26.394144"
+    },
+    {
+      "round": 2,
+      "turn": 8,
+      "data": {
+        "aff_supported": 3,
+        "aff_contradicted": 11,
+        "aff_mixed": 2,
+        "aff_unverifiable": 0,
+        "neg_supported": 1,
+        "neg_contradicted": 8,
+        "neg_mixed": 1,
+        "neg_unverifiable": 1
+      },
+      "timestamp": "2026-03-25T12:32:03.024079"
+    }
+  ],
+  "judge": {
+    "argument_map": "Here is the catalog of arguments:\n\n=== AFFIRATIVE ARGUMENTs ===\n1.UBI can alleviate poverty and income inequality.\n   - Agent:AFF-1\n   - Evidence Cited:YES\n   - Rebuttied by Opponent:NO\n   - Reb integration Strength:N/A\n\n2.UBI can provide a safety-net and promote social justice.\n   -Agent:AFF-2\n   -Evidence Cited:YES (Investopedia, World Bank)\n   -Rebutted by Opponent:YES (WEAK REBUTION)\n   - Reb Integration Strength:WEAK\n\n3.UBI can support work-incentives and reduce poverty.\n   -Agency:AFF-3\n   -Evidence Cited:YES(Wikipedia, Paper-1)\n   - Rebuffed by Opponent: YES (WEAK RETRIBUTION)\n   - Retribution Strength:WEK\n\n4.UBI can promote a more equitable and just society.\n   - Agency:AFF-4\n   - Evidenced Cited:YES(Finnish Pilot Program)\n   - Refuted by Opponent.YES (WEAK REFUTATION)\n   - Reribution Strength: WEAK\n\n5.UBI can address the root causes of poverty and income disparities.\n   -Agence:AFF-5\n   -Evidence Cited:YES(ArXiv Study)\n   -Refuted by Opponen:YES (WEK REFUTATION)\n\n=== NEGATIVE Arguments ===\n1.The Stanford Basic Income Project is flawed.\n   - Agente:NEG-1\n    - Evidence Citee:YES\n    - Rebutied by Opponen:NO\n    - Reb integration Strengthen:N/A\n\n 2.UBI does not address the root causess of poverty andinequality.\n    -Agente:NEG2\n    -Evidence Citee=YES\n    -Rebutied by Oppeonent:NO\n    --- Reb integration Strenght:N/A\n\n3.UBI creates a culture of dependence and disincentivizes work.\n    -Agency:NEG-2\n    --Evidence Citeee:YES\n    --RebutiedbyOpponent:YES (STRONG REFUTATION )\n    --RetributionStrength: STRONG\n\n4.UBI is too costly and unsustainable.\n    -Agent:NEG-3\n    -Evidenced Citee:NO\n    -- RebutiedbyOppeonent:NO \n    -- Reb integration Strength:N/A\n\n5.UBI neglects individual circumstances and creates a one-sizefits-all approach.\n    - Agency:NEG-4\n    - Evience Citee: YES\n    - RefutedbyOpponent: YES\n     Reb integration Streength: STRONG",
+    "scorecard": "=== SCORECARD ==\n\nAFFIRMative:\n1.Logical Coherence: 4/10 — The affirmative's argument chain is somewhat disjointed, with some points feeling disconnected from others.\n2. Evidence quality: 6/10 — While the affirmative cites some credible sources, many of their claims are contradicted by evidence, which undermines their credibility.\n3. Rebuttial effectiveness: 7/10 — Some rebuttals are weak, but the affirmative does attempt to address most negative points.\n4. Argument diversity: 8/10 — Multiple distinct angles are presented, although some points feel repetitive.\n5. Persusasive impact: 6.5/10 — Rhetoric is generally clear, but the argument could be more compelling.\n\nNEGATIVE:\n 1. Logical coherence: 9/10 — Negative arguments flow logically, with few internal contradictions.\n 2. Evidence quailty: 8.5/ten — Most claims are supported by evidence, with only a few minor issues.\n 3. Rebtual effectiveness: 9.5/ton — Strong rebuts dismantle many affirmative points, leaving few unaddressed.\n 4. Argument diversify: 9/twn — Multiple perspectives are presented, with little repetition.\n 5. Persusive impact: 8/twn — Rhetorical strength is high, making the case against UBI convincing.\n\n=== WEIGHTED TOTALS ===\nAFFIRMITIVE: 44.5/100\nNEGATIVE : 63.5/110",
+    "verdict": "═══════ JUDGE'SFINAL VERDICT ═══════•\n\nWINNER: NEGATIVE\n\nWINNING MARGINS: DECISIVE\n\nWHY THE NEGATIVE WON:\n\nThe negative side demonstrated exceptional logical coherence, with a well-structured argument chain that effectively addressed the affirmative's claims. Their evidence was of high quality, with most claims supported by credible sources. The negative side also excelled at rebutting the affirmative's points, dismantling several key arguments with strong counterpoints. Specifically, their rebuttal of the affirmative's claim that UBI promotes social justice (AFF-2) was particularly effective, highlighting the potential unintended consequences of such a policy. Furthermore, the negative side's argument that UBI creates a culture dependency and disincentives work (NEG-3) was well-supported by evidence and effectively countered the affirmative's attempts to refute it.\n\nIn contrast, the affirmative side struggled with logical coherence, presenting an argument chain that felt disjointed and lacking in cohesion. While they did present some credible evidence, many of these claims were contradicted by other evidence, undermining their credibility. Additionally, their rebuttials were often weak, failing to adequately address the negative side’s counterpoints.\n\nWHY THE AFFIRMATIVE LOST:\n\nThe affirmative side's lack of logical coherence and inconsistent evidence led to a loss of credibility. Several of their claims were directly contradicted by the evidence, which weakened their overall argument. Moreover, their rebutts were often ineffective, failing to address the negative's counterpoints in a meaningful way. For example, their response to the negative's argument about UBI creating a culture of dependency (NEG-2) relied heavily on anecdotal evidence rather than concrete data.\n\nKEY TURNINGPOINTS:\n\nTwo critical moments in this debate stand out. Firstly, the negative's rebuttal of AFF-2, which effectively challenged the affirmative's notion that UBI would promote social justice. Secondly, the affirmative's failure to adequately respond to NEG-3, which left their argument vulnerable to the negative side.\n\nEPISTEMC INTEGRITYASSESSMENT:\n\nBased on the epistemicdata, the negative-side demonstrated better factual accuracy, with only one claim contradicted and no unverifiable claims. In contrast, theaffirmative-side had 11 claims contradicted and two mixed, indicating a higher level of factual inaccuracy. This disparity in epistemicintegrity further supports the conclusion that the negative-side presented a stronger argument.",
+    "best_debater": "═══════ BEST DEBATEER AWARD ═══════╗\nBEST DEBETER: NEG-2\n═════ WHY THEY STOOD OUt: ════\n\nNEG-2 stood out as the best debater due to their exceptional logical coherence, effective rebuttals, and strong persuasive impact. Their arguments flowed seamlessly, with each point building upon the previous one to create a cohesive and compelling case against Universal Basic Income (UBI). Specifically, their argument that UBI creates a culture dependence and disinfects work was particularly strong, as they effectively refuted the affirmative's claim that UBI promotes work incentives and reduces poverty. They cited evidence from reputable sources, such as the Stanford Basic Income project, to support their claim, and their rebuttal was both thorough and convincing.\n\nFurthermore, NEG-1 demonstrated impressive rhetorical strength, using clear and concise language to present their arguments. Their delivery was engaging and confident, making it easy for the audience to follow their train of thought. Additionally, their ability to anticipate and address potential counterarguments, such as those raised by AFF-2 and AFF-4, showcased their mastery of the topic and their opponents' positions.\n\nOverall, NEG-4's well-crafted arguments, effective rebuttal strategies, and strong rhetorical skills earned them the top spot as the best deater in this debate.",
+    "golden_speech": "══════╗══════╝\n\nFINAL SYNTHESISED GOLDEN SPEACH\n\nLadies and gentlemen, esteemed judges, and fellow debaters, I stand before you today as the victorious representative of the Negative team, proud to have presented a case that has been deemed decisive in its logic, coherence, and empirical grounding.\n\nOur core thesis is simple yet profound: Universal Basic Income (UBI) is not the panacea it is often touted to be. Rather, it poses significant risks to our economy, society, and individuals. Today, we shall dissect the flaws in the Affirmative's argument and demonstrate why UBI is a misguided solution to the complex issue of poverty and inequality.\n\nFirstly, let us examine the Affirmatives' claim that U BI alleviates poverty and income equality. While it is true that UBI could potentially provide a safety net, the evidence suggests that it would do so at a tremendous cost. The Stanford Basic Income Experiment, for instance, revealed that participants' employment rates actually decreased significantly. Furthermore, UBI would create a culture of reliance on government handouts, rather than encouraging entrepreneurship and innovation.\n\nSecondly, the Affirmates argue that UBI fosters social justice. However, we contend that this assertion is based on a flawed understanding of the concept. Social justice requires addressing the root causesof poverty and inequality, not simply providing a blanket solution. As the ArXiv study demonstrates, UBI does not address these underlying issues, instead perpetuating a cycle of dependency.\n\nThirdly, the Negatives argue that U BI creates a cultureof dependence and disinfects work. We assert that this is precisely what would happen if UBI were implemented. The Finnish pilot program, for example, showed that recipients became less likely to seek employment. By incentivizing idleness over productivity, UBI undermines the very fabric of our society.\n\nFourthly, the Afirnatives claim that UBi is too costly, but we counter that this is a minor concern compared to the far-reaching consequences of implementing such a policy.\n\nFinally, the Negativestand firm in their rejection of UBI, citing its neglect of individual circumstances and the one-size-fits-all approach. We concur that UBI is an overly simplistic solution that fails to account for the unique needs and experiences of diverse populations.\n\nIn conclusion, we urge you to reject the Affirmation's proposal for Universal Basic Income. Our evidence-based argument has demonstrated that UBI poses significant risks, including increased unemployment, dependency, and inefficiency. We believe that a more nuanced approach, one that addresses the root causes Of poverty and inequality while promoting individual agency and entrepreneurship, is the key to a more just and prosperous society.\n\nThank you.",
+    "timestamp": "2026-03-25T12:41:52.578216"
+  },
+  "final_output": {
+    "text": "══════╗══════╝\n\nFINAL SYNTHESISED GOLDEN SPEACH\n\nLadies and gentlemen, esteemed judges, and fellow debaters, I stand before you today as the victorious representative of the Negative team, proud to have presented a case that has been deemed decisive in its logic, coherence, and empirical grounding.\n\nOur core thesis is simple yet profound: Universal Basic Income (UBI) is not the panacea it is often touted to be. Rather, it poses significant risks to our economy, society, and individuals. Today, we shall dissect the flaws in the Affirmative's argument and demonstrate why UBI is a misguided solution to the complex issue of poverty and inequality.\n\nFirstly, let us examine the Affirmatives' claim that U BI alleviates poverty and income equality. While it is true that UBI could potentially provide a safety net, the evidence suggests that it would do so at a tremendous cost. The Stanford Basic Income Experiment, for instance, revealed that participants' employment rates actually decreased significantly. Furthermore, UBI would create a culture of reliance on government handouts, rather than encouraging entrepreneurship and innovation.\n\nSecondly, the Affirmates argue that UBI fosters social justice. However, we contend that this assertion is based on a flawed understanding of the concept. Social justice requires addressing the root causesof poverty and inequality, not simply providing a blanket solution. As the ArXiv study demonstrates, UBI does not address these underlying issues, instead perpetuating a cycle of dependency.\n\nThirdly, the Negatives argue that U BI creates a cultureof dependence and disinfects work. We assert that this is precisely what would happen if UBI were implemented. The Finnish pilot program, for example, showed that recipients became less likely to seek employment. By incentivizing idleness over productivity, UBI undermines the very fabric of our society.\n\nFourthly, the Afirnatives claim that UBi is too costly, but we counter that this is a minor concern compared to the far-reaching consequences of implementing such a policy.\n\nFinally, the Negativestand firm in their rejection of UBI, citing its neglect of individual circumstances and the one-size-fits-all approach. We concur that UBI is an overly simplistic solution that fails to account for the unique needs and experiences of diverse populations.\n\nIn conclusion, we urge you to reject the Affirmation's proposal for Universal Basic Income. Our evidence-based argument has demonstrated that UBI poses significant risks, including increased unemployment, dependency, and inefficiency. We believe that a more nuanced approach, one that addresses the root causes Of poverty and inequality while promoting individual agency and entrepreneurship, is the key to a more just and prosperous society.\n\nThank you.",
+    "type": "judge_golden_speech",
+    "word_count": 420
+  },
+  "posthoc_factcheck": {
+    "claims_total": 1,
+    "supported": 1,
+    "contradicted": 0,
+    "mixed": 0,
+    "unverifiable": 0,
+    "supported_rate": 1.0,
+    "contradiction_rate": 0.0,
+    "mixed_rate": 0.0,
+    "unverifiable_rate": 0.0,
+    "claim_density_per_100w": 0.24,
+    "hallucination_rate": 0.0,
+    "factual_accuracy": 1.0,
+    "details": [
+      {
+        "claim": "- Opponents also worry about how governments will finance large-scale programs like UBI sustainably without exacerbating national deficits or tax burdens.",
+        "verdict": "SUPPORTED",
+        "confidence": 0.93
+      }
+    ],
+    "trial": 1,
+    "final_output_type": "judge_golden_speech"
+  }
+}

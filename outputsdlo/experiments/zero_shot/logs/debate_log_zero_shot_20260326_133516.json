@@ -1,0 +1,38 @@
+{
+  "metadata": {
+    "topic": "Universal Basic Income should be implemented globally",
+    "config_id": "zero_shot",
+    "agents_count": 0,
+    "rounds": 0,
+    "enable_moderator": false,
+    "started_at": "2026-03-26T13:34:53.567076",
+    "finished_at": "2026-03-26T13:35:16.445470",
+    "wall_clock_seconds": 22.88
+  },
+  "speeches": [
+    {
+      "agent": "SINGLE_AGENT",
+      "side": "NEUTRAL",
+      "round": 1,
+      "turn": 1,
+      "text": "",
+      "word_count": 0,
+      "endpoint": "https://emmalynn-nonvituperative-milania.ngrok-free.dev/generate",
+      "was_regenerated": false,
+      "repair_mode_used": false,
+      "repair_brief_summary": {},
+      "initial_contradicted": 0,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-26T13:35:16.445334"
+    }
+  ],
+  "moderation_events": [],
+  "epistemic_snapshots": [],
+  "judge": null,
+  "final_output": {
+    "text": "",
+    "type": "zero_shot_speech",
+    "word_count": 0
+  },
+  "posthoc_factcheck": null
+}

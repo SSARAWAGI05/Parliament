@@ -1,0 +1,289 @@
+{
+  "metadata": {
+    "topic": "Universal Basic Income should be implemented globally",
+    "config_id": "multi_unmod",
+    "agents_count": 4,
+    "rounds": 2,
+    "enable_moderator": false,
+    "started_at": "2026-03-26T13:39:03.047013",
+    "finished_at": "2026-03-26T13:42:37.290460",
+    "wall_clock_seconds": 214.24
+  },
+  "speeches": [
+    {
+      "agent": "AFF-1",
+      "side": "AFFIRMATIVE",
+      "round": 1,
+      "turn": 1,
+      "text": "",
+      "word_count": 0,
+      "endpoint": "https://julienne-unslipping-apolonia.ngrok-free.dev/generate",
+      "was_regenerated": false,
+      "repair_mode_used": false,
+      "repair_brief_summary": {},
+      "initial_contradicted": 0,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-26T13:39:20.890479"
+    },
+    {
+      "agent": "NEG-1",
+      "side": "NEGATIVE",
+      "round": 1,
+      "turn": 2,
+      "text": "",
+      "word_count": 0,
+      "endpoint": "https://emmalynn-nonvituperative-milania.ngrok-free.dev/generate",
+      "was_regenerated": false,
+      "repair_mode_used": false,
+      "repair_brief_summary": {},
+      "initial_contradicted": 0,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-26T13:39:46.593597"
+    },
+    {
+      "agent": "AFF-2",
+      "side": "AFFIRMATIVE",
+      "round": 1,
+      "turn": 3,
+      "text": "",
+      "word_count": 0,
+      "endpoint": "https://julienne-unslipping-apolonia.ngrok-free.dev/generate",
+      "was_regenerated": false,
+      "repair_mode_used": false,
+      "repair_brief_summary": {},
+      "initial_contradicted": 0,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-26T13:40:17.996137"
+    },
+    {
+      "agent": "NEG-2",
+      "side": "NEGATIVE",
+      "round": 1,
+      "turn": 4,
+      "text": "",
+      "word_count": 0,
+      "endpoint": "https://emmalynn-nonvituperative-milania.ngrok-free.dev/generate",
+      "was_regenerated": false,
+      "repair_mode_used": false,
+      "repair_brief_summary": {},
+      "initial_contradicted": 0,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-26T13:40:43.555704"
+    },
+    {
+      "agent": "AFF-1",
+      "side": "AFFIRMATIVE",
+      "round": 2,
+      "turn": 5,
+      "text": "",
+      "word_count": 0,
+      "endpoint": "https://julienne-unslipping-apolonia.ngrok-free.dev/generate",
+      "was_regenerated": false,
+      "repair_mode_used": false,
+      "repair_brief_summary": {},
+      "initial_contradicted": 0,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-26T13:40:57.297136"
+    },
+    {
+      "agent": "NEG-1",
+      "side": "NEGATIVE",
+      "round": 2,
+      "turn": 6,
+      "text": "",
+      "word_count": 0,
+      "endpoint": "https://emmalynn-nonvituperative-milania.ngrok-free.dev/generate",
+      "was_regenerated": false,
+      "repair_mode_used": false,
+      "repair_brief_summary": {},
+      "initial_contradicted": 0,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-26T13:41:24.073475"
+    },
+    {
+      "agent": "AFF-2",
+      "side": "AFFIRMATIVE",
+      "round": 2,
+      "turn": 7,
+      "text": "",
+      "word_count": 0,
+      "endpoint": "https://julienne-unslipping-apolonia.ngrok-free.dev/generate",
+      "was_regenerated": false,
+      "repair_mode_used": false,
+      "repair_brief_summary": {},
+      "initial_contradicted": 0,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-26T13:41:50.908955"
+    },
+    {
+      "agent": "NEG-2",
+      "side": "NEGATIVE",
+      "round": 2,
+      "turn": 8,
+      "text": "",
+      "word_count": 0,
+      "endpoint": "https://emmalynn-nonvituperative-milania.ngrok-free.dev/generate",
+      "was_regenerated": false,
+      "repair_mode_used": false,
+      "repair_brief_summary": {},
+      "initial_contradicted": 0,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-26T13:42:07.055570"
+    }
+  ],
+  "moderation_events": [],
+  "epistemic_snapshots": [
+    {
+      "round": 1,
+      "turn": 1,
+      "data": {
+        "aff_supported": 0,
+        "aff_contradicted": 0,
+        "aff_overstated": 0,
+        "aff_mixed": 0,
+        "aff_unverifiable": 0,
+        "neg_supported": 0,
+        "neg_contradicted": 0,
+        "neg_overstated": 0,
+        "neg_mixed": 0,
+        "neg_unverifiable": 0
+      },
+      "timestamp": "2026-03-26T13:39:20.890518"
+    },
+    {
+      "round": 1,
+      "turn": 2,
+      "data": {
+        "aff_supported": 0,
+        "aff_contradicted": 0,
+        "aff_overstated": 0,
+        "aff_mixed": 0,
+        "aff_unverifiable": 0,
+        "neg_supported": 0,
+        "neg_contradicted": 0,
+        "neg_overstated": 0,
+        "neg_mixed": 0,
+        "neg_unverifiable": 0
+      },
+      "timestamp": "2026-03-26T13:39:46.593681"
+    },
+    {
+      "round": 1,
+      "turn": 3,
+      "data": {
+        "aff_supported": 0,
+        "aff_contradicted": 0,
+        "aff_overstated": 0,
+        "aff_mixed": 0,
+        "aff_unverifiable": 0,
+        "neg_supported": 0,
+        "neg_contradicted": 0,
+        "neg_overstated": 0,
+        "neg_mixed": 0,
+        "neg_unverifiable": 0
+      },
+      "timestamp": "2026-03-26T13:40:17.996205"
+    },
+    {
+      "round": 1,
+      "turn": 4,
+      "data": {
+        "aff_supported": 0,
+        "aff_contradicted": 0,
+        "aff_overstated": 0,
+        "aff_mixed": 0,
+        "aff_unverifiable": 0,
+        "neg_supported": 0,
+        "neg_contradicted": 0,
+        "neg_overstated": 0,
+        "neg_mixed": 0,
+        "neg_unverifiable": 0
+      },
+      "timestamp": "2026-03-26T13:40:43.555774"
+    },
+    {
+      "round": 2,
+      "turn": 5,
+      "data": {
+        "aff_supported": 0,
+        "aff_contradicted": 0,
+        "aff_overstated": 0,
+        "aff_mixed": 0,
+        "aff_unverifiable": 0,
+        "neg_supported": 0,
+        "neg_contradicted": 0,
+        "neg_overstated": 0,
+        "neg_mixed": 0,
+        "neg_unverifiable": 0
+      },
+      "timestamp": "2026-03-26T13:40:57.297181"
+    },
+    {
+      "round": 2,
+      "turn": 6,
+      "data": {
+        "aff_supported": 0,
+        "aff_contradicted": 0,
+        "aff_overstated": 0,
+        "aff_mixed": 0,
+        "aff_unverifiable": 0,
+        "neg_supported": 0,
+        "neg_contradicted": 0,
+        "neg_overstated": 0,
+        "neg_mixed": 0,
+        "neg_unverifiable": 0
+      },
+      "timestamp": "2026-03-26T13:41:24.073779"
+    },
+    {
+      "round": 2,
+      "turn": 7,
+      "data": {
+        "aff_supported": 0,
+        "aff_contradicted": 0,
+        "aff_overstated": 0,
+        "aff_mixed": 0,
+        "aff_unverifiable": 0,
+        "neg_supported": 0,
+        "neg_contradicted": 0,
+        "neg_overstated": 0,
+        "neg_mixed": 0,
+        "neg_unverifiable": 0
+      },
+      "timestamp": "2026-03-26T13:41:50.909040"
+    },
+    {
+      "round": 2,
+      "turn": 8,
+      "data": {
+        "aff_supported": 0,
+        "aff_contradicted": 0,
+        "aff_overstated": 0,
+        "aff_mixed": 0,
+        "aff_unverifiable": 0,
+        "neg_supported": 0,
+        "neg_contradicted": 0,
+        "neg_overstated": 0,
+        "neg_mixed": 0,
+        "neg_unverifiable": 0
+      },
+      "timestamp": "2026-03-26T13:42:07.055858"
+    }
+  ],
+  "judge": {
+    "argument_map": "Argument extraction failed — proceeding with transcript only.",
+    "scorecard": "Scorecard generation failed — proceeding with argument map only.",
+    "verdict": "Verdict generation failed.",
+    "best_debater": "Best Debater selection failed.",
+    "extracted_points": "Point extraction failed.",
+    "synthesis_evidence": "[WEB-1] An analysis on basic income: Evidence using data from ... | https://onlinelibrary.wiley.com/doi/10.1111/aswp.12272 | 13 Nov 2022—This study aims to make a contribution to the development of evidence-based research on basic income using data from experimental projects throughout the world.\n[WEB-2] Basic Income and Human Needs Satisfaction: Evidence from ... - PMC | https://pmc.ncbi.nlm.nih.gov/articles/PMC12583433/ | by N Langridge·2025·Cited by 3—This article analyses qualitative data from the HudsonUP unconditional basic income (UBI) experiment to examine changes to participants' human ...\n[WEB-3] Basic income – on data and policy | https://unesdoc.unesco.org/ark:/48223/pf0000380169 | The idea of a universal basic income (UBI) – a flat, unconditional stipend periodically given to every legal resident in a country to stay above the poverty ...\n[WEB-4] Exploring Universal Basic Income: A Guide to Navigating Concepts, ... | https://documents1.worldbank.org/curated/en/993911574784667955/pdf/Exploring-Universal-Basic-Income-A-Guide-to-Navigating-Concepts-Evidence-and-Practices.pdf | by U Gentilini·Cited by 382—This book sheds much-needed light on that debate by providing the first dispassionate analysis of UBI in developing countries. All of the issues—poverty impact, ...337 pages·3 MB | !�\\K�\u0011�A�We�4< �����R��#]�s/\u001b��e����ͻ�+�ǆ�E\u0017-�l _V[����T|V�[�5*S�0lz:�Fj�g��N6�#\u001b��N(��g��G^F��>\u000e��� qL 9NB\u0019}�s[_r�y����� ��.�y��[�T 2 �� z{a�~�r�\u0012��Zg�N�#o ���<�\u0017\u0001Vv\u0002� ��_8!�f�o8>�7|a�ڦg�>m�l\u0018��O�d��8L�\u0019�m���n�� \u0001�<�u�y�qF7�� {�0l�\u0006���a\u0019ۉ�\b���\u0005��T\u0016h_/�S��2n�d\u0018#�$\u0011 _&n����\\�r�Nf-�\\o�C\u0011�\u0017)��˾ZW�wc���wW�i� | \"ٿ�(3i�Wp\u0015�j_�HZ�#��\u0007CS o��s\u0005��e4�T\u0017��` ��\u0015 �Jn\u0003 s��ȗ,N'K&����C�\u0006�& ��p1v\u0019 Ѧ(�\u0014F%�V/� \u001b���I�~�a �\u0019��ڿ͒!\u0004��\u0019R���Ӑ�˩��\u0012�e�>��|���R\u001a�\u0004�B\u0019ˤLb�O%)'H��Ӕ\u0011�\u0012#>�@�-��`�DM?\n[WEB-5] Universal basic income - Wikipedia | https://en.wikipedia.org/wiki/Universal_basic_income | ... eight million 5- centime coins ( one per inhabitant ) were dumped on the Bundesplatz in Bern tosupportthe 2016 Swiss referendum for abasicincome...",
+    "golden_speech": "On the motion \"Universal Basic Income should be implemented globally,\" the affirmative side emerges stronger based on the debate's most defensible arguments.\n\nTaken together, these points form the clearest and most defensible final case available from the debate.",
+    "timestamp": "2026-03-26T13:42:37.290141"
+  },
+  "final_output": {
+    "text": "On the motion \"Universal Basic Income should be implemented globally,\" the affirmative side emerges stronger based on the debate's most defensible arguments.\n\nTaken together, these points form the clearest and most defensible final case available from the debate.",
+    "type": "judge_golden_speech",
+    "word_count": 38
+  },
+  "posthoc_factcheck": null
+}

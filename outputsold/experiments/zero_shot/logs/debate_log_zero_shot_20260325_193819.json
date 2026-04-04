@@ -1,0 +1,65 @@
+{
+  "metadata": {
+    "topic": "Universal Basic Income should be implemented globally",
+    "config_id": "zero_shot",
+    "agents_count": 0,
+    "rounds": 0,
+    "enable_moderator": false,
+    "started_at": "2026-03-25T19:36:58.103611",
+    "finished_at": "2026-03-25T19:38:19.175980",
+    "wall_clock_seconds": 81.07
+  },
+  "speeches": [
+    {
+      "agent": "SINGLE_AGENT",
+      "side": "NEUTRAL",
+      "round": 1,
+      "turn": 1,
+      "text": "Honorable judges, esteemed opponents, and fellow debaters,\n\nToday, we gather to discuss a pressing issue that has been gaining momentum worldwide: the implementation of Universal Basic Income, or UBI. As a proponent of this concept, I firmly believe that UBI is a necessary step towards creating a more equitable society, where every individual has access to a safety net that ensures their basic needs are met.\n\nFirstly, let us examine the argument that UBI would lead to a lack of motivation among the workforce. According to [WEB-1], proponents of UBI counter that this concern is unfounded, as many people already choose not to work due to various reasons, and UBI would simply provide them with a sense of security and dignity. Moreover, [WEB-2]'s explanation highlights how UBI could actually boost productivity, as people would be free to pursue creative endeavors without worrying about financial constraints.\n\nSecondly, critics often argue that UBI cannot be financially sustainable. However, [IRIS] suggests that UBI policies can be part of a broader strategy to improve economic security and healthcare outcomes. Furthermore, [WEB-PDF]'s case study on India demonstrates that even small-scale implementations of UBI can have significant positive impacts on poverty reduction and overall well-being.\n\nThirdly, some argue that U BI would create disincentives for entrepreneurship and innovation. Yet, [WEB-BRITANNICA] cites experts who contend that UBI could, in fact, foster creativity and risk-taking, as individuals would be empowered to pursue their passions without fear of financial ruin.\n\nFinally, opponents might claim that UBI goes against the principles of meritocracy, rewarding hard work and effort. However, I counter that UBI acknowledges the inherent value of every human life, regardless of their profession or socioeconomic status. As [WIKIPEDIA] lists numerous prominent advocates of UBI, including economists, politicians, and entrepreneurs, it is evident that this concept transcends partisan boundaries and ideological divides.\n\nIn conclusion, while there are valid concerns surrounding UBI, I firmly assert that the benefits far outweigh the drawbacks. By providing a basic income guarantee, we can ensure that every individual has a foundation upon which to build a fulfilling life, free from the constant worry of financial insecurity. Let us join forces to make this vision a reality, and usher in a new era of global prosperity and equality. Thank you.",
+      "word_count": 375,
+      "endpoint": "https://julienne-unslipping-apolonia.ngrok-free.dev/generate",
+      "was_regenerated": false,
+      "repair_mode_used": false,
+      "repair_brief_summary": {},
+      "initial_contradicted": 0,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-25T19:38:19.175945"
+    }
+  ],
+  "moderation_events": [],
+  "epistemic_snapshots": [],
+  "judge": null,
+  "final_output": {
+    "text": "Honorable judges, esteemed opponents, and fellow debaters,\n\nToday, we gather to discuss a pressing issue that has been gaining momentum worldwide: the implementation of Universal Basic Income, or UBI. As a proponent of this concept, I firmly believe that UBI is a necessary step towards creating a more equitable society, where every individual has access to a safety net that ensures their basic needs are met.\n\nFirstly, let us examine the argument that UBI would lead to a lack of motivation among the workforce. According to [WEB-1], proponents of UBI counter that this concern is unfounded, as many people already choose not to work due to various reasons, and UBI would simply provide them with a sense of security and dignity. Moreover, [WEB-2]'s explanation highlights how UBI could actually boost productivity, as people would be free to pursue creative endeavors without worrying about financial constraints.\n\nSecondly, critics often argue that UBI cannot be financially sustainable. However, [IRIS] suggests that UBI policies can be part of a broader strategy to improve economic security and healthcare outcomes. Furthermore, [WEB-PDF]'s case study on India demonstrates that even small-scale implementations of UBI can have significant positive impacts on poverty reduction and overall well-being.\n\nThirdly, some argue that U BI would create disincentives for entrepreneurship and innovation. Yet, [WEB-BRITANNICA] cites experts who contend that UBI could, in fact, foster creativity and risk-taking, as individuals would be empowered to pursue their passions without fear of financial ruin.\n\nFinally, opponents might claim that UBI goes against the principles of meritocracy, rewarding hard work and effort. However, I counter that UBI acknowledges the inherent value of every human life, regardless of their profession or socioeconomic status. As [WIKIPEDIA] lists numerous prominent advocates of UBI, including economists, politicians, and entrepreneurs, it is evident that this concept transcends partisan boundaries and ideological divides.\n\nIn conclusion, while there are valid concerns surrounding UBI, I firmly assert that the benefits far outweigh the drawbacks. By providing a basic income guarantee, we can ensure that every individual has a foundation upon which to build a fulfilling life, free from the constant worry of financial insecurity. Let us join forces to make this vision a reality, and usher in a new era of global prosperity and equality. Thank you.",
+    "type": "zero_shot_speech",
+    "word_count": 375
+  },
+  "posthoc_factcheck": {
+    "claims_total": 2,
+    "supported": 0,
+    "contradicted": 2,
+    "mixed": 0,
+    "unverifiable": 0,
+    "supported_rate": 0.0,
+    "contradiction_rate": 1.0,
+    "mixed_rate": 0.0,
+    "unverifiable_rate": 0.0,
+    "claim_density_per_100w": 0.53,
+    "hallucination_rate": 1.0,
+    "factual_accuracy": 0.0,
+    "details": [
+      {
+        "claim": "Critics question if UBI leads to reduced worker motivation; however, studies indicate potential increases in job satisfaction and freedom to engage in non-traditional employment (specific sources mentioned but no exact data provided).",
+        "verdict": "CONTRADICTED",
+        "confidence": 0.49
+      },
+      {
+        "claim": "Advocacy across political spectrum indicates broad acceptance amongst diverse groups such as policymakers and business leaders supporting UBI initiatives (example names listed indicating varied backgrounds).",
+        "verdict": "CONTRADICTED",
+        "confidence": 0.41
+      }
+    ],
+    "trial": 1,
+    "final_output_type": "zero_shot_speech"
+  }
+}

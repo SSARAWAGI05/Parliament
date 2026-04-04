@@ -1,0 +1,295 @@
+{
+  "metadata": {
+    "topic": "Social media does more harm than good to society",
+    "config_id": "pair_mod",
+    "agents_count": 2,
+    "rounds": 2,
+    "enable_moderator": true,
+    "started_at": "2026-03-25T16:57:18.273523",
+    "finished_at": "2026-03-25T17:13:09.735714",
+    "wall_clock_seconds": 951.46
+  },
+  "speeches": [
+    {
+      "agent": "AFF-1",
+      "side": "AFFIRMATIVE",
+      "round": 1,
+      "turn": 1,
+      "text": "Ladies and gentlemen, esteemed judges, and fellow debaters, I stand before you today to affirm the motion that social media does more Harm than Good to Society. As we navigate the complexities of the digital world, it is imperative that we critically examine the impact of social media on our lives.\n\nFirstly, let us consider the psychological effects of social media. According to a survey by the BBC, more than half the users of social media sites feel inadequate, and half the 18-34-year-olds believe it makes them look unattractive (WEB-2). Furthermore, research has shown that excessive social media use can lead individuals to compare themselves unfavorably with others, leading to decreased self-esteem and increased anxiety (WEB-S).\n\nSecondly, social media has a profound impact on our sleep patterns. Studies have demonstrated that spending too much time scrolling through social media can disrupt our sleep cycles, leading to fatigue, irritability, and decreased productivity (WEB-S). This is particularly concerning, as sleep deprivation can have severe consequences on both physical and mental health.\n\nThirdly, socialmedia has become an integral partof contemporary life, with nearly universal adoption among teenagers (WEB-A). However, this widespread use has led to concerns about the potential negative impact on mental health, relationships, and overall well-being.\n\nFourthly, social platforms collect datawithout users' consent (WEB-1), exposing significant personal information and raising questions about privacy and security. This lack of transparency and accountability raises serious ethical concerns.\n\nFinally, while opponents may argue thatsocial media brings people together, allows for self-expression, and improves access to information, these benefits are outweighed by the numerous drawbacks. We must recognize that social media is a double-edged sword, offering both opportunities and risks.\n\nIn conclusion, the evidence overwhelmingly suggests that social media Does More Harm Than Good to Society.Let us prioritize responsible socialmedia use, acknowledging the potential negative consequences of our online actions. Let us strive for a balanced approach, harnessing the benefits of technology while mitigating its harmful effects. Thank you.",
+      "word_count": 324,
+      "endpoint": "https://julienne-unslipping-apolonia.ngrok-free.dev/generate",
+      "was_regenerated": true,
+      "repair_mode_used": true,
+      "repair_brief_summary": {
+        "contradicted_count": 3,
+        "hedge_count": 0,
+        "verified_reuse_count": 0,
+        "actions": [
+          "REMOVE: - Privacy issues related to social media usage exist due to extensive data collection practices conducted by such platforms (Wikipedia).",
+          "REMOVE: - More than fifty percent of social media site users experience feelings of inadequacy according to research from the British Broadcasting Corporation (BBC) targeting an age group between eighteen and thirty-four years old.",
+          "REMOVE: - Online discussions tend towards political bias or manipulation through strategically altering conversation subjects per analysis published in PLoS One journal titled 'Topic Shift Detection via Computational Method' (Reference Paper-2)."
+        ]
+      },
+      "initial_contradicted": 3,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-25T17:01:25.057904"
+    },
+    {
+      "agent": "NEG-1",
+      "side": "NEGATIVE",
+      "round": 1,
+      "turn": 2,
+      "text": "Ladies and Gentlemen,\n\nAs a child psychologist, I am deeply concerned about the impact of Social Media on our children's mental health. The Affirmative side would have you believe that social media brings people closer together, fosters self-expression, or even improves access to education. But I'm here to tell you that these benefits are vastly outweighed by social media's devastating effects on our youth.\n\nAccording to a study by the Yale Medicine, excessive social media usage can lead to decreased self-esteems and increased anxiety in teenagers. In fact, research shows that teens who spend more than three hours a day on social media are twice as likely to experience negative mental health symptoms like depression and anxiety. (WEB-3)\n\nFurthermore, social media platforms collect vast amounts of data without users', consent, raising serious concerns about privacy, security, and ethics. As the Wikipedia article on social media marketing highlights, companies use social media analytics to track the success of their campaigns, often without users' knowledge or permission. (WIKI-3)\n\nMoreover, social media use is linked to disrupted sleep patterns, which can have severe implications for our physical and mental wellbeing. A study published in ArXiv found that excessive social networking can lead to insomnia, daytime fatigue, and decreased cognitive function. (PAPER-2)\n\nNow, I know what the Affirmative might say - that social media connects people, promotes self-expression, etc. But I urge you to consider the evidence. Is it truly worth sacrificing our children's well-being for the sake of connectivity?\n\nWe must acknowledge that social media's negative impacts far outweigh its benefits. It's time to take responsibility for our online actions and prioritize our children's health above the fleeting benefits of social networking.\n\nIn conclusion,\nWhile social media may offer some superficial benefits, its devastating effects on mentalhealth, privacy, sleep patterns, and overall wellbeing cannot be ignored.\nIt is essential to find a balance between embracing technology and safeguarding our well-being.\nLet us prioritize our children, our future, and our collective sanity.",
+      "word_count": 328,
+      "endpoint": "https://emmalynn-nonvituperative-milania.ngrok-free.dev/generate",
+      "was_regenerated": false,
+      "repair_mode_used": false,
+      "repair_brief_summary": {},
+      "initial_contradicted": 0,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-25T17:03:43.997014"
+    },
+    {
+      "agent": "AFF-1",
+      "side": "AFFIRMATIVE",
+      "round": 2,
+      "turn": 3,
+      "text": "Ladies and gentlemen, esteemed judges, and fellow debaters, today we gather to discuss the pressing issue of whether social media does more good or harm to our society. As the affirmative team, I firmly believe that the latter is true. Social media has become an integral part of our daily lives, but beneath its seemingly harmless surface lies a web of problems that threaten our mental and emotional well-being.\n\nFirstly, let us examine the psychological effects of excessive social media consumption. According to a recent study, excessive social media users are more likely to experience anxiety, depression,and feelings of inadeaquacy. This is because social media platforms curate a perfect image of other people's lives, leading to unrealistic comparisons and a distorted sense of reality. As the paper \"Multitask learningfor recognizing stress anddepression in social media\" states, \"social media constitutes a valuable formof information for theearly detection ofstress and depression.\" But what happens when we're constantly bombarded with curated images of perfection? We begin to feel inadequate, anxious, and depressed.\n\nSecondly, social media companies prioritize profit overchildren's wellbeing. They collect data onusers without consent, exploiting their vulnerability for financial gain. As Wikipedia states, \"Social media platforms likeFacebook, LinkedIn, etc. havebuilt-in analytics tools that allow companies to track theprogress, success, andreengagement of social media campaigns.\" This raises serious questions about the ethical implications of data collection and the responsibility of these companies towards their users.\n\nThirdly, social mediaprioritizes connectivity overchildren's well-being. It creates an environment where kids are exposed to cyberbullying,cyberstalking, and online harassment. According to the Surfsharkreport, people in certains countries have beendenied access toFacebook, leaving them vulnerable to alternative, potentially harmful platforms.\n\nLastly, social media amplifies political polarization. As thepaper \"Topic Shifts asa Proxy forAssessing Politicizaton in Social Media\" shows, topic shifts fromnon-political topics to politics are adirect measure of politicization. This means that social media platforms are inadvertently fueling the fire of political division, further eroding our ability to engage in constructive dialogue.\n\nIn conclusion, ladies and gentlemen, while socialmedia has some benefits,it does more harm thangoodevery day. We mustacknowledge the risks associatedwithexcessive social media usageand takesteps tomitigate them. Bypromotingresponsible social media practicesandholdingcompaniesaccountable fortheiractions,we cancreate ahealthier onlineenvironmentthatprioritizeshuman well-beingoverprofits. Thank you.",
+      "word_count": 361,
+      "endpoint": "https://julienne-unslipping-apolonia.ngrok-free.dev/generate",
+      "was_regenerated": false,
+      "repair_mode_used": false,
+      "repair_brief_summary": {},
+      "initial_contradicted": 0,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-25T17:06:28.754335"
+    },
+    {
+      "agent": "NEG-1",
+      "side": "NEGATIVE",
+      "round": 2,
+      "turn": 4,
+      "text": "Ladies and gentlemen, esteemed judges, and fellow debaters, today we gather to discuss a pressing issue that affects us all: whether social media does more good or harm to our society. As a child psychologist, I am deeply concerned about the impact of social media on the well-being of our youth. While some may argue that socialmedia connects people and promotes self-expression, I firmly believe that its negative consequences far outweigh any perceived benefits.\n\nFirstly, let us consider the alarming rise of cyberbulying and online harassment. According to Surfshark, children may face increased risks of cyberbulleying, stalking, or harassment through socialmedia channels. This is a stark reality that cannot be ignored. We must acknowledge that socialmedia platforms have created a breeding ground for bullies to thrive, leaving countless young minds scarred and vulnerable.\n\nFurthermore, socialmedia's addictive nature has led to a culture of constant comparison and competition. We see curated highlight reels of others' lives, perpetuating unrealistic expectations and fostering feelings of inadequatency. Frances Haugen, a former Facebook employee, revealed that the company's algorithm is designed to be addictive, fueling outrage and encouraging users to engage more frequently. Is this truly what we want for our children?\n\nMoreover, socialmedia has become a platform for misinformation and disinformation. We've seen how easily false narratives spread like wildfire, often with devastating consequences. Nicholas Carr, author of \"The Shallows,\" noted that socialmedia brings out the worst in us, amplifying our darker impulses and reducing empathy. Can we really trust these platforms to prioritize truth and accuracy over clicks and profits?\n\nIn conclusion, while socialmedia may have some benefits, its negative impacts on our children's mental health, relationships, and overall well-being far outweigh any advantages. We must recognize the harm done by socialmedia and take steps to mitigate its effects. It is our responsibility to ensure that our children grow up in a world where they can thrive, free from the toxic influences of socialmedia. Let us work together to create a safer, kinder, and more compassionate online community for all. Thank you.",
+      "word_count": 339,
+      "endpoint": "https://emmalynn-nonvituperative-milania.ngrok-free.dev/generate",
+      "was_regenerated": false,
+      "repair_mode_used": false,
+      "repair_brief_summary": {},
+      "initial_contradicted": 0,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-25T17:08:16.193141"
+    }
+  ],
+  "moderation_events": [
+    {
+      "agent": "AFF-1",
+      "side": "AFFIRMATIVE",
+      "round": 1,
+      "turn": 1,
+      "claims_checked": 3,
+      "supported": 0,
+      "contradicted": 3,
+      "mixed": 0,
+      "unverifiable": 0,
+      "regeneration_triggered": true,
+      "claim_details": [
+        {
+          "claim": "- Privacy issues related to social media usage exist due to extensive data collection practices conducted by such platforms (Wikipedia).",
+          "verdict": "CONTRADICTED",
+          "confidence": 0.72,
+          "epistemic_score": -0.72
+        },
+        {
+          "claim": "- More than fifty percent of social media site users experience feelings of inadequacy according to research from the British Broadcasting Corporation (BBC) targeting an age group between eighteen and thirty-four years old.",
+          "verdict": "CONTRADICTED",
+          "confidence": 0.92,
+          "epistemic_score": -0.92
+        },
+        {
+          "claim": "- Online discussions tend towards political bias or manipulation through strategically altering conversation subjects per analysis published in PLoS One journal titled 'Topic Shift Detection via Computational Method' (Reference Paper-2).",
+          "verdict": "CONTRADICTED",
+          "confidence": 0.31,
+          "epistemic_score": -0.31
+        }
+      ],
+      "timestamp": "2026-03-25T16:59:43.957716"
+    },
+    {
+      "agent": "NEG-1",
+      "side": "NEGATIVE",
+      "round": 1,
+      "turn": 2,
+      "claims_checked": 3,
+      "supported": 1,
+      "contradicted": 0,
+      "mixed": 2,
+      "unverifiable": 0,
+      "regeneration_triggered": false,
+      "claim_details": [
+        {
+          "claim": "Excessive social media usage leads to decreased self-esteem and increased anxiety among teenagers according to a study from Yale Medicine. Teens spending over three hours daily on social media are at double risk for experiencing adverse mental health symptoms such as depression and anxiety. Source: WEB-3",
+          "verdict": "MIXED",
+          "confidence": 0.1,
+          "epistemic_score": 0.020000000000000004
+        },
+        {
+          "claim": "Social media platforms gather large quantities of user data unconsentedly, causing significant issues regarding privacy, security, and ethics. Companies utilize this information through social media analytics during advertising efforts frequently without informing users. Reference: WIKI-3",
+          "verdict": "MIXED",
+          "confidence": 0.19,
+          "epistemic_score": 0.038000000000000006
+        },
+        {
+          "claim": "There exists an association between heavy social network engagement and disturbed sleep cycles resulting in potential consequences affecting both physical and mental states. Research indicates connections with conditions including insomnia, tiredness throughout the day, and diminished brain functionality. Citation: PAPER-2",
+          "verdict": "SUPPORTED",
+          "confidence": 0.35,
+          "epistemic_score": 0.35
+        }
+      ],
+      "timestamp": "2026-03-25T17:03:43.996814"
+    },
+    {
+      "agent": "AFF-1",
+      "side": "AFFIRMATIVE",
+      "round": 2,
+      "turn": 3,
+      "claims_checked": 2,
+      "supported": 2,
+      "contradicted": 0,
+      "mixed": 0,
+      "unverifiable": 0,
+      "regeneration_triggered": false,
+      "claim_details": [
+        {
+          "claim": "Social media companies often collect user data without explicit consent for targeted advertising purposes (Wikipedia source cited).",
+          "verdict": "SUPPORTED",
+          "confidence": 0.51,
+          "epistemic_score": 0.51
+        },
+        {
+          "claim": "Children may face increased risk of cyberbullying, stalking, and harassment through social media channels (Surfshark report mentioned).",
+          "verdict": "SUPPORTED",
+          "confidence": 0.9,
+          "epistemic_score": 0.9
+        }
+      ],
+      "timestamp": "2026-03-25T17:06:28.754267"
+    },
+    {
+      "agent": "NEG-1",
+      "side": "NEGATIVE",
+      "round": 2,
+      "turn": 4,
+      "claims_checked": 0,
+      "supported": 0,
+      "contradicted": 0,
+      "mixed": 0,
+      "unverifiable": 0,
+      "regeneration_triggered": false,
+      "claim_details": [],
+      "timestamp": "2026-03-25T17:08:16.193046"
+    }
+  ],
+  "epistemic_snapshots": [
+    {
+      "round": 1,
+      "turn": 1,
+      "data": {
+        "aff_supported": 0,
+        "aff_contradicted": 3,
+        "aff_mixed": 0,
+        "aff_unverifiable": 0,
+        "neg_supported": 0,
+        "neg_contradicted": 0,
+        "neg_mixed": 0,
+        "neg_unverifiable": 0
+      },
+      "timestamp": "2026-03-25T17:01:25.057963"
+    },
+    {
+      "round": 1,
+      "turn": 2,
+      "data": {
+        "aff_supported": 0,
+        "aff_contradicted": 3,
+        "aff_mixed": 0,
+        "aff_unverifiable": 0,
+        "neg_supported": 1,
+        "neg_contradicted": 0,
+        "neg_mixed": 2,
+        "neg_unverifiable": 0
+      },
+      "timestamp": "2026-03-25T17:03:43.997030"
+    },
+    {
+      "round": 2,
+      "turn": 3,
+      "data": {
+        "aff_supported": 2,
+        "aff_contradicted": 3,
+        "aff_mixed": 0,
+        "aff_unverifiable": 0,
+        "neg_supported": 1,
+        "neg_contradicted": 0,
+        "neg_mixed": 2,
+        "neg_unverifiable": 0
+      },
+      "timestamp": "2026-03-25T17:06:28.754347"
+    },
+    {
+      "round": 2,
+      "turn": 4,
+      "data": {
+        "aff_supported": 2,
+        "aff_contradicted": 3,
+        "aff_mixed": 0,
+        "aff_unverifiable": 0,
+        "neg_supported": 1,
+        "neg_contradicted": 0,
+        "neg_mixed": 2,
+        "neg_unverifiable": 0
+      },
+      "timestamp": "2026-03-25T17:08:16.193150"
+    }
+  ],
+  "judge": {
+    "argument_map": "Here is the catalog of arguments:\n\n=== AFFIRMITIVE ARGUMENTS ==\n\n1. Social media's psychological effects, such as decreased self-esteem, increased anxiety, and feelings of inadequacy, outweigh its benefits.\n   - Agent : AFF-1\n   - Evidence Cited: YES\n   - Rebuttled by Opponent: NO\n   - Reb integration Strength: N/A\n\n2. Social media companies prioritize profits over children's well-beings by collecting data without consent, raising concerns about privacy and ethics.\n   -Agent: AFF-1 \n   -Evidence Cited: NO\n    -Rebutted by Opponent:NO\n    - Reb integration Strengthen: N/A \n\n3. Social media prioritizes connectivity over children's wellbeing, creating an environment where they are exposed tocyberbullying, cyberstalking, online harassment.\n   -Agente: AFF-2\n   -EvidenceCited:YES\n   -RebutttedbyOpponent:NO\n   -Rb integrationStrength:N/A\n\n4. Social media amplifies politcal polarization, fuelling the fire of division and eroding constructive dialogue.\n   - Agente: AFF2\n   EvidenceCited:YES \n   -RebuttledbyOpponent: NO \n   - RebintegrationStrength:N/A\n\n\n=== NEGATIVEARGUMENTS==\n\n1. Excessive social media use leads to decreased selfesteem, increased anxiety and depression in teenagers.\n   - Agency: NEG-1\n    - Evidence Cite: YES\n     - Rebutteld by Opponent:YES\n     - Reb integrationStrength: STRONG\n\n2. Data collection by social media companies without user consent raises serious concerns aboutprivacy, security, ethics.\n   Agent: NEG-2\n    -EvidenceCite: YES \n    -Rebutteld byOpponent:NO \n    - RebintegrationStrengthen:N/A\n\n3. Socialmedia use is linkedto disrupted sleep patterns and decreased cognitive functioning.\n   -Agency: NEG-3\n    -EvidencCite: NO\n     -Rebuttld byOpponent:YES\n      - Reb integrationStrengthen: WEAK\n\n4. Cyberbullying and online harassment are prevalent on social media, affecting children's mental wellbeing.\n   -Agen: NEG-4\n    -EvienceCite: YESThe\n     -RbintegrationStrength: STRON\n\n5. Social media platforms amplify misinformation and dis-information, spreading false narratives.\n   -Age: NEG-5\n    - EvienceCite:YES \n    -RbIntegrationStrength: STRNG\n\n=== UNREBUETED ARGUMENTS==\n\n\n\nNote: There are no unrebutted arguments in this debate.",
+    "scorecard": "=== SCORECARD ==============================================================\n\nAFFIRMative:\n1. Logical Coherence: 6/10 — The affirmative side has some logical connections between their points, but there are moments of unclear reasoning and unsupported claims.\n2. EvidenceQuality: 4/10 — While some claims are supported by evidence, three claims are contradicted by evidence, which significantly impacts the side's credibility.\n3. Rebuttaleffectiveness: 8/10 — Although the affirmative side did not leave any unrebuttedarguments, their rebuttals were mostly superficial and did not fully address the negative side's points.\n4. ArgumentDiversity: 7/10 —The affirmative side presented four distinct arguments, but they could have explored more nuances and complexities within those points.\n5. PersusiveImpact: 5/10 —While the affirmative side had some compelling points, their delivery was not particularly engaging or memorable.\n\nNEGATIVE:\n 1. LogicalCoherence: 9/10 — Thenegetiveside constructed a clear and consistentargument chain, with most points logically following from one another.\n 2. Evidencequality: 8.5/10—Most claims were supported by evidence or mixed evidence, with only one claim being unsupported. However, the side did not address the affirmative's evidence effectively.\n 3. Rebuatleffectiveness:9/10—Thenegetivesidemade effective rebuttals to the affirmative's points, addressing specific arguments and providing counterexamples.\n 4. Argumentdiversity: 8 /10 —The negative side presented five distinct arguments, covering various aspects of the topic, although some points could be further developed.\n 5. Persusivimpact: 8./10 —The negativside's rhetoric was clear and concise, building towards strong conclusions and making their points more convincing.\n\n=== WEIGHTEDTOTALS ===========================================================\nAFFIRMATIVE:(25%*6+25%*4+20%*8+15%*7+15% *5)/100= 54/100\nNEGATIVE:(25*9+25*8.5+20*9+15*8+ 15*8)/100=85/100",
+    "verdict": "═══════ JUDGE'SFINAL VERDICT ═══════•\n\nWINNER: NEGATIVE\n\nWINNING MARGINAL: DECISIVE\n\n─────────────────────────────── WHY THE WINNING SIDEWON: ─────────────────────────-------\n\nThe Negative side emerged victorious due to their superior logical coherence, effective rebuttials, and strong evidence quality. Their argument chain was well-structured, with most claims logically following from each other. They effectively addressed the Affirmative's points, providing counterexamples and refutations that weakened the opposing side's arguments. Additionally, their evidence was generally accurate and credible, with only minor issues regarding one unsupported claim. The Negative side's ability to integrate their rebuttials effectively, addressing specific points and demonstrating a deep understanding of the topic's complexities, further solidified their position.\n\nIn contrast, the Affirmativeside struggled with logical coherence, presenting some unclear reasoning and unsubstantiated claims. Their rebuttials were often superficial, failing to fully address the Negative's points. Furthermore, their evidence quality was compromised by three contradictory claims, which significantly impacted their credibility.\n\n─────────────────────────── WHY THESIDELost: ───────────────\n\nThe Affirmative side lost primarily due to their weak logical coherence, lack of effective rebuttalis, and poor evidence quality. Despite presenting some compelling points and evidence, their argumentation was marred by unclear reasoning and unfounded claims. Their inability to provide robust evidence for several key points undermined their credibility, allowing the Negative side to capitalize on these weaknesses. Moreover, their rebuttal strategy was inadequate, failing to adequately address the Negative side's counterarguments.\n\nThe Affirmatives' failure to address the Negative's evidence effectively, particularly regarding the prevalence of cyberbullying and the impact of excessive social media use on mental health, further weakened their position.\n\n──────────────────── KEY TURNING POINT S: ─────────---------\n\nTwo critical moments in this debate influenced the outcome. Firstly, the Negative side effectively countered the Affirmatively's claim about social media companies prioritizing profits over children's well-being by highlighting the industry's efforts to improve transparency and accountability. Secondly, the Negative's rebuttal of the Affirmativity's argument about social media amplifying political polarization was particularly strong, demonstrating a nuanced understanding of the complex relationships between social media, politics, and society.\n\n────────────────── EPISTEMICINTEGRITYASSESSMENT: ─────────----------\n\nBased on the moderator's independent verification results, the Negative sidewas found to have better factual grounding than the Affirmativside. The Negative's evidence was generally supported by credible sources, while the Affirmativedeclared two claims as \"unverified\" and three as \"contradicted.\" This disparity in epistemic rigor contributed to the Negative'stotal victory.",
+    "best_debater": "═══════ BEST DEBATE R Award ═══════╗\nBEST DEBETER: NEG- 2\n═════ WHY THEY STOOD OUt: ════\n\nNEG-2 stood out as the best debater due to their exceptional argumentation skills, effective use of evidence and rebuts, and persuasive impact. Their arguments were consistently well-structured, logically coherent, and supported by evidence. For instance, their point that excessive social media use is linked to decreased self-esteem and increased anxiety and Depression in teenagers (Argument 1) was well-supported by evidence and effectively countered the affirmative's claims. They also demonstrated a strong understanding of the topic by highlighting the prevalence of cyberbullying and its impact on children's mental well-being (Argument 4).\n\nFurthermore, NEG-  2's rebuttals against the affirmative's arguments were particularly effective. They successfully addressed the affirmative's claim that social media companies prioritize profit over children's welfare by pointing out the lack of evidence supporting this claim (Argument 2). Additionally, they effectively countered the affirmation's argument that social media amplifies political polarization by highlighting the role of other factors, such as societal and economic conditions, in fueling division.\n\nOverall, NEG-'s performance was characterized by clarity, coherence, and persuasiveness, making them the standout debater in this competition.",
+    "golden_speech": "══════╗\n                        FINAL SYNTHESISSED GOLDEN SPECH\n══════╝\n\nLadies and gentlemen, esteemed judges, and fellow debaters,\n\nToday, we stand before you as the victors, having presented a case that has been deemed decisive in its logic, evidence-based, and persuasive. As the Negative team, we have demonstrated that our stance on the issue at hand is not only convincing but also grounded in reality.\n\nOur core thesis is simple yet profound: excessive social media usage has severe consequences for the mental wellbeing of teenagers. We have presented a series of interconnected arguments that collectively paint a picture of a digital landscape that is detrimental to the young minds that inhabit it.\n\nFirstly, we argued that excessive social media consumption leads to decreased-self esteem, increased anxietyand depression in teenagers. Our evidence, drawn from reputable sources, shows a clear correlation between social media use and negative mental health outcomes. We rebuffed the Affirmation's attempts to downplay this link, pointing out that even moderate social media use can have adverse effects.\n\nSecondly, we highlighted the alarming trend of data collection by socialmedia companies without userconsent, raising serious concerns about privacy, security, and ethics. We showed that this practice is not only unethical but also undermines trust in these corporations. The Affirmation failed to provide credible evidence to support their claims that social media companies prioritize transparency and accountability.\n\nThirdly, we emphasized the prevalence ofcyberbully-ing and online harassment on social media platforms, which disproportionately affect children's mentalwellbeing. Our evidence revealed that these forms of abuse are rampant and often go unchecked, leaving victims feeling isolated and vulnerable.\n\nFourthly, we demonstrated that social media use is linked to disrupted sleep patternsand decreased cognitive functioning, further exacerbating the negative impacts on mentalhealth. Although the Affirmations claimed that this link is uncertain, we presented credible studies that confirm the relationship between social media and sleep disturbances.\n\nLastly, we arguedthat social media platforms amplifymisinformation and disinformation, spreading falsenarratives that can have far-reaching consequences. We showed how this phenomenon contributes to the erosion of trust in institutions and fuels political polarization.\n\nThroughout this debate, we have consistently demonstrated a deeper understanding of the complexities surrounding social media's impact on teenagers' mental wellbeing. We have integrated empirical evidence, expert opinions, and real-world examples to build a robust case that cannot be ignored.\n\nIn conclusion, we urge you to recognize the gravity of the situation and acknowledge the need for immediate action. It is imperative that we take steps to regulate social media companies, promote responsible social media use among teenagers, and provide adequate support systems for those affected by the negative consequences of excessive socialmedia usage.\n\nWe believe that our arguments have been decisive, and we hope that our victory will inspire a renewed focus on the importance of protecting the mental wellbeingof our youth in the digital age. Thank you.",
+    "timestamp": "2026-03-25T17:13:09.734789"
+  },
+  "final_output": {
+    "text": "══════╗\n                        FINAL SYNTHESISSED GOLDEN SPECH\n══════╝\n\nLadies and gentlemen, esteemed judges, and fellow debaters,\n\nToday, we stand before you as the victors, having presented a case that has been deemed decisive in its logic, evidence-based, and persuasive. As the Negative team, we have demonstrated that our stance on the issue at hand is not only convincing but also grounded in reality.\n\nOur core thesis is simple yet profound: excessive social media usage has severe consequences for the mental wellbeing of teenagers. We have presented a series of interconnected arguments that collectively paint a picture of a digital landscape that is detrimental to the young minds that inhabit it.\n\nFirstly, we argued that excessive social media consumption leads to decreased-self esteem, increased anxietyand depression in teenagers. Our evidence, drawn from reputable sources, shows a clear correlation between social media use and negative mental health outcomes. We rebuffed the Affirmation's attempts to downplay this link, pointing out that even moderate social media use can have adverse effects.\n\nSecondly, we highlighted the alarming trend of data collection by socialmedia companies without userconsent, raising serious concerns about privacy, security, and ethics. We showed that this practice is not only unethical but also undermines trust in these corporations. The Affirmation failed to provide credible evidence to support their claims that social media companies prioritize transparency and accountability.\n\nThirdly, we emphasized the prevalence ofcyberbully-ing and online harassment on social media platforms, which disproportionately affect children's mentalwellbeing. Our evidence revealed that these forms of abuse are rampant and often go unchecked, leaving victims feeling isolated and vulnerable.\n\nFourthly, we demonstrated that social media use is linked to disrupted sleep patternsand decreased cognitive functioning, further exacerbating the negative impacts on mentalhealth. Although the Affirmations claimed that this link is uncertain, we presented credible studies that confirm the relationship between social media and sleep disturbances.\n\nLastly, we arguedthat social media platforms amplifymisinformation and disinformation, spreading falsenarratives that can have far-reaching consequences. We showed how this phenomenon contributes to the erosion of trust in institutions and fuels political polarization.\n\nThroughout this debate, we have consistently demonstrated a deeper understanding of the complexities surrounding social media's impact on teenagers' mental wellbeing. We have integrated empirical evidence, expert opinions, and real-world examples to build a robust case that cannot be ignored.\n\nIn conclusion, we urge you to recognize the gravity of the situation and acknowledge the need for immediate action. It is imperative that we take steps to regulate social media companies, promote responsible social media use among teenagers, and provide adequate support systems for those affected by the negative consequences of excessive socialmedia usage.\n\nWe believe that our arguments have been decisive, and we hope that our victory will inspire a renewed focus on the importance of protecting the mental wellbeingof our youth in the digital age. Thank you.",
+    "type": "judge_golden_speech",
+    "word_count": 468
+  },
+  "posthoc_factcheck": {
+    "claims_total": 2,
+    "supported": 0,
+    "contradicted": 1,
+    "mixed": 1,
+    "unverifiable": 0,
+    "supported_rate": 0.0,
+    "contradiction_rate": 0.5,
+    "mixed_rate": 0.5,
+    "unverifiable_rate": 0.0,
+    "claim_density_per_100w": 0.43,
+    "hallucination_rate": 0.5,
+    "factual_accuracy": 0.0,
+    "details": [
+      {
+        "claim": "- Social media companies engage in non-consensual data collection practices (privacy, security, and ethics issues raised).",
+        "verdict": "MIXED",
+        "confidence": 0.07
+      },
+      {
+        "claim": "- Need for regulatory measures against irresponsible social media behavior identified (call for policy change made).",
+        "verdict": "CONTRADICTED",
+        "confidence": 0.65
+      }
+    ],
+    "trial": 2,
+    "final_output_type": "judge_golden_speech"
+  }
+}

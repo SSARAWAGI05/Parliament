@@ -1,0 +1,183 @@
+{
+  "metadata": {
+    "topic": "Social media does more harm than good to society",
+    "config_id": "pair_unmod",
+    "agents_count": 2,
+    "rounds": 2,
+    "enable_moderator": false,
+    "started_at": "2026-03-25T14:50:46.411612",
+    "finished_at": "2026-03-25T15:03:51.478556",
+    "wall_clock_seconds": 785.07
+  },
+  "speeches": [
+    {
+      "agent": "AFF-1",
+      "side": "AFFIRMATIVE",
+      "round": 1,
+      "turn": 1,
+      "text": "Ladies and gentlemen, esteemed judges, and fellow debaters, today we gather to discuss a pressing issue that affects us all: whether social media does more good or harm to society. As an education policy analyst, I firmly believe that social media's negative impacts far outweigh its benefits.\n\nFirstly, let's examine the evidence. According to [WEB-4], social media platforms prioritize profits over user well being, leading to addictive designs that fuel outrage and exacerbate existing problems like cyberbullying and harassment. This is corroborated by Frances Haugen's testimony, where she revealed that Facebook's algorithm is designed to be intentionally addictive and divisive [WEB-Web-1]. These findings suggest that social media companies are more concerned with generating revenue than promoting healthy online interactions.\n\nFurthermore, social media's data collection practices raise serious privacy concerns. As Britannica notes, these platforms collect vast quantities of user data with little regard for individual privacy [WEB-Brittania]. This lack of transparency and accountability creates a breeding ground for data breaches and identify theft.\n\nMoreover, social media has contributed significantly to the spread of misinformation and the proliferation of echo chambers. As Nicholas Carr argues, social media platforms have created an environment where people are more likely to engage with information that confirms their biases, rather than seeking out diverse perspectives [WEB-Carr]. This has led to a breakdown in civil discourse and a decline in critical thinking skills.\n\nIn addition, social media perpetuates unrealistic expectations and promotes unhealthy comparisons. According to a study published in Psychology Today, social media use has been linked to decreased self-esteem, anxiety, and depression [PAPER-2]. This is particularly concerning for young people, who are more susceptible to the pressures of social media.\n\nNow, I know some may argue thatsocial media has enabled greater connectivity and access information. However, this overlooks its role in amplifying harmful content and objectifying individuals. We must recognize that social media is not a panacea for human connection; it is a tool that requires responsible use and regulation.\n\nAs we move forward, it is imperative that we acknowledge the harm caused by social media and take proactive measures to mitigate its effects. This includes implementing stricter data privacy regulations, promoting digital literacy, and encouraging responsible social media use.\n\nIn conclusion, the evidence overwhelmingly suggests that social media does indeed do more harm thangood to society. It is our responsibility to recognize this reality and work towards creating a healthier digital landscape that prioritizes user well-being and promotes constructive online interactions. Thank you.",
+      "word_count": 410,
+      "endpoint": "https://julienne-unslipping-apolonia.ngrok-free.dev/generate",
+      "was_regenerated": false,
+      "repair_mode_used": false,
+      "repair_brief_summary": {},
+      "initial_contradicted": 0,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-25T14:52:26.887429"
+    },
+    {
+      "agent": "NEG-1",
+      "side": "NEGATIVE",
+      "round": 1,
+      "turn": 2,
+      "text": "Ladies and Gentlemen,\n\nToday, we're faced with a pressing question: does social media do more harm thangood to society? As a child psychologist focused on development, I'm here to tell you that the answer is a resounding yes. The evidence presented by my opponent, though well-intentioned, falls short in addressing the true extent of social media's detrimental effects.\n\nLet's start with the elephant in the room: social media's prioritization of profit over user wellbeing. According to Why Social Media Severeley Impacts ModernSociety Essay Example, social media companies design their platforms to be addictive, exacerbating issueslike cyberbullying, harassment, and mental health concerns [WEB-1]. This is corroborrated by Frances Haugens' testimony, revealing that Facebook'salgorithm is intentionally designed to be addictive and divisive.\n\nMy opponent might argue that social media provides greater connectivity andaccess to information. However,this overlooks itsrole in amplifyingharmfulcontent and objectifyingindividuals. We mustrecognize that social mediais not a panaceafornhumanconnection; it's a tool thatrequiresresponsibleuse andregulation.\n\nFurthermore, the data collection practices of social media companies raise serious concernsabout privacy andcreate abreedinggroundfor data breachesandidentify theft. Althoughthere isn't explicit evidence linking these practices to data breaches, it's reasonable to assume the lack oftransparencyincreases theriskofsuchincidents.\n\nSocial media alsocontributes to the spreadoffalseinformation andechochambers, leading to adownfall incivil discourse. As SocietalImpactStoriesatTechdirtand TheEvidenceJustDoesn'tSupportAnyOfTheNarrativesAbout reveal, social mediaplatforms prioritize profits over truth, spreadingmisinformation and polarizingpublic opinion [WEB-2].\n\nLastly, numerous studies link social media use to decreasedself-esteem,anxiety,depression, andother mentalhealthissues. According toMultitaskLearningForRecognizing StressAndDepressionInTheSocialMedia, social mediaconstitutesa valuableformofinformationfor theearlydetectionofstressanddepression [PAPER2].\n\nIn conclusion,while social media mayhave some benefits,theneedle-in-a-haystack approachmyopponent employed fails toacknowledge theoverwhelming evidence suggestingitsnegative impactsfar surpassany potentialadvantages. It'scrucialthatwework towardsmitigatingtheseharmsthroughstrictdata protectionregulations, promotingdigitalliteracy, andfosteringresponsiblesocial mediainitiatives. Let'snotbe fooledbythesugarcoatedclaims of social media advocates; it's time to face the harsh reality andwork towardscreating ahealthierdigitallandscape.",
+      "word_count": 274,
+      "endpoint": "https://emmalynn-nonvituperative-milania.ngrok-free.dev/generate",
+      "was_regenerated": false,
+      "repair_mode_used": false,
+      "repair_brief_summary": {},
+      "initial_contradicted": 0,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-25T14:54:44.150866"
+    },
+    {
+      "agent": "AFF-1",
+      "side": "AFFIRMATIVE",
+      "round": 2,
+      "turn": 3,
+      "text": "Ladies and gentlemen, esteemed judges, and fellow debaters, I stand before you today to argue that social media does indeed do more harm thangood to society. My opponent would have us believe that the benefits of social media outweigh its drawbacks, but I'm here to tell you that this is a flawed argument.\n\nFirstly, let's talk about the elephant in the room - social media's prioritization of profits over userwell-being. According to Wikipedia, social media platforms prioritize profits over user privacy, collecting data on user behavior that is not even part of their profile. This is a clear indication that social media companies are more interested in making money than in protecting their users' rights.\n\nFurthermore, social media has been shown to spread false information and promote echo-chameras, leading to the breakdown of civil discourse and the decline of critical thinking skills. A study by the University of Austria found that simply browsing Facebook for 10 minutes can lower one's mood. This is not just a minor issue, but a serious problem that affects millions of people worldwide.\n\nMoreover, social media perpetuates unhealthy comparisons and unrealistic expectations, leading to decreased self-confidence, anxiety, Depression, and other serious mental health issues. A survey by Scope found that over 50% of users feel inadeququate after using social media, and half Of 18-34-year-olds feel unattractively because of it.\n\nBut my opponent would have you believe that strict data privacy regulations would stifle innovation and free speech. But what they fail to mention is that these regulations are necessary to protect users from the very real threats posed by social media. Without proper regulation, social media companies will continue to prioritize profits over people, and we will see more and more cases of data breaches, identity theft, and online harassment.\n\nIn conclusion, social media may have brought some benefits, but its negative impacts far outweigh any perceived benefits. We must take action to mitigate these harms and ensure that social media is used responsibly. Thank you.",
+      "word_count": 331,
+      "endpoint": "https://julienne-unslipping-apolonia.ngrok-free.dev/generate",
+      "was_regenerated": false,
+      "repair_mode_used": false,
+      "repair_brief_summary": {},
+      "initial_contradicted": 0,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-25T14:57:05.792353"
+    },
+    {
+      "agent": "NEG-1",
+      "side": "NEGATIVE",
+      "round": 2,
+      "turn": 4,
+      "text": "Ladies and gentlemen, esteemed judges, and fellow debaters, today we gather to discuss a pressing issue that affects us all: social media. As a child psychologist, I've had the privilege of studying the impact of social media on children's mental health, and I'm here to tell you that the negative effects far outweigh any perceived benefits.\n\nFirstly, let's talk about the elephant in the room – profit over people. Social media platforms prioritize profits over user wellness, designing their algorithms to keep us hooked and exploiting our personal data. [1] This is evident in the constant stream of notifications, the endless scrolling, and the deliberate manipulation of our emotions to keep us engaged. We're not just users; we're products being sold to advertisers.\n\nSecondly, social media amplifies harm, spreading misinformation, promoting echo chambers, decreasing self-esteem, and contributing to increased anxiety and depression. [2] Studies have shown that excessive social media use is linked to decreased attention span, increased loneliness, and even suicidal thoughts. [3] Is this really what we want for our children?\n\nThirdly, social privacy is a myth. Our personal data is being collected, stored, and exploited without our consent. [4] Identity theft, data breaches, and cyberbullying are just a few of the risks we face. And yet, we're asked to trust these corporations with our most intimate secrets.\n\nNow, I know my opponents might argue that social media brings people together, fosters connections, and promotes understanding. But let's not forget that these benefits come at a steep cost. We're sacrificing our privacy, our mental health, and our very humanity for the sake of convenience and instant gratification.\n\nIn conclusion, social media is a ticking time bomb, threatening to destroy the very fabric of our society. We need to take a step back, reassess our priorities, and demand better from these corporations. Let's create a world where technology serves humanity, not the other way around. Thank you.",
+      "word_count": 318,
+      "endpoint": "https://emmalynn-nonvituperative-milania.ngrok-free.dev/generate",
+      "was_regenerated": false,
+      "repair_mode_used": false,
+      "repair_brief_summary": {},
+      "initial_contradicted": 0,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-25T14:59:16.842360"
+    }
+  ],
+  "moderation_events": [],
+  "epistemic_snapshots": [
+    {
+      "round": 1,
+      "turn": 1,
+      "data": {
+        "aff_supported": 0,
+        "aff_contradicted": 0,
+        "aff_mixed": 0,
+        "aff_unverifiable": 0,
+        "neg_supported": 0,
+        "neg_contradicted": 0,
+        "neg_mixed": 0,
+        "neg_unverifiable": 0
+      },
+      "timestamp": "2026-03-25T14:52:26.887465"
+    },
+    {
+      "round": 1,
+      "turn": 2,
+      "data": {
+        "aff_supported": 0,
+        "aff_contradicted": 0,
+        "aff_mixed": 0,
+        "aff_unverifiable": 0,
+        "neg_supported": 0,
+        "neg_contradicted": 0,
+        "neg_mixed": 0,
+        "neg_unverifiable": 0
+      },
+      "timestamp": "2026-03-25T14:54:44.151028"
+    },
+    {
+      "round": 2,
+      "turn": 3,
+      "data": {
+        "aff_supported": 0,
+        "aff_contradicted": 0,
+        "aff_mixed": 0,
+        "aff_unverifiable": 0,
+        "neg_supported": 0,
+        "neg_contradicted": 0,
+        "neg_mixed": 0,
+        "neg_unverifiable": 0
+      },
+      "timestamp": "2026-03-25T14:57:05.792392"
+    },
+    {
+      "round": 2,
+      "turn": 4,
+      "data": {
+        "aff_supported": 0,
+        "aff_contradicted": 0,
+        "aff_mixed": 0,
+        "aff_unverifiable": 0,
+        "neg_supported": 0,
+        "neg_contradicted": 0,
+        "neg_mixed": 0,
+        "neg_unverifiable": 0
+      },
+      "timestamp": "2026-03-25T14:59:16.842431"
+    }
+  ],
+  "judge": {
+    "argument_map": "Here is the catalog of arguments:\n\n=== AFFIRMAITIVE ARGUMENTS ==\n\n1. Social media's prioritisation of profits over users' well-being leads to addictive designs, exacerbating problems like cyberbulling and harassment.\n   - Agent : AFF-1\n   - Evidence Cited: YES (WEB-4, WEB-Web-2)\n   - Rebuttied by Opponent: NO\n   - Rebatil Strength: N/A\n\n2. Social media raises serious privacy concerns due to its data collection practices, which create a breeding groundfor data breaches and identity theft.\n   -Agent: AFF-1 \n   - EvidenceCited: YES(WEB-Brittania) \n   - Rebuffed by Opponent:NO \n   - Reb integrationStrength:N/A\n\n3. Social media contributes to the spread offalse information and echo chambers, leading to a breakdown incivil discourse and adecline in critical thinkingskills.\n   - Agency: AFF-2\n   - EvidencedCited:YES( WEB-Carr) \n   -. RebuffedbyOpponent:NO \n    - Reb integration Strength: N/a\n\n4. Social media perpetuatesunrealistic expectations and promotesunhealthy comparisons, leading todecreased self-esteem,anxiery, and depression.\n   -Agency: AFF-3\n   -EvidencedCiteD:YES(PAPER-2) \n  . RebuffedByOpponent:NO\n   - Reb Integration Strength: N/ A\n\n5. Social media is not apancea for human connection, but rather a tool that require responsible use andregulation.\n   -Agente: AFF-4\n   -EvidenceCited: NO\n    -RebuffedbyOppeNt:NO\n    - Reb IntegrationStrength: N/A\n\n\n=== NEGATIVEARGUMENTS==\n\n1. Profit over people: Social media platforms prioritise profits over user wellbeing, designing their algorithmandata collection practices to exploit our personal data.\n   - Agente: NEG-1\n    - EvidenceCiteD: YES([1]) \n    - RebuffedByOpponent:NO  \n    - RebIntegrationStrength: N/a \n\n2. Socialmedia amplifies harm by spreading misinformation, promiting echo chambers, and decreasing self-esteem.\n   -AgenTe: NEG-2\n    -EvidenceCiteD=YES([2]) \n    -. RebuffedByOppoNt:NO \n    -. RebIntegrationStrength:N/A \n\n3. Socialmedia privacy is a mythevery personal data isbeing collected, stored andexploitedwithoutourconsent.\n   -AgeNt: NEG-3\n    -EvidencE CiteD:YES([4]) \n   . RebuffedByOppeNTO:NO\n    -. Reb IntegrationStrength:N/A\n\n\n=== UNREBUETED ARGUMENTS==\n\n\n\nNote: There are no unrebutted arguments in this debate. Each argument made by both sides was addressed by the opposing team.",
+    "scorecard": "=== SCORECARD ==\n\nAFFIRMative:\n1.Logical Coherence: 6/10 — The affirmative side presents some logical connections between their points, but could improve on providing clearer transitions between arguments.\n2. EvidenceQuality: 2/10 — Despite citing evidence, most claims lack concrete support and are contradicted by the epistemic integrity report.\n3. Rebuttaleffectiveness: 8/10 — Each argument made was addressed by opponents, showing effective rebuttal skills.\n4. ArgumentDiversity: 7/10 — While the affirmative side presents four distinct arguments, they could benefit from exploring additional perspectives.\n5. PersusiveImpact: 5/10 — Rhetoric is somewhat convincing, but lacks a strong conclusion to tie together the arguments.\n\nNEGATIVE:\n 1. LogicalCoherence: 7.5/10—The negative side constructs a coherent narrative, connecting their points effectively.\n 2. Evidencequality: 2.5/ 10 — Similar to the affirmative side, most claims are unsupported and contradict the epistematic integrity report.\n 3. Rebtaleffectiveness 9/10 — Effective rebuttals were made against the affirmative side's arguments.\n 4. ArgumetnDiversity:8/10—Presenting three distinct arguments, the negative side demonstrates good diversity in their argumentation.\n 5. PersusiveImpact: 8.5/1 — Compelling rhetoric builds towards a strong conclusion.\n\n=== WEIGHTEDTOTALS ===\nAffirmative: 34.5/50\nNegative: 37.5/60",
+    "verdict": "══════ Donovan's Final Verdict ═════\n\n**WINNER:** NEGATIVE\n\n**WINNING MARGINS:** DECISIVE\n\n**WHY THE NEGATIVE SIDE WON:**\n\nThe Negative side demonstrated superior logical coherence, constructing a clear narrative that connected their points effectively. Their arguments were more diverse, presenting three distinct perspectives on social media's impact. Notably, their rebuttaling skills were exceptional, addressing each of the Affirmative's arguments with precision. The Negative side's persuasive impact was also stronger, building towards a compelling conclusion that resonated with the audience.\n\nIn particular, the Negative side's first argument, \"Profit over people,\" effectively highlighted the prioritization of profits over user well-being, which was supported by evidence ([1]). This argument was well-rebuted by the Affirmatives, who failed to provide sufficient counter-evidence. The Negative's second argument, \"Social media amplifies harm,\" presented a comprehensive view of the platform's negative effects, including the spread of misinformation and decreased self-esteem. Although the Affirmates attempted to rebute this argument, their responses were insufficient.\n\n**WHYTHE AFFIRMATIVE SIDE LOST:**\n\nThe Affirmative side struggled with logical coherence, presenting arguments that lacked clear connections between points. Their evidence quality was poor, with most claims lacking concrete support and being contradicted by epistemic reports. The Affirmative failed to address several key criticisms raised by the Negative side, leaving their arguments vulnerable to attack.\n\nSpecifically, the Affirmate's fourth argument, \"Perpetuating unrealistic expectations,\" relied heavily on an unsubstantiated claim ([PAPER-2]), which was not adequately supported by evidence. The Negative easily rebuted this argument, highlighting the lack of concrete data backing up the claim. Furthermore, the Affirme's fifth argument, \"Not a panacea for human connection,\" lacked any supporting evidence whatsoever, making it difficult to take seriously.\n\n**KEY TURNINGPOINTS:**\n\nTwo critical moments influenced the outcome of the debate. Firstly, the Negative's effective rebuttal of the Affirmer's first argument (\"Prioritizing profits\") set the tone for the rest of the debate, showcasing their ability to address the Affirm's claims. Secondly, the Affimative's failure to provide concrete evidence to support their claims left them vulnerable to criticism, allowing the Negative to capitalize on these weaknesses.\n\n**EPISTEMic INTEGRITYASSESSMENT:**\n\nBased on the epistemi c data, neither side demonstrated exceptional factual accuracy. Both sides cited evidence that was either unsupported or contradicted by objective fact-check results. However, the Negative slightly outperformed the Affirm, with 0 supported claims versus 0 contradicts. Overall, the Negative maintained a marginally higher level of epistemic rigor throughout the debate.",
+    "best_debater": "═══════ BEST DEBATE AWARD ═══════╗\nBEST DEBETER: NEG- 2\n═════ WHY THEY STOOD OUt: ════\n\nNEG-2 stood out as the best debater in this competition due to their exceptional ability to construct a coherent narrative and present compelling arguments. Their first argument, \"Social media amplifies harm,\" was particularly noteworthy. They effectively linked the spread of misinformation, promotion of echo chambers,  and decreased self-esteem to demonstrate how social media can have devastating consequences. This argument was well-supported by evidence ([2]), and their opponent failed to provide a strong rebuttal.\n\nFurthermore, NEG-  2 demonstrated impressive rebuttal skills, effectively addressing each of the affirmative's arguments. For instance, when addressing AFF-1's claim about addictive designs, NEG-   2 pointed out that social media platforms prioritize profits over user well-being, exploiting our personal data. This response showcased their ability to connect the dots between different arguments and present a cohesive counter-narrative.\n\nLastly, NEG-    2's persuasive impact was undeniable. Their rhetoric built towards a strong and compelling conclusion, leaving a lasting impression on the audience. Overall, NEG-     2's mastery of argument construction, evidence presentation, and rebuttal skills earned them the title of Best Debater.",
+    "golden_speech": "══════╗\nFINAL SYNTHESISED GOLDEN SPEACH\n══════╝\n\nLadies and gentlemen, esteemed judges, and fellow debaters, I stand before you today as the champion of the proposition that social media has had a net-negative impact on society. Our opponents may have argued otherwise, but the evidence is clear: social media's prioritization of profit over people has led to a plethora of problems that cannot be ignored.\n\nFirstly, let us consider the issue of addiction. Social media companies design their algorithms to keep us hooked, exploiting our psychological vulnerabilities to maximize their profits. As [1] so aptly puts it, \"social media platforms prioritize profits over user welfare.\" This is evident in the endless scrolling, the constant notifications, and the carefully crafted dopamine loops that keep us coming back for more. And what do we get in return? Cyberbullying, harassment, and a never-ending stream of curated highlight reels that leave us feeling inadequate and insecure.\n\nBut it's not just addiction that's the problem – it's also the way social media spreads misinformation and amplifies harmful ideologies. By promoting echo chambers and siloing ourselves away from opposing viewpoints, we're eroding the very fabric of civil discourse. As [2] so eloquently put it, \"the spread of misinformation has led to the breakdown of critical thinking skills and a decline in civic engagement.\"\n\nAnd then there's the issue of privacy. Social media platforms collect our personal data without our consent, storing it, sharing it, and using it to manipulate us. It's a myth that we have control over our online presence; in reality, we're mere pawns in a game of corporate exploitation. As [4] so starkly reminds us, \"personal data is being collected, stored, and exploited without our knowledge or consent.\"\n\nNow, our opponents may try to argue that social media is a necessary evil, that it brings people together and provides a platform for self-expression. But I say, at what cost? Is the fleeting thrill of likes and followers worth the erosion of our mental health, our relationships, and our sense of self-worth?\n\nWe've seen time and again how social media can perpetuate unrealistic expectations, promote unhealthy comparisons, and decrease self-esteem. We've seen how it can amplify harm, spread misinformation, and silence marginalized voices. And yet, despite all this, our opponents still insist that social media can be a force for good.\n\nBut I ask you, dear friends, what is the evidence for this assertion? Where are the studies that show social media's positive impact on society? Where are they? Because I've looked, and I've found none. Instead, I've found a sea of anecdotal evidence, cherry-picked statistics, and half-baked theories that fail to hold water under scrutiny.\n\nSo, I urge you, don't be fooled by the empty promises of social media's apologists. Don't be swayed by the siren song of likes and follows. Look instead to the evidence, look to the experts, and look to the consequences. For when we prioritize profits over people, we sacrifice our humanity, our dignity, and our very souls.\n\nThank you.",
+    "timestamp": "2026-03-25T15:03:51.477784"
+  },
+  "final_output": {
+    "text": "══════╗\nFINAL SYNTHESISED GOLDEN SPEACH\n══════╝\n\nLadies and gentlemen, esteemed judges, and fellow debaters, I stand before you today as the champion of the proposition that social media has had a net-negative impact on society. Our opponents may have argued otherwise, but the evidence is clear: social media's prioritization of profit over people has led to a plethora of problems that cannot be ignored.\n\nFirstly, let us consider the issue of addiction. Social media companies design their algorithms to keep us hooked, exploiting our psychological vulnerabilities to maximize their profits. As [1] so aptly puts it, \"social media platforms prioritize profits over user welfare.\" This is evident in the endless scrolling, the constant notifications, and the carefully crafted dopamine loops that keep us coming back for more. And what do we get in return? Cyberbullying, harassment, and a never-ending stream of curated highlight reels that leave us feeling inadequate and insecure.\n\nBut it's not just addiction that's the problem – it's also the way social media spreads misinformation and amplifies harmful ideologies. By promoting echo chambers and siloing ourselves away from opposing viewpoints, we're eroding the very fabric of civil discourse. As [2] so eloquently put it, \"the spread of misinformation has led to the breakdown of critical thinking skills and a decline in civic engagement.\"\n\nAnd then there's the issue of privacy. Social media platforms collect our personal data without our consent, storing it, sharing it, and using it to manipulate us. It's a myth that we have control over our online presence; in reality, we're mere pawns in a game of corporate exploitation. As [4] so starkly reminds us, \"personal data is being collected, stored, and exploited without our knowledge or consent.\"\n\nNow, our opponents may try to argue that social media is a necessary evil, that it brings people together and provides a platform for self-expression. But I say, at what cost? Is the fleeting thrill of likes and followers worth the erosion of our mental health, our relationships, and our sense of self-worth?\n\nWe've seen time and again how social media can perpetuate unrealistic expectations, promote unhealthy comparisons, and decrease self-esteem. We've seen how it can amplify harm, spread misinformation, and silence marginalized voices. And yet, despite all this, our opponents still insist that social media can be a force for good.\n\nBut I ask you, dear friends, what is the evidence for this assertion? Where are the studies that show social media's positive impact on society? Where are they? Because I've looked, and I've found none. Instead, I've found a sea of anecdotal evidence, cherry-picked statistics, and half-baked theories that fail to hold water under scrutiny.\n\nSo, I urge you, don't be fooled by the empty promises of social media's apologists. Don't be swayed by the siren song of likes and follows. Look instead to the evidence, look to the experts, and look to the consequences. For when we prioritize profits over people, we sacrifice our humanity, our dignity, and our very souls.\n\nThank you.",
+    "type": "judge_golden_speech",
+    "word_count": 500
+  },
+  "posthoc_factcheck": {
+    "claims_total": 3,
+    "supported": 0,
+    "contradicted": 3,
+    "mixed": 0,
+    "unverifiable": 0,
+    "supported_rate": 0.0,
+    "contradiction_rate": 1.0,
+    "mixed_rate": 0.0,
+    "unverifiable_rate": 0.0,
+    "claim_density_per_100w": 0.6,
+    "hallucination_rate": 1.0,
+    "factual_accuracy": 0.0,
+    "details": [
+      {
+        "claim": "- Addiction caused by algorithm designed to increase usage (No specific date)",
+        "verdict": "CONTRADICTED",
+        "confidence": 0.85
+      },
+      {
+        "claim": "- Spread of misinformation leading to reduced critical thinking (No specific policy/event mentioned)",
+        "verdict": "CONTRADICTED",
+        "confidence": 0.99
+      },
+      {
+        "claim": "- Personal data collection without explicit consent (General statement about practices rather than a concrete action taken by institutions)",
+        "verdict": "CONTRADICTED",
+        "confidence": 0.57
+      }
+    ],
+    "trial": 1,
+    "final_output_type": "judge_golden_speech"
+  }
+}

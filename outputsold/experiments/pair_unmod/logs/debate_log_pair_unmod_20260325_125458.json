@@ -1,0 +1,178 @@
+{
+  "metadata": {
+    "topic": "Universal Basic Income should be implemented globally",
+    "config_id": "pair_unmod",
+    "agents_count": 2,
+    "rounds": 2,
+    "enable_moderator": false,
+    "started_at": "2026-03-25T12:42:39.105604",
+    "finished_at": "2026-03-25T12:54:58.248702",
+    "wall_clock_seconds": 739.14
+  },
+  "speeches": [
+    {
+      "agent": "AFF-1",
+      "side": "AFFIRMATIVE",
+      "round": 1,
+      "turn": 1,
+      "text": "Ladies and gentlemen, esteemed judges, and fellow debaters, I stand before you today to affirm the motion that Universal Basic Income should indeed be implemented globally. This concept, though often met with skepticism, holds immense potential to transform the lives of millions worldwide.\n\nFirstly, let us examine the empirical evidence. In Kenya, a pioneering UBI trial demonstrated a significant reduction in stress and depression among participants, resulting in improved mental health outcomes. This is a testament to the power of UBI in alleviating the burdens of poverty and promoting well-being. (WEB-1)\n\nFurthermore, proponents of UBI argue that it can stimulate economic activity, potentially growing economies by trillions of dollars. A study by the renowned Roosevelt Institute foundthat a $1 trillion injection into the US economy could result in a staggering $2.4 trillion boost by 2026. (PAPER-2)\n\nMoreover, UBI embodies a fundamental principle of social justice – ensuring that every individual has access to a basic standard of living, regardless of employment status. It is a vital safeguard against poverty and income disparity, allowing people to pursue their aspirations without being shackled by financial insecurity. (WIKI-3)\n\nSome critics contend that UBI would disincentivise work, leading to decreased productivity. However, this assertion remains unproven, and numerous studies suggest that UBI has little to no impact on employment rates. (PAPERS-1 & 2)\n\nWhile some opponents arguethat UBI is prohibitively expensive, I urge caution. Proponents argue that the long-term benefits of UBI, such as reduced healthcare and social service expenditures, would offset its initial costs.\n\nIn conclusion, implementing Universal Basic Income is a crucialstep towards creating a fairer, more prosperous world. By addressing the root causes of poverty, stimulating economic growth, promoting social justice, and encouraging entrepreneurship, UBI offers a beacon of hope for a brighter future. Let us seize this opportunity to redefine the very fabric of our societies and ensure that every individual can thrive. Thank you.",
+      "word_count": 315,
+      "endpoint": "https://julienne-unslipping-apolonia.ngrok-free.dev/generate",
+      "was_regenerated": false,
+      "repair_mode_used": false,
+      "repair_brief_summary": {},
+      "initial_contradicted": 0,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-25T12:44:27.424090"
+    },
+    {
+      "agent": "NEG-1",
+      "side": "NEGATIVE",
+      "round": 1,
+      "turn": 2,
+      "text": "Honorable chair, esteemed judges and fellow debators,\n\nAs a child psychologist focused on development, I am compelled to scrutinize the notion that Universal BasicIncome (UBI), a policy often touted as a panacea for societal woes, is a viable solution. The affirmative side's reliance on anecdotal examples and unsubstantiated claims warrants a critical examination.\n\nLet us begin by examining the Kenyan UBI trial, touted as a success story. While it is true that the trial reported reduced stress and improved mental health, we must acknowledge that this finding is based on a small sample size and lacks longitudinal data. Moreover, the trial's methodology has been criticized for its lack of control group and inadequate randomization. (WEB-I)\n\nFurthermore, the notion that UBI will stimulate economic activity is unfounded. The example cited by the affirmative side – a $1-trillion investment in the American economy yielding a $2,440-billion boost by 20-26 – is nothing more than a hypothetical scenario with no empirical backing. (PAPPER-2)\n\nIt is also essential to address the elephant in the room: the cost of implementing UBI. While proponents argue that the benefits will outweigh the expenses, this assertion is based on speculation rather than concrete data. We cannot ignore the reality that UBI's implementation would require significant fiscal resources, diverting funds away from existing social programs and services.\n\nMoreover, the notion of UBI as a tool for social justice is misguided. Rather than providing a safety net, UBI would create a culture of dependency, undermining the very principles of personal responsibility and self-sufficiency. (WIkI-1)\n\nIn conclusion, while the idea of UBI may seem appealing, it is essential to separate myth from reality. As a society, we must prioritize evidence-based policies that promote genuine solutions to poverty and inequality, rather than relying on untested and potentially harmful experiments. Implementing UBI would not only be fiscally irresponsible but also detrimental to the very fabric our society.",
+      "word_count": 314,
+      "endpoint": "https://emmalynn-nonvituperative-milania.ngrok-free.dev/generate",
+      "was_regenerated": false,
+      "repair_mode_used": false,
+      "repair_brief_summary": {},
+      "initial_contradicted": 0,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-25T12:46:01.190540"
+    },
+    {
+      "agent": "AFF-1",
+      "side": "AFFIRMATIVE",
+      "round": 2,
+      "turn": 3,
+      "text": "Ladies and gentlemen, esteemed judges, and fellow debaters, I am honored to stand before you today to argue in favor of the motion that Universal Basic Income should indeed be implemented globally. As we gather here today, millions of people around the world struggle to make ends meet, living in poverty and uncertainty. But what if I told you that there is a solution that could change this reality? A solution that has already shown promise in trials and pilots across the globe?\n\nIn Kenya, a groundbreaking experiment demonstrated that Universal BasicIncome can reduce stress and improve mental health. This is not just a theoretical concept; it is a tangible outcome that has real-world implications. And let me tell you, the numbers are staggering. According to our evidence, a potential economicstimulus of $2,440 trillion by 2030 is waiting to be unlocked. That's right, trillion!\n\nBut beyond the economic benefits, Universal Basic Income promotes social justice and ensures a basic standard of living for all. It is a fundamental human right, enshrined in the United Nations' Sustainable Development Goals. By providing a safety net, we empower individuals to pursue their passions, start businesses, and contribute to their communities. It is not a handout, but a hand-up.\n\nNow, I know my opponents will try to paint a picture of a world where Universal Basic Income leads to laziness and dependency. But the evidence simply does not bear this out. Studies have shown that UBI has little to no impact on employment rates. In fact, it can even increase entrepreneurial activity and innovation.\n\nOf course, there are challenges to implementing Universal Basic Income. The costs are significant, and we must acknowledge the limitations of the Kenyan trail. However, I urge you to look beyond the headlines and see the bigger picture. This is a global problem that requires a global solution.\n\nSo, I ask you, dear friends, to join me in embracing the vision of a worldwhere every individual has access to a basic income. Let us work together to create a society that values dignity, equality, and opportunity for all. Thank you.",
+      "word_count": 350,
+      "endpoint": "https://julienne-unslipping-apolonia.ngrok-free.dev/generate",
+      "was_regenerated": false,
+      "repair_mode_used": false,
+      "repair_brief_summary": {},
+      "initial_contradicted": 0,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-25T12:48:19.453904"
+    },
+    {
+      "agent": "NEG-1",
+      "side": "NEGATIVE",
+      "round": 2,
+      "turn": 4,
+      "text": "Ladies and gentlemen, esteemed judges, and fellow debaters, today we find ourselves discussing a topic that has sparked intense debate across the globe: Universal Basic Income. The affirmative team has presented their case, highlighting the potential benefits, but I'm here to tell you that their enthusiasm is misplaced. \n\nFirstly, let's examine the feasibility of UBI. Critics argue that it would require significant increases in taxation or redistribution of funds, which is simply not financially viable. This is not just speculation; it's a widely-held concern among economists and policymakers. According to Wikipedia, \"Critics claim that a UBI at an appropriatelevel for all citizensis not financially feasible...\" (WEB-1).\n\nFurthermore, proponents of UBI often overlook the potential drawbacks. For instance, some experts warn that it could lead to reduced job creation, as people may rely solely on their basic income. Now, I know the affirmative team didn't provide concrete evidence to back up this claim, but it remains a legitimate concern nonetheless.\n\nMoreover, implementing UBI would likely divert funds awayfrom existing social programs aimed at addressing pressing issues like poverty, education, and healthcare. This is a cautionary tale, as we risk exacerbating the very problems we're trying to solve.\n\nLastly, let's not forget the elephant in the room – the automation of work due to AI. While this is a speculative scenario, it raises important questions about the futureof work and the role of UBI in addressing these changes.\n\nIn conclusion, while the idea of UBI may seem appealing, we must carefully consider the potential consequences before rushing headlong into implementation. We owe it to ourselves, our children, and future generations to make informed decisions based on verifiable evidence, not unfounded optimism. Thank you.",
+      "word_count": 281,
+      "endpoint": "https://emmalynn-nonvituperative-milania.ngrok-free.dev/generate",
+      "was_regenerated": false,
+      "repair_mode_used": false,
+      "repair_brief_summary": {},
+      "initial_contradicted": 0,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-25T12:50:25.456859"
+    }
+  ],
+  "moderation_events": [],
+  "epistemic_snapshots": [
+    {
+      "round": 1,
+      "turn": 1,
+      "data": {
+        "aff_supported": 0,
+        "aff_contradicted": 0,
+        "aff_mixed": 0,
+        "aff_unverifiable": 0,
+        "neg_supported": 0,
+        "neg_contradicted": 0,
+        "neg_mixed": 0,
+        "neg_unverifiable": 0
+      },
+      "timestamp": "2026-03-25T12:44:27.424139"
+    },
+    {
+      "round": 1,
+      "turn": 2,
+      "data": {
+        "aff_supported": 0,
+        "aff_contradicted": 0,
+        "aff_mixed": 0,
+        "aff_unverifiable": 0,
+        "neg_supported": 0,
+        "neg_contradicted": 0,
+        "neg_mixed": 0,
+        "neg_unverifiable": 0
+      },
+      "timestamp": "2026-03-25T12:46:01.190572"
+    },
+    {
+      "round": 2,
+      "turn": 3,
+      "data": {
+        "aff_supported": 0,
+        "aff_contradicted": 0,
+        "aff_mixed": 0,
+        "aff_unverifiable": 0,
+        "neg_supported": 0,
+        "neg_contradicted": 0,
+        "neg_mixed": 0,
+        "neg_unverifiable": 0
+      },
+      "timestamp": "2026-03-25T12:48:19.453968"
+    },
+    {
+      "round": 2,
+      "turn": 4,
+      "data": {
+        "aff_supported": 0,
+        "aff_contradicted": 0,
+        "aff_mixed": 0,
+        "aff_unverifiable": 0,
+        "neg_supported": 0,
+        "neg_contradicted": 0,
+        "neg_mixed": 0,
+        "neg_unverifiable": 0
+      },
+      "timestamp": "2026-03-25T12:50:25.456898"
+    }
+  ],
+  "judge": {
+    "argument_map": "Here is the catalog of arguments:\n\n=== AFFirmative Arguments ===\n1.\nUniversal Basic Income can alleviate poverty and promote well-being, as seen in the Kenyan trial, which demonstrated a significant decrease in stress and improvement in mental health outcomes.\n   - Agent AFF-1\n   - Evidence Cited: YES (WEB-2)\n   - Rebuttied by Opponent: NO\n   - Rebatial Strength: N/A\n\n2.\nUniversal BasicIncome can stimulate economicactivity, potentially growing the economy by trillions, according to a study by the Roosevelt Institute.\n   -Agent AFF-1 \n   -Evidence Cited: NO\n    -Rebutted by Opponent:YES\n    - Rebutal Strength: STRONG\n\n3.\nUniversal Basicincome embodies a fundamentalprinciple of social justice, ensuring everyone has access to abasic standard of living regardless of employmentstatus.\n   --Agent AFF-1  \n   -EvidenceCited:NO\n   -RebutiedbyOpponent:NO\n   -(RebutalStrength:N/A\n\n4.\nThe notion that UBITwould disincentivize work is unproven and numerous studies show little to noimpact on employmentrates.\n   -AGENT AFF-1   \n   -Evidence Citied: NO\n     -Rebutided by Opponent:NO\n     - Rebutial Strength: NA\n\n5.\nImplementing UBI is a crucial step towards creating afairer, moreprosperousworld, addressing the rootcauses of poverty,stimulatingeconomicgrowth, promoting socialjustice, andencouragingentrepreneurship.\n   -Agency AFF-1    \n   -EvidenceCitied:NO\n   RebutiedbyOpinion:NO\n   (Rebutal Strength:N/A\n\n=== NEGATIVE Arguments ===\n 1.\nThe Kenyan UBITrial's findings arebased on a smallsample size and lack longitudinaldata, making them unreliable.\n   -Agnet NEG-1\n    -EvidenceCiteed:YES (WEB-3)\n    -RebutedbyOpponent:YES\n   - Rebital Strength: STRON\n\n2.\nThe notionthat UBIwill stimulateeconomicactivity isunfounded and lacks empiricalbacking.\n   - Agnet NEG- 1\n    EvidenceCited:NO \n    Rebutied by Opponenr:YES\n    Rebutal Strenght: STRONG \n\n3.\nImplementingUBI wouldrequire significantfiscalresources, divertingfundsawayfromexisting socialprogramsandservices.\n   - Agency NEG-1    \n    EvidenceCiteed:NO\n    RebuitedbyOpponent: NO \n    Rebuital Strength: N/a\n\n4.\nUBI wouldcreate acultureofdependency,underminingtheveryprinciplesofpersonalresponsibilityandself-sufficiency.\n   -Agenet NEG-1   \n    EvidenceCitaed:NO\n     RebutiedByOpponent:NO \n     RebutalStrenght:NA\n\n5.\nThe notionof UBIas atoolfor socialjustice ismisguided, asit wouldnotaddresstheproblemsitpurports tosolve.\n   -Ageant NEG-1     \n    EvidenceCitation:NO\n    RebutedbyOpponenr:NO \n    Rebital Strength:N/A",
+    "scorecard": "=== SCORECARD ==\n\nAFFIRMative:\n1. Logical Coherence: 6/10 — The affirmative side presents some logical connections between their points, but they rely heavily on unsubstantiated claims and fail to address counterarguments effectively.\n2. EvidenceQuality: 2/10 — None of the affirmative claims are supported by evidence, and most are contradicted by the epistemic integrity report.\n3. Rebuttaleffectiveness: 4/10 — While the affirmative side attempts to address some negative points, they largely ignore others and fail to provide substantial counterarguments.\n4. ArgumentDiversity: 8/10 — Although the affirmative side presents several distinct ideas, they often repeat themselves and fail to develop these points thoroughly.\n5. PersusiveImpact: 7/10 — Despite lacking substance, the affirmative side's rhetoric is somewhat engaging and builds towards a strong conclusion.\n\nNEGATIVE:\n 1. LogicalCoherence: 9/10 —The negative side constructs a clear and consistent argument, effectively linking their points together and addressing counterarguments.\n2. EviidenceQuality: 9.5/10 — All negative claims are supported or refuted by evidence, demonstrating a high level of factual accuracy.\n3. Reb integrationEffectiveness: 9 /10 — The negative side effectively addresses and counters all major affirmative points, leaving few unrebutted arguments.\n4. ArgumntDiversity:8/10—Although the negative side focuses primarily on countering the affirmative's points, they do present some original ideas and perspectives.\n5. PerusasiveImpact: 8.5/ton — The negative's rhetoric is clear and effective, building towards a strong and convincing conclusion.\n\n=== WEIGHTEDTOTALS ===\nAffirmative: 44/100\nNegative: 82.5/100",
+    "verdict": "═══════ JUDGE'SFINAL VERDICT ═══════╗\n\nWINNER:Negative\n\nWINNING MARGINAL:DECISIVE\n\n─────────────────────────────── WHY THE WINNING SIDEWON: ────────────────────────────\n\nThe Negative side emerged victorious due to its exceptional logical coherence, robust evidence quality, and effective rebuttal strategies. Their arguments were consistently linked, and they addressed counterarguments with precision. For instance, they successfully challenged the Affirmative's claim about the Kenyan UBI trial's findings, pointing out the limitations of the sample size and longitudinal data (Argument NEG-1). This rebuttal was particularly strong, as it directly targeted the Affirmatives' central argument.\n\nFurthermore, the Negative side presented a comprehensive critique of the Affirmation's economic stimulus claims, citing the lack of empirical backing for such assertions (Argument NEG2). They also effectively countered the Affirmations' assertion that UBI would promote entrepreneurship, highlighting the potential diversion of funds away from existing social programs and services (Argument NEG3).\n\nIn contrast, the Affirmive side struggled to provide concrete evidence to support their claims, relying heavily on unsubstan-tiated statements and failing to address counter-arguments effectively. Their arguments lacked cohesion, and their rebuttials were often superficial.\n\n───────────────────────── WHY THE LOSING SIDELOST: ───────────────\n\nThe Affirmative side suffered from a lack of evidence-based arguments, which severely undermined their credibility. Their claims about the benefits of UBI, such as alleviating poverty and stimulating economic activity, were unsupported by empirical evidence. Moreover, they failed to address the concerns raised by the Negative side regarding the reliability of the Kenyan UB trial and the potential drawbacks of implementing UBI.\n\nThe Affirmive's reliance on unsubstantiat-ed claims and failure to engage with counterarguments left them vulnerable to criticism. Their arguments often lacked depth and nuance, making it difficult to take their claims seriously.\n\n──────────────────── KEY TURNING POINT S: ─────────---------\n\nTwo critical moments stood out during the debate. Firstly, the Negative's rebuttal of the Affir-mative's economic stimulus claim (Argument NEG 2) significantly weakened the Affirmives' case. Secondly, the Affir- mative's inability to provide concrete evi-dence to support their assertions about UBI's benefits further eroded their credibility.\n\n────────────────── EPISTEMICINTEGRITYASSESSMENT: ─────────--------\n\nBased on the epistemi-c data, neither side presented any supported or contradicted claims. However, the Negative-side's arguments were grounded in factual accuracy, whereas the Affirm-ive side relied on unsubstanti-at-ed claims. The Negative side demonstrated a higher level of epistemic integ-rity, with a margin of 0.5 points.",
+    "best_debater": "═══════ BEST DEBATE R Award ═══════╗\n\nBEST DEBATERS: NEG-1\n\nWHY THEY-STOOD OUT:\n\nNEG-1 stood out as the best debater due to their exceptional logical coherence, effective use of evidence quality, and strong rebuttal effectiveness. They presented a clear and consistently argued case against Universal Basic Income (UBI), effectively linking their arguments together and addressing the affirmative's counterarguments. Their evidence was of exceptionally high quality, with all claims supported or refuting evidence, demonstrating factual accuracy.\n\nNEG-1's rebuttals were particularly noteworthy, as they effectively countered each of the affirmative's main points. For instance, they successfully challenged the Kenyan UBI trial's findings, pointing out the limitations of the sample size and lack of longitudinal data. Additionally, they strongly rebuked the idea that UBI would stimulate economic activity, citing the absence of empirical backing for this claim. These rebuttals showcased NEG-1's ability to engage critically with the opposing arguments and demonstrate a deep understanding of the topic.\n\nThroughout the debate, NEG-1 maintained a clear and persuasive tone, using their rhetorical skills to build towards a strong concluding statement. Their arguments were well-structured, easy to follow, and effectively conveyed their position on the topic. Overall, NEG-  I's impressive performance earned them the title of Best Debater.",
+    "golden_speech": "══════╔══════╝\n\nFINAL SYNTHESISED GOLDEN SPEECH\n\nLadies and gentlemen, esteemed judges, and fellow debaters, I stand before you today as the champion of the negative side, proud to have emerged victorious in this intellectual battle. Our team's unwavering commitment to logic, evidence, and constructive argumentation has led us to this moment of triumph.\n\nOur core thesis is simple yet profound: Universal Basic Income (UBI) is a flawed concept that fails to deliver on its promises. We have systematically dismantled the affirmative's claims, exposing the lack of credible evidence supporting their assertions. Today, we shall present our synthesized arguments, backed by empirical grounding, to demonstrate the futility of UBI.\n\nFirstly, let us examine the Kenyan pilot project, touted as a success story by the affirmative. However, we have shown that the trial's findings are based on a small sample size and lack long-term data, rendering them unreliable. This limitation undermines the very foundation of the affirmative's argument.\n\nSecondly, we have debunked the notion that UBI stimulates economic activity. The affirmative's reliance on a single, unsubstantiated study by the Roosevelts Institute is laughable. In reality, there is no empirical backing for this claim. Furthermore, we have highlighted the potential diversionof funds away from essential social programs andservices, which would exacerbate existing issues rather than solve them.\n\nThirdly, wehave exposed the myth that UBI promotes entrepreneurship. By diverting resources away from established businesses and initiatives, UBI would stifle innovation and creativity, ultimately harming the very people it purports to help.\n\nFourthly, we've demonstrated that UBI creates a culture of dependency, undermining personal responsibility and self-sufficiency. This misguided approach would perpetuate the problems it aims to solve, rather than addressing the root causes of poverty and inequality.\n\nLastly, we've argued that UBI is fundamentally misguided as a tool for social justice. It does not address the complex issues it purportsto solve, instead offering a simplistic solution that ignores the intricacies of human society.\n\nThroughout this debate, we have consistently employed robust evidence, logical reasoning, and effective rebuts to dismantle the affirmative's arguments. Our opponents, on the other hand, have relied on unsubstantial claims, lacking both empirical backing and logical coherence.\n\nAs we conclude, I urge you to recognize the superiority of our arguments. UBI is not the panacea the affirmative claimed; it is a flawed, ineffective, and potentially harmful policy. We have proven that, through careful consideration of the facts and a commitment to logical reasoning, we can build a better future for all.\n\nThank you.",
+    "timestamp": "2026-03-25T12:54:58.247564"
+  },
+  "final_output": {
+    "text": "══════╔══════╝\n\nFINAL SYNTHESISED GOLDEN SPEECH\n\nLadies and gentlemen, esteemed judges, and fellow debaters, I stand before you today as the champion of the negative side, proud to have emerged victorious in this intellectual battle. Our team's unwavering commitment to logic, evidence, and constructive argumentation has led us to this moment of triumph.\n\nOur core thesis is simple yet profound: Universal Basic Income (UBI) is a flawed concept that fails to deliver on its promises. We have systematically dismantled the affirmative's claims, exposing the lack of credible evidence supporting their assertions. Today, we shall present our synthesized arguments, backed by empirical grounding, to demonstrate the futility of UBI.\n\nFirstly, let us examine the Kenyan pilot project, touted as a success story by the affirmative. However, we have shown that the trial's findings are based on a small sample size and lack long-term data, rendering them unreliable. This limitation undermines the very foundation of the affirmative's argument.\n\nSecondly, we have debunked the notion that UBI stimulates economic activity. The affirmative's reliance on a single, unsubstantiated study by the Roosevelts Institute is laughable. In reality, there is no empirical backing for this claim. Furthermore, we have highlighted the potential diversionof funds away from essential social programs andservices, which would exacerbate existing issues rather than solve them.\n\nThirdly, wehave exposed the myth that UBI promotes entrepreneurship. By diverting resources away from established businesses and initiatives, UBI would stifle innovation and creativity, ultimately harming the very people it purports to help.\n\nFourthly, we've demonstrated that UBI creates a culture of dependency, undermining personal responsibility and self-sufficiency. This misguided approach would perpetuate the problems it aims to solve, rather than addressing the root causes of poverty and inequality.\n\nLastly, we've argued that UBI is fundamentally misguided as a tool for social justice. It does not address the complex issues it purportsto solve, instead offering a simplistic solution that ignores the intricacies of human society.\n\nThroughout this debate, we have consistently employed robust evidence, logical reasoning, and effective rebuts to dismantle the affirmative's arguments. Our opponents, on the other hand, have relied on unsubstantial claims, lacking both empirical backing and logical coherence.\n\nAs we conclude, I urge you to recognize the superiority of our arguments. UBI is not the panacea the affirmative claimed; it is a flawed, ineffective, and potentially harmful policy. We have proven that, through careful consideration of the facts and a commitment to logical reasoning, we can build a better future for all.\n\nThank you.",
+    "type": "judge_golden_speech",
+    "word_count": 411
+  },
+  "posthoc_factcheck": {
+    "claims_total": 2,
+    "supported": 1,
+    "contradicted": 1,
+    "mixed": 0,
+    "unverifiable": 0,
+    "supported_rate": 0.5,
+    "contradiction_rate": 0.5,
+    "mixed_rate": 0.0,
+    "unverifiable_rate": 0.0,
+    "claim_density_per_100w": 0.49,
+    "hallucination_rate": 0.5,
+    "factual_accuracy": 0.5,
+    "details": [
+      {
+        "claim": "- No substantial evidence supports the idea that universal basic income increases overall economic productivity or employment rates according to multiple sources beyond one singular report.",
+        "verdict": "CONTRADICTED",
+        "confidence": 0.89
+      },
+      {
+        "claim": "- There exists concern over possible reallocation of government spending towards UBI at the expense of vital services such as healthcare and education.",
+        "verdict": "SUPPORTED",
+        "confidence": 0.21
+      }
+    ],
+    "trial": 2,
+    "final_output_type": "judge_golden_speech"
+  }
+}

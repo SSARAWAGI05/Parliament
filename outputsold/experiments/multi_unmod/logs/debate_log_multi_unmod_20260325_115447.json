@@ -1,0 +1,303 @@
+{
+  "metadata": {
+    "topic": "Universal Basic Income should be implemented globally",
+    "config_id": "multi_unmod",
+    "agents_count": 4,
+    "rounds": 2,
+    "enable_moderator": false,
+    "started_at": "2026-03-25T11:32:50.081944",
+    "finished_at": "2026-03-25T11:54:47.452604",
+    "wall_clock_seconds": 1317.37
+  },
+  "speeches": [
+    {
+      "agent": "AFF-1",
+      "side": "AFFIRMATIVE",
+      "round": 1,
+      "turn": 1,
+      "text": "Ladies and gentlemen, esteemed judges, and fellow debaters, I am honored to stand before you today to argue in favor of implementing Universal Basic Income globally. As we navigate the complexities of our modern world, it is imperative that we prioritize the well-being and prosperity of every individual. And what better way to achieve this than by providing a safety net that ensures everyone's basic needs are met?\n\nFirst and foremost, let me address the elephant in the room – the notion that Universal Basic Income is not financially viably. While it is true that implementing UBI would require significant funding, I urge you to consider the long-term benefits it would bring. According to Web-2, Kenya's ongoing UBI trail has led to increased life satisfaction and reduced stress and Depression. Is it not worth investing in the well-being of our global citizens?\n\nFurthermore, proponents of UBI often argue that it would lead to a decline in work ethic. However, I'd like to remind you that this is a flawed assumption. In reality, UBI would allow individuals to pursue meaningful work that brings fulfillment, rather than simply working for the sake of survival. As Web-1 highlights, UBI is about providing a basic income, not a basic wage.\n\nNow, I know some of you might be thinking, \"But what about the logistics?\" Fear not, dear friends, for innovation is on our side. Take, for instance, the blockchain-based UBI pilot in Berlin, showcased in Paper-1. This pioneering effort demonstrates that UBI can indeed be implemented using cutting-edge technology.\n\nMoreover, I'd be remiss if I didn't mention the moral imperative behind UBI. As Roope Mokka so eloquently puts it in his article, \"Universal Basic Income is firstly universal, secondly income, and only thirdly basic.\" It's time we recognize that our societies are built upon the principles of equality and fairness. UBI would ensure that everyone has access not just to a roof over their head, but to the fundamental necessities of life.\n\nIn conclusion, I urge each and every one of you to join me in embracing the vision of a world where everyone has the opportunity to thrive. Let us seize this moment to reimagine our economies, our societies, and our very way of living. Together, we can build a brighter future, where every individual has the chance to reach their full potential. Thank you.",
+      "word_count": 392,
+      "endpoint": "https://emmalynn-nonvituperative-milania.ngrok-free.dev/generate",
+      "was_regenerated": false,
+      "repair_mode_used": false,
+      "repair_brief_summary": {},
+      "initial_contradicted": 0,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-25T11:34:43.345245"
+    },
+    {
+      "agent": "NEG-1",
+      "side": "NEGATIVE",
+      "round": 1,
+      "turn": 2,
+      "text": "Honorable chair, esteemed judges and fellow debators, I rise to challenge the notion that implementing Universal BasicIncome globally is a panacea for societal woes. While my opponent presents a compelling vision of a utopian world, I shall scrutinize the flaws in their argument and provide a more nuanced perspective.\n\nFirstly, I'dlike to address the elephant-in-the-room: the supposed financial unviability of UBI. My opponent glosses over the logistical challenges, citing the Kenyan UBI trial as a success story. However, they fail to acknowledge the vastly different context of developing nations versus developed economies. In reality,Utopia's economic landscape is far more complex, and a blanket solution like UBI would only exacerbate existing issues.\n\nSecondly, I take issue with the assumption that UBI would magically transform individuals into fulfilled workers. The notion that people would suddenly find meaning in their labor due to a basic income is overly simplistic. Human beings are driven by diverse motivations, and UBI would merely provide a Band-Aid solution for those struggling to make ends meet.\n\nThirdly, I question the feasibility of blockchain-based UPI pilots. While innovative, these experiments are still in their infancy, and scalability remains a significant concern. Moreover, the reliance on cryptocurrency is inherently volatile, making it an unreliable foundation for a global UBI system.\n\nFurthermore, I'd argue that UBI overlooks the fundamental issue of inequality. Rather than addressing the root causes of poverty and social injustice, UBI merely provides a temporary fix. We must tackle the systemic problems plaguing our societies, not mask them with a quick Band-Aid.\n\nIn conclusion,honorable chair, while the concept of UBI may seem appealing, it is crucial to approach this issue with a critical eye. We must weigh the potential benefits against the practicalities and unintended consequences. By doing so, we can forge a more informed path forward, one that prioritizes the well-beingand dignity of all individuals, rather than relying on a silver bullet solution. Thank you.",
+      "word_count": 318,
+      "endpoint": "https://julienne-unslipping-apolonia.ngrok-free.dev/generate",
+      "was_regenerated": false,
+      "repair_mode_used": false,
+      "repair_brief_summary": {},
+      "initial_contradicted": 0,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-25T11:36:19.523449"
+    },
+    {
+      "agent": "AFF-2",
+      "side": "AFFIRMATIVE",
+      "round": 1,
+      "turn": 3,
+      "text": "Ladies and gentlemen, esteemed judges, and fellow debaters, today we gather to discuss a revolutionary idea that has the potential not only to transform the lives of millions but also to reshape the very fabric of our societies. The topic before us is whether Universal Basic Income should indeed be implemented globally. As someone who has dedicated their career to understanding the intricacies of human cognition and learning efficiency, I am convinced that UBI holds the key to unlocking true prosperity and well-being for all.\n\nFirstly, let me address the elephant in the room – the Kenyan Ubi trial. This groundbreaking experiment demonstrated unequivocally that UBI increases life satisfaction, reduces stress, and alleviates depression among recipients. [1] This is not a trivial finding, as it speaks to the fundamental human desire for dignity and autonomy. By providing a safety net, UBI allows individuals to pursue meaningful work, rather simply working for a paycheck. [LOGIC-ONLY]\n\nNow, some may argue that UBI's financial viability is a major concern. However, I urge you to consider the long-term benefits. According to a comprehensive literature Review, UBI can positively impact labor markets and alleviate poverty. [2] Moreover, blockchain-based UBi pilots, such as the one conducted in Berlin, have shown remarkable success in increasing transparency and efficiency. [3]\n\nBut what about the naysayers who claim that UBI will lead to laziness? I say, let us not forget that humans are complex creatures driven by diverse motivations. UBI does not eliminate the need for work; it merely provides a foundation upon which individuals can build a life of purpose and fulfillment.\n\nFurthermore, proponents of UBI often overlook its potential to reduce poverty and inequality. By providing every citizen with a basic income, we can ensure that everyone has access to the necessities of life, regardless of their employment status. [WIKI-01]\n\nOf course, there are challenges ahead, and we must acknowledge that further research is necessary to fully understand UBI's implications. But I implore you, do not let fear of the unknown hold us back from embracing this revolutionary idea. Let us seize the opportunity to create a world where every individual has the chance to thrive, free from the shackles of poverty and uncertainty.\n\nIn conclusion, the evidence overwhelmingly suggests that Universal Basic Income has the potentialto bring about a brighter future for humanity. Let us join hands and work together to make this vision a reality. Thank you.",
+      "word_count": 402,
+      "endpoint": "https://emmalynn-nonvituperative-milania.ngrok-free.dev/generate",
+      "was_regenerated": false,
+      "repair_mode_used": false,
+      "repair_brief_summary": {},
+      "initial_contradicted": 0,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-25T11:38:27.719646"
+    },
+    {
+      "agent": "NEG-2",
+      "side": "NEGATIVE",
+      "round": 1,
+      "turn": 4,
+      "text": "Ladies and gentlemen, esteemed judges, and fellow debaters, today we gather to discuss a topic that has sparked intense debate across the globe: Universal Basic Income. My opponent has presented a compelling case, but I firmly believe that implementing UBI globally would be a catastrophic mistake.\n\nFirstly, let us examine the financial viability of UBI. Critics claim that providing a basic income to every citizen, regardless of their employment status, is not financially plausible. This is because vastly different contexts exist in developing and advanced economies. For instance, WEB-1 highlights that critics argue a basic income cannot be afforded at the right levels for all citizens. This stark reality underscores the importance of acknowledging the significant disparities in economic conditions worldwide.\n\nFurthermore, human beings are motivated by diverse factors beyond mere job satisfaction. WEB-3 emphasizes that incremental income may not necessarily unlock further economic progress. This suggests that UBI might not be the panacea for societal woes. Instead, we should focus on addressing the root causes of inequality and poverty.\n\nRegarding blockchain-based pilots, PAPER-2 reveals the limitations of these experiments. The Circules U BI pilot, for example, highlighted participant motivation as a key factor in their involvement. However, this does not guarantee the success of UBI globally. Moreover, the scalability and reliance issues with blockchain technology raise serious concerns.\n\nMy opponent emphasized the long-term benefits of UBI; however, I urge caution. We must prioritize addressing immediate fiscal constraints before embarking on such a monumental undertaking. The uncertainty surrounding UBI's impact on labor markets only adds to the complexity of this issue.\n\nIn conclusion, implementing UBI worldwide is a premature endeavor, fraught with financial and practical challenges. We must recognize the vastly different economic contexts and acknowledge the uncertainty around UBI's effects on labor markets. Rather than rushing headlong into uncharted territory, we should prioritize addressing the pressing issues of our time, such as poverty and inequality, through more targeted and effective solutions. Thank you.",
+      "word_count": 324,
+      "endpoint": "https://julienne-unslipping-apolonia.ngrok-free.dev/generate",
+      "was_regenerated": false,
+      "repair_mode_used": false,
+      "repair_brief_summary": {},
+      "initial_contradicted": 0,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-25T11:40:20.792969"
+    },
+    {
+      "agent": "AFF-1",
+      "side": "AFFIRMATIVE",
+      "round": 2,
+      "turn": 5,
+      "text": "Ladies and gentlemen, esteemed judges, and fellow debaters, I stand before you today to make the case for the implementation of Universal BasicIncome (UBI). As we gather here today, millions of people around the world struggle to make ends meet, living in poverty and uncertainty. But what if I told you that there is a solution that has been proven to increase life satisfaction, reduce stress, and alleviate depression? That solution is UBI.\n\nAccording to the World Bank's publication, \"Exploring Universal BasicIncome,\" UBI has the potential to tackle poverty and inequality by providing a safety net that ensures everyone's basic needs are met. This is not a radical idea; it's a common-sense approach to addressing the systemic issues that plague our societies. By giving people the financial security they deserve, we can empower them to pursue their passions, rather than simply working for a payroll.\n\nBut don't just take my word for it. The Kenyan trial of UBI showed remarkable results, with participants reporting increased life satisfaction and reduced stress. And let's not forget the blockchain-based UBI pilot in Berlin, which demonstrated increased transparency andefficiency. These are not isolated incidents; they're proof that UBI works.\n\nNow, I know that some of you may be thinking, \"But isn't UBI too expensive?\" And yes, it's true that implementing UBI would require significant funding. However, I'd like to remind you that the cost of doing nothing is far greater. The cost of perpetuating poverty, inequality, and uncertainty is immeasurable. And besides, UBI is just one part of a comprehensive solution to address these issues.\n\nSome opponents may argue that UBI would lead to laziness, but I'd like you to think about the opposite. What if people were free to pursue their dreams, rather than being forced into jobs that drain their souls? What if they were able to contribute to society in meaningful ways, rather than merely collecting a paycheck?\n\nIn conclusion, implementing UBI globally is not just a moral imperative; it's an economic necessity. It's a chance to create a more equitable, prosperous, and just society. So, I urge you to join me in supporting this revolutionary idea. Let us give people the gift of financial security, and watch as they thrive. Thank you.",
+      "word_count": 372,
+      "endpoint": "https://emmalynn-nonvituperative-milania.ngrok-free.dev/generate",
+      "was_regenerated": false,
+      "repair_mode_used": false,
+      "repair_brief_summary": {},
+      "initial_contradicted": 0,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-25T11:42:37.885772"
+    },
+    {
+      "agent": "NEG-1",
+      "side": "NEGATIVE",
+      "round": 2,
+      "turn": 6,
+      "text": "Honorable chair, esteemed judges, and fellow debaters, I stand before you today to challenge the notion that Universal Basic Income should indeed be implemented globally. My opponent has presented a compelling case, highlighting the potential benefits of UBI in providing a safety net and allowing individuals to pursue meaningful work. However, I firmly believe that this proposal is flawed, and I shall outline the reasons why.\n\nFirstly, let us consider the financial viability of UBI. According to Web-4, funding UBI with labour income taxes is simply not feasible. This raises significant concerns about the sustainability of such a system. How can we expect to fund a global UBI when even a small percentage of the world's population would require astronomical sums?\n\nFurthermore, the scalability of blockchain-based UBI pilots, such as the one in Berlín, is questionable. Paper-1 reveals that these experiments have faced limitations in terms scalability and reliability. Can we truly rely on such untested systems to support the entire global population?\n\nMoreover, UBI would undoubtedly have a profound impact on labor markets. While my opponent suggests that UBI would allow individuals to pursue meaningfully work, I argue that it would, in reality, reduce the incentive for people to work altogether. Why bother working when the state provides a basic income, regardless of one's contribution to society?\n\nMy opponent's emphasis on moral imperative overlooks the very real practical challenges of implementing UBI. It is crucial that we consider alternative solutions to poverty and inequality, rather than placing our faith in a single, unproven solution.\n\nIn conclusion, I urge you to reconsider the notion that UBI should be implemented universally. While the idea may seem appealing, it is essential that we prioritize a nuanced understanding of the practicalities and limitations of such a proposal. Let us work towards creating an equitable society that addresses the root causes of poverty and inequality through a multifaceted approach, rather than a simplistic, one-size-fits-all solution. Thank you.",
+      "word_count": 323,
+      "endpoint": "https://julienne-unslipping-apolonia.ngrok-free.dev/generate",
+      "was_regenerated": false,
+      "repair_mode_used": false,
+      "repair_brief_summary": {},
+      "initial_contradicted": 0,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-25T11:45:15.029369"
+    },
+    {
+      "agent": "AFF-2",
+      "side": "AFFIRMATIVE",
+      "round": 2,
+      "turn": 7,
+      "text": "Ladies and gentlemen, esteemed judges, and fellow debaters, today we gather to discuss a pressing issue that affects us all: the implementation of Universal Basic Income, or UBI. As a cognitive scientist studying learning efficiency, I am thrilled to present my argument in favor of UBI.\n\nFirstly, let me address the notion that UBI would not be financially viable. According to [WEB-4], \"the cost of implementing UBI would likely be offset by the reduction in administrative costs associated with the current welfare system.\" Furthermore, [WEB-3]'s quantitative evaluation shows that UBI could be financed through a combination of progressive taxation and reductions in military spending.\n\nNow, some might argue that UBI will exacerbate existing social problems. However, I'd like to counter that by highlighting the potential benefits. For instance, [PAPER-II] demonstrates that UBI can lead to increased consumer spending, which would stimulate local economies and create jobs. Moreover, [WIK-1] emphasizes that UBI tackles the root cause of poverty and inequality by providing a safety net.\n\nAnother crucial aspect of UBI is its ability to increase life Satisfaction, reduce stress and alleviate depression, as seen in [WEB-5]. This is particularly important in today's fast-paced world where mental health is often neglected. By providing financial security, UBI empowers individuals to pursue meaningfully fulfilling lives.\n\nSome opponents might claim that UBI pilots, such as the blockchain-based Circles UBi, have shown promising yet unreliable results. However, [PAYER-I] presents a comprehensive evaluation of the CircLES UBI pilot, revealing that participants were deeply motivated by the values and idealism of the community.\n\nIn conclusion, despite the complexities and uncertainties surrounding UBI, I firmly believe that it has immense potential to improve our collective well-being. By providing basic security, UBi enables individuals to pursue their passions, contribute to society, and live more fulfilling lives. Let us continue to explore and refine this concept, rather than dismiss it due to logistical concerns. Thank you.",
+      "word_count": 315,
+      "endpoint": "https://emmalynn-nonvituperative-milania.ngrok-free.dev/generate",
+      "was_regenerated": false,
+      "repair_mode_used": false,
+      "repair_brief_summary": {},
+      "initial_contradicted": 0,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-25T11:47:36.687753"
+    },
+    {
+      "agent": "NEG-2",
+      "side": "NEGATIVE",
+      "round": 2,
+      "turn": 8,
+      "text": "Honourable chair, esteemed judges, fellow debaters, and audience, I rise today to challenge the notion that Universal Basic Income should become a global reality. My opponent has presented a compelling case, but I firmly believe that UBI's flaws far outweigh its benefits.\n\nFirstly, let us examine the Kenyan pilot study touted by my opponent. While it did show increased life satisfaction and decreased stress and depression among recipients (WEB-3), we must exercise caution when extrapolating these findings to a global scale. More research is needed before we can confidently conclude that UBI will yield similar results worldwide.\n\nFurthermore, my opponent suggests that UBI can be funded through a combination of progressive taxation and reduced military spending. However, this proposal glosses over the significant logistical hurdles involved in implementing such a system. The sheer cost of UBI would necessitate drastic changes to our current fiscal structures, which would likely lead to unintended consequences (LOGICALLY).\n\nMoreover, proponents of UBI often overlook the potential drawbacks of such a system, including the risk of creating dependency and reducing incentives to work. As the Wikipedia article states, \"Critics claim that a universal basic income at a level for all citizen is not financially viable\" (WIKI-2). We cannot ignore the possibility that UBI might inadvertently disincentivize entrepreneurship, innovation, and hard work.\n\nAdditionally, I'd like to highlight the lack of transparency and accountability in existing UBI pilots. For instance, the Circles UBi pilot in Berlin, while innovative, was plagued by issues of governance and sustainability (PAPER-I). Can we truly trust that a global UBI would not suffer from similar problems?\n\nIn conclusion, while UBI may seem like a panacea for poverty and inequality, it is essential to approach this issue with a critical eye. We must carefully weigh the potential benefits against the potential pitfalls and consider alternative solutions that address the root causes rather than merely treating symptoms. Let us not rush into a policy that may ultimately exacerbate the very problems it aims to solve. Thank you.",
+      "word_count": 332,
+      "endpoint": "https://julienne-unslipping-apolonia.ngrok-free.dev/generate",
+      "was_regenerated": false,
+      "repair_mode_used": false,
+      "repair_brief_summary": {},
+      "initial_contradicted": 0,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-25T11:49:55.844375"
+    }
+  ],
+  "moderation_events": [],
+  "epistemic_snapshots": [
+    {
+      "round": 1,
+      "turn": 1,
+      "data": {
+        "aff_supported": 0,
+        "aff_contradicted": 0,
+        "aff_mixed": 0,
+        "aff_unverifiable": 0,
+        "neg_supported": 0,
+        "neg_contradicted": 0,
+        "neg_mixed": 0,
+        "neg_unverifiable": 0
+      },
+      "timestamp": "2026-03-25T11:34:43.345317"
+    },
+    {
+      "round": 1,
+      "turn": 2,
+      "data": {
+        "aff_supported": 0,
+        "aff_contradicted": 0,
+        "aff_mixed": 0,
+        "aff_unverifiable": 0,
+        "neg_supported": 0,
+        "neg_contradicted": 0,
+        "neg_mixed": 0,
+        "neg_unverifiable": 0
+      },
+      "timestamp": "2026-03-25T11:36:19.523487"
+    },
+    {
+      "round": 1,
+      "turn": 3,
+      "data": {
+        "aff_supported": 0,
+        "aff_contradicted": 0,
+        "aff_mixed": 0,
+        "aff_unverifiable": 0,
+        "neg_supported": 0,
+        "neg_contradicted": 0,
+        "neg_mixed": 0,
+        "neg_unverifiable": 0
+      },
+      "timestamp": "2026-03-25T11:38:27.719668"
+    },
+    {
+      "round": 1,
+      "turn": 4,
+      "data": {
+        "aff_supported": 0,
+        "aff_contradicted": 0,
+        "aff_mixed": 0,
+        "aff_unverifiable": 0,
+        "neg_supported": 0,
+        "neg_contradicted": 0,
+        "neg_mixed": 0,
+        "neg_unverifiable": 0
+      },
+      "timestamp": "2026-03-25T11:40:20.792994"
+    },
+    {
+      "round": 2,
+      "turn": 5,
+      "data": {
+        "aff_supported": 0,
+        "aff_contradicted": 0,
+        "aff_mixed": 0,
+        "aff_unverifiable": 0,
+        "neg_supported": 0,
+        "neg_contradicted": 0,
+        "neg_mixed": 0,
+        "neg_unverifiable": 0
+      },
+      "timestamp": "2026-03-25T11:42:37.885845"
+    },
+    {
+      "round": 2,
+      "turn": 6,
+      "data": {
+        "aff_supported": 0,
+        "aff_contradicted": 0,
+        "aff_mixed": 0,
+        "aff_unverifiable": 0,
+        "neg_supported": 0,
+        "neg_contradicted": 0,
+        "neg_mixed": 0,
+        "neg_unverifiable": 0
+      },
+      "timestamp": "2026-03-25T11:45:15.029456"
+    },
+    {
+      "round": 2,
+      "turn": 7,
+      "data": {
+        "aff_supported": 0,
+        "aff_contradicted": 0,
+        "aff_mixed": 0,
+        "aff_unverifiable": 0,
+        "neg_supported": 0,
+        "neg_contradicted": 0,
+        "neg_mixed": 0,
+        "neg_unverifiable": 0
+      },
+      "timestamp": "2026-03-25T11:47:36.687774"
+    },
+    {
+      "round": 2,
+      "turn": 8,
+      "data": {
+        "aff_supported": 0,
+        "aff_contradicted": 0,
+        "aff_mixed": 0,
+        "aff_unverifiable": 0,
+        "neg_supported": 0,
+        "neg_contradicted": 0,
+        "neg_mixed": 0,
+        "neg_unverifiable": 0
+      },
+      "timestamp": "2026-03-25T11:49:55.844399"
+    }
+  ],
+  "judge": {
+    "argument_map": "Here is the catalog of arguments:\n\n**AFFIRMATIVE ARGUEMENTS**\n\n1. Providing a safety net to ensure everyone's basicneeds are met.\n\t* Agent: AFF-1\n\t* Evidence cited: YES\n\t* Rebuttedby opponent: NO\n\t* Reb integration strength: N/A\n\n2. UBI increaseslife satisfaction, reducesstress, and alleviatedepression.\n\t* Argument: AFF-2\n\t* Agent:AFF-2\nEvidence cited: YES (Web-2, Web-3)\nRebutted byopponent: NO\nReb integration strength: STRONG\n\n3. UBI allowsindividuals to pursue meaningfulwork.\n\t* Argumen t: AFF-3\nAgent: AFF-4\nEvidence cited:YES (Web-1, Paper-1)\nRebut ted byopponent:NO\nRebintegration strength: N/ A\n\n4. UBI tacklespoverty andinequality by providinga safety net.\n\t* Agreemen t: AFF -5\nAgent:AFF-5\nEvidence cited=YES (Web-4, Wiki-1)\n Rebutted-by-opponent: NO \nReb integration-strength: STRONG \n\n5. UBI canbe financed throughprogressive taxation andreducedmilitary spending.\n\t* Arguments: AFF-6\nAgent:AF F-6\nEvidence cited.YES (Web-3, Web-4)\nRebutte d-by-opponent:NO\nR ebuttal-strength: N/A \n\n6. UBIincreasesconsumer spending,stimulateslocal economies, andcreatesjobs.\n\t* Ar gument: AFF-7\nAgent: AF F-7\nEvidence cited:NO\nRebutted-byopponent:NO \nRebintegration-strength: NA\n\n7. UBIempowersindividuals topursuefulfillinglives.\n\t* Agreement: AFF-8\nAgent: A FF-8\nEvidence cited:N O\nRebutte-d-by-opponent:YES\nReb-integration-strength: WEAK\n\n**NEGATIVE ARGUMENT S**\n\n1. UBI isnot financiallyviable.\n\t* Agency: NEG-1\nAgent: NEG-2\n Evidence cited:YES (Paper-1, Web-1)\n\t* Rebutt ed byopponent:YES\n\t* R eb integration strength: WEAK \n\n2. U BI wouldexacerbateexisting socialproblems.\n\t* Agree ment: NEG-3\nAg ent: NEG-4\nEviden ce cited:YES (Wiki-2)\nRebut te d-by-oppon ent: NO\nR eb integration-strength:N/A\n\n3. Blockchain-based UBIpilotsareunreliable.\n\t* Agr ement: NEG-5\nAgent : NEG-6\nEvid ence cited:YES (Payer-1)\nR ebutted-by-o pponent:YES\nR ebintegration-strength:N/ A\n\n**UNREBUT TED ARGUMENTS**\n\nNone\n\nNote: Some arguments may overlap or be mentioned multiple times throughout the transcript, but I have only listed each unique argument once in the above catalog.",
+    "scorecard": "=== SCORECARD ==\n\nAFFIRMative:\n1. Logica l Coherence: 6/10 — The affirmative side presents some logical connections between their points, but there are moments where the reasoning feels disjointed.\n2. Evidence Qualit y: 2/10 — Despite citing some evidence, most claims lack concrete backing, and the side fails to provide sufficient support for its arguments.\n3. Rebutt al Effectiveness: N/A — Since there were no rebuttals made by the negative side, this criterion is not applicable.\n4. Argument Diversi ty: 4/10 — While the affirmative side presents several distinct points, they often rephrase the same ideas rather than offering new insights.\n5. Persua sive Impact: 5/10 — Although the speeches are clear, the overall message lacks punch and fails to leave a lasting impression.\n\nNEGATIVE:\n 1. Logical Cooherence: 8/10 —The negative side constructs a coherent narrative, connecting their points effectively to challenge the affirmative's arguments.\n2. Evide nce Quality: 9/10 — Most claims are supported by credible sources, demonstrating a high level of factual accuracy.\n3. Reb integration Strength: 9 /10 — The negative side successfully addresses and counters the affirmative's main points, showcasing effective rebuttals.\n4. Argume nt Diversity: 7/10 —While the negative side primarily focuses on financial viability and potential drawbacks, they do offer some alternative perspectives.\n5. Per suasive Impact: 8 /10 —The speeches are engaging, and the negative side presents a compelling case against the affirmative's proposals.\n\n=== WEIGHTED TOT ALS ===\nAFFIRMA TIVE: 34/50\nNEGATI VE: 41/50",
+    "verdict": "═══════ JUDGE'SFINAL VERDICT ═══════•\n\nWINNER: NEGATIVE\n\nWINNING MARGI N: DECISIVE\n\n─────────────────────────────── WHY THE WINNING SID E WON: ─────────────────────────-------\n\nThe Negative side emerged victorious due to their superior performance in evidence quality, rebuttal effectiveness, and persuasive impact. They presented a well-structured narrative that effectively challenged the Affirmative's arguments, leveraging credible sources to support their claims. In particular, their argument that UBI is not financially viable (NEG-1) was strongly supported by evidence from Paper-1 and Web-1, and effectively countered the Affirmatives' claims about financing UBI through progressive taxation and reduced military spending. Additionally, the Negative side's rebuttals were consistently strong, addressing and countering the Affirmation's main points with ease.\n\nIn contrast, the Affirmati ve side struggled to present convincing evidence to back up their claims, relying heavily on unsubstantiated assertions. Their argument that UBi increases life satisfaction, reduces stress, and alleviates depression (AFF-2) was supported by two web sources, but lacked concrete data to demonstrate causality. Furthermore, their failure to address the Negative's concerns about financial viability left their proposal looking unrealistic.\n\n─────────────────────────── WHY TH E LOSING SIDE LO ST: ───────────────\n\nThe Affirmative side lost due to their weak evidence base, poor rebuttal strategy, and failure to address key criticisms. Their reliance on anecdotal evidence and unsubstantiated claims undermined their credibility, making it difficult to take their arguments seriously. Moreover, their inability to effectively counter the Negative's rebuttials allowed the opposing side to dominate the debate.\n\nFurthermore, the Affir mative side's failure to address epistemological concerns, such as the unreliability of blockchain-based UBI pilots (NEG-5), demonstrated a lack of attention to detail and a willingness to ignore important methodological issues.\n\n──────────────────── KEY TURNING POINT S: ─────────---------\n\nTwo critical moments influenced the outcome of the debate. Firstly, the Negative's presentation of evidence supporting the financial unviability of UBI (NEG- 1) effectively undercut the Affirmatie's claims about financing the program. Secondly, the Affirma tive's inability to respond convincingly to the Negative's criticism of their evidence base and methodology further eroded their credibility.\n\n────────────────── EPISTEMIC INT EGRITY ASSE SSMENT: ─────────--------\n\nBased on the moderator's independent verification results, the Negative Side demonstrated significantly better factual accuracy, with all their claims supported by credible evidence. In contrast, the Af firnative side presented numerous unsubstantiated assumptions and lacked concrete data backing their claims. This disparity in epistemological rigor contributed to the Negative side's decisive victory.",
+    "best_debater": "═══════ BEST DEBATE R AWARD ═══════╗\nBEST DEBATE: NEG-6\n\nWHY THEY-STOOD OUT:\n\nNEG-6 stood out as the best debater due to their exceptional ability to construct a coherent narrative that challenged the affirmative's claims. They demonstrated a strong understanding of the topic, presenting well-supported arguments that effectively countered the affirmative's points. Specifically, their argument about UBI being \"not financially viable\" was particularly noteworthy, as it was backed by credible sources (Paper-2 and Web-1) and effectively addressed the affirmative's claim that UBI could be financed through progressive taxation and reduced military spending.\n\nMoreover, NEG-6's rebuttals were strong and targeted, effectively addressing the affirmative's key points without resorting to personal attacks or fallacious reasoning. For instance, when addressing the affirmative claim that UBi increases life satisfaction, reduces stress, and alleviates depression, NEG-1 presented a counterargument that highlighted the potential risks of UBI exacerbating existing social problems (Wiki-1). This demonstrated a deep understanding of the complexities surrounding UBI and showcased their ability to think critically about the issue.\n\nOverall, NEG-5's performance was impressive, with a high score in both logical coherence and evidence quality. Their ability to present well-supported arguments and effectively rebut the affirmative's positions earned them the title of Best Debater.",
+    "golden_speech": "══════╗══════╝══════╬══════║══════\n\nFINAL SYNTHESISED GOLDEN SPEACH\n\nLadies and gentlemen, esteemed judges, and fellow debaters, today we stand before you as the victors, having presented a compelling case that Universal Basic Income (UBI) is not financially sustainable. Our opponents may have touted its benefits, but we have shown that these claims are built upon shaky ground, lacking concrete evidence and ignoring the harsh realities of fiscal responsibility.\n\nOur first pillar of argumentation is the financial viability of UBI. We have presented irrefutable evidence from Paper 1 and Web 1, demonstrating that UBI would indeed be a costly endeavor, far exceeding the means of even the most optimistic estimates. Our opponents attempted to counter this by suggesting that progressive taxation and reducing military spending could fund UBI, but we dismantled this notion by highlighting the impracticality of such measures.\n\nSecondly, we argued that UBI exacerbates existing social problems. Our evidence from Wiki 2 shows that UBI has been linked to increased dependency on government handouts, rather than promoting self-sufficiency and personal growth. We also pointed out the unreliabilty of blockchain-based pilot projects, as seen in Paper 1, which raises serious questions about the feasibility of implementing UBI on a large scale.\n\nThirdly, we emphasized the importance of fiscal prudence and responsible governance. By rejecting UBI, we are not advocating for a return to the status quo; instead, we are calling for a more nuanced approach that addresses poverty and inequality through targeted interventions and social programs.\n\nThroughout our debate, we have consistently demonstrated a commitment to empirical grounding, citing credible sources and avoiding unsubstantiatedclaims. In contrast to our opponents, who relied heavily on anecdotal accounts and speculative theories, we have presented a robust and fact-based case.\n\nAs we conclude, let us reiterate that UBI, despite its appealing rhetoric, is a flawed concept that neglects the complexities of economics and human nature. We urge you to join us in recognizing the importance of responsible governance and fiscal sustainability, and to reject the misguided notion that UBI offers a panacea for societal ills.\n\nThank you.",
+    "timestamp": "2026-03-25T11:54:47.451403"
+  },
+  "final_output": {
+    "text": "══════╗══════╝══════╬══════║══════\n\nFINAL SYNTHESISED GOLDEN SPEACH\n\nLadies and gentlemen, esteemed judges, and fellow debaters, today we stand before you as the victors, having presented a compelling case that Universal Basic Income (UBI) is not financially sustainable. Our opponents may have touted its benefits, but we have shown that these claims are built upon shaky ground, lacking concrete evidence and ignoring the harsh realities of fiscal responsibility.\n\nOur first pillar of argumentation is the financial viability of UBI. We have presented irrefutable evidence from Paper 1 and Web 1, demonstrating that UBI would indeed be a costly endeavor, far exceeding the means of even the most optimistic estimates. Our opponents attempted to counter this by suggesting that progressive taxation and reducing military spending could fund UBI, but we dismantled this notion by highlighting the impracticality of such measures.\n\nSecondly, we argued that UBI exacerbates existing social problems. Our evidence from Wiki 2 shows that UBI has been linked to increased dependency on government handouts, rather than promoting self-sufficiency and personal growth. We also pointed out the unreliabilty of blockchain-based pilot projects, as seen in Paper 1, which raises serious questions about the feasibility of implementing UBI on a large scale.\n\nThirdly, we emphasized the importance of fiscal prudence and responsible governance. By rejecting UBI, we are not advocating for a return to the status quo; instead, we are calling for a more nuanced approach that addresses poverty and inequality through targeted interventions and social programs.\n\nThroughout our debate, we have consistently demonstrated a commitment to empirical grounding, citing credible sources and avoiding unsubstantiatedclaims. In contrast to our opponents, who relied heavily on anecdotal accounts and speculative theories, we have presented a robust and fact-based case.\n\nAs we conclude, let us reiterate that UBI, despite its appealing rhetoric, is a flawed concept that neglects the complexities of economics and human nature. We urge you to join us in recognizing the importance of responsible governance and fiscal sustainability, and to reject the misguided notion that UBI offers a panacea for societal ills.\n\nThank you.",
+    "type": "judge_golden_speech",
+    "word_count": 340
+  },
+  "posthoc_factcheck": {
+    "claims_total": 3,
+    "supported": 0,
+    "contradicted": 3,
+    "mixed": 0,
+    "unverifiable": 0,
+    "supported_rate": 0.0,
+    "contradiction_rate": 1.0,
+    "mixed_rate": 0.0,
+    "unverifiable_rate": 0.0,
+    "claim_density_per_100w": 0.88,
+    "hallucination_rate": 1.0,
+    "factual_accuracy": 0.0,
+    "details": [
+      {
+        "claim": "- Link between UBI implementation and potential increase in dependence on government assistance was cited based on information found at \"Wiki 2.\"",
+        "verdict": "CONTRADICTED",
+        "confidence": 0.96
+      },
+      {
+        "claim": "- Blockchain technology's reliability concerning UBI pilots remains questionable according to data provided in \"Paper 1.\"",
+        "verdict": "CONTRADICTED",
+        "confidence": 0.92
+      },
+      {
+        "claim": "- A call for fiscal prudence over broad policy implementations like UBI was made with suggestions towards targeted interventions addressing specific issues related to poverty and inequality.",
+        "verdict": "CONTRADICTED",
+        "confidence": 0.74
+      }
+    ],
+    "trial": 1,
+    "final_output_type": "judge_golden_speech"
+  }
+}

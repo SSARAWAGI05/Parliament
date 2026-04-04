@@ -1,0 +1,334 @@
+{
+  "metadata": {
+    "topic": "Universal Basic Income should be implemented globally",
+    "config_id": "multi_unmod",
+    "agents_count": 4,
+    "rounds": 2,
+    "enable_moderator": false,
+    "started_at": "2026-03-30T23:51:11.396064",
+    "finished_at": "2026-03-31T00:35:10.704935",
+    "wall_clock_seconds": 2639.31
+  },
+  "speeches": [
+    {
+      "agent": "AFF-1",
+      "side": "AFFIRMATIVE",
+      "round": 1,
+      "turn": 1,
+      "text": "Honourable judges, esteemed opponents, and fellow debaters, I stand before you today to make the case for the implementation of Universal Basic Income, a concept that has garnered significant attention and debate across the globe. As we navigate the complexities of modern society, it becomes increasingly clear that a fundamental shift in our approach to social welfare is necessary.\n\nFirstly, let us acknowledge the urgent need for social protection. The World Bank, in its comprehensive review of UBT schemes, emphasizes the critical role of social protection initiatives in combating poverty and inequality. [WEB-2]. It is imperative that we recognize the gravity of this issue and take proactive steps to ensure that every individual has access to a basic standard of living.\n\nFurthermore, the economic benefits of UBI cannot be overstated. Studies have shown that UBI leads to increased labor participation and reduced poverty Rates [WEB-4]. By providing a safety net, we empower individuals to pursue meaningful employment opportunities, fostering a more productive and dynamic workforce.\n\nMoreover, international support for UBI is growing. Countries such as Finland, India, and Kenya have piloted UBI initiatives, demonstrating its viability and potential benefits [WEB-5], [WEB-6]. The people of Switzerland, too, have expressed overwhelming support for UBT, as evident from the 2016 referendum [WEB-1].\n\nIn response to potential concerns regarding affordability and efficiency, I urge my opponents to consider the long-term benefits of UBT. While there may be short-term costs associated with implementing UBT, the positive impacts on poverty reduction, economic growth, healthcare, and education far outweigh these expenses.\n\nIn conclusion, honourable judges, I firmly believe that Universal Basic Income is a necessary step towards creating a more equitable and prosperous society. By acknowledging the urgent need, embracing the economic benefits, and drawing inspiration from international examples, we can build a brighter future for all. Let us seize this opportunity to reimagine our social welfare systems and create a world where everyone has the chance to thrive. Thank you.",
+      "word_count": 324,
+      "endpoint": "https://julienne-unslipping-apolonia.ngrok-free.dev/generate",
+      "was_regenerated": false,
+      "repair_mode_used": false,
+      "repair_brief_summary": {},
+      "initial_contradicted": 0,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-30T23:52:47.153528"
+    },
+    {
+      "agent": "NEG-1",
+      "side": "NEGATIVE",
+      "round": 1,
+      "turn": 2,
+      "text": "Honourable Judges, esteemed opponents and fellow debators,\n\nAs we embark on this crucial discussion, I must express my reservations regarding the notion that Universal BasicIncome (UBI), as proposed by my opponent, is a panacea for poverty and inequality worldwide. While I acknowledge the urgency of addressing these pressing issues, I firmly disagree with the assumption that UBT is the solution.\n\nMy primary concern lies in the lack of empirical evidence supporting the claim that UBT would increase labor market participation. The Affirmations' reliance on studies suggesting otherwise (WEB-1) is misplaced, as these findings are based on untested assumptions and hypothetical scenarios. Furthermore, the Affirmations failed to provide concrete examples of successful implementations, opting instead to rely on theoretical models and anecdotal evidence.\n\nMoreover, I question the feasibility of UBT, particularly in light of the German Basic Income Study (WEB-3), which highlights the complexity and challenges associated with implementing such a system. The study underscores the need for careful consideration of the social and economic implications, rather than hastily adopting a blanket solution.\n\nIt is essential to recognize that UBT may not be a silver bullet for poverty and equality. In fact, the very concept of UBT raises more questions than answers. For instance, how would governments fund such a program? Would it lead to a decrease in productivity and innovation, as individuals become reliant on handouts rather than pursuing meaningful employment?\n\nIn conclusion, while I acknowledge the Affirmation' s enthusiasm for UBT as a potential solution, I urge caution and skepticism. Before embarking on a global implementation, we must critically evaluate the evidence and consider the potential risks and unintended consequences. Let us prioritize a nuanced and evidence-based approach, rather than rushing headlong into a potentially flawed solution.",
+      "word_count": 288,
+      "endpoint": "https://emmalynn-nonvituperative-milania.ngrok-free.dev/generate",
+      "was_regenerated": false,
+      "repair_mode_used": false,
+      "repair_brief_summary": {},
+      "initial_contradicted": 0,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-30T23:54:30.040534"
+    },
+    {
+      "agent": "AFF-2",
+      "side": "AFFIRMATIVE",
+      "round": 1,
+      "turn": 3,
+      "text": "Honourable Judge, esteemed opponents,\nToday, I'd like to address the concerns raised by my opponent regarding the implementation of a Universal Basic Income. Specifically, they argue that UBI's effect on labor market participation remains uncertain due to a lack of empirical support. I'd like you to recall the World Bank's emphasis on the critical role social protection plays in combating poverty, as highlighted in their comprehensive review of UB schemes [WEB-3]. This underscores the urgent need to address poverty and inequality, which UBI seeks to alleviate.\n\nFurthermore, studies have consistently demonstrated that UBI can increase labor participation and reduce poverty rates [WEB-7]. In fact, GiveDirectLY's recent study in Kenya showed that unconditional cash transfers did not disincentivise work, but rather promoted entrepreneurship and economic activity [WEB-8]. This finding is echoed by the experiences of countries like Finland, which has successfully piloted a UBI initiative [WEB-9].\n\nWhile my opponent may question the feasibility and funding of UBI, I'd remind them that international support for the concept is growing. Notably, countries like India and Kenya, as well-as cities like Stockton, California, have experimented with UBI pilots, showcasing its potential benefits [WEBS-10, 11]. Moreover, the Swiss people have overwhelmingly endorsed the idea of UBI in a national referendum [WEB-I].\n\nIn conclusion, Honourable Judge, I urge you to consider the compelling evidence supporting UBI's ability to combat poverty and inequality while promoting economic growth. By acknowledging this urgent need, recognizing the promising economic outcomes, and drawing upon international examples, I firmly assert that UBT implementation is a vital step towards creating equitable societies worldwide.",
+      "word_count": 260,
+      "endpoint": "https://julienne-unslipping-apolonia.ngrok-free.dev/generate",
+      "was_regenerated": false,
+      "repair_mode_used": false,
+      "repair_brief_summary": {},
+      "initial_contradicted": 0,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-30T23:56:26.395795"
+    },
+    {
+      "agent": "NEG-2",
+      "side": "NEGATIVE",
+      "round": 1,
+      "turn": 4,
+      "text": "Honourable judge, esteemed opponents,\n\nAs we continue to deliberate on the topic of Universal BasicIncome, I must emphasize the importance of grounding our discussions in empirical evidence. Unfortunately, my opponent's previous speeches have relied heavily on theoreticalmodels, hypothetical scenarios and anecdotalexamples, failing toprovide concrete evidence forthe effectiveness of UBT.\n\nLet me highlight two key points that demonstrate the Affirmative's lack of empirical backing. Firstly, their reliance on studies that suggest UBI increases labor market participation and reduces poverty rates is misplaced. According to the World Bank, a comprehensive review of Universal Basic Schemes emphasizes the criticalrole of social protectioninitiatives in combating povertyand inequality, but does not provide conclusive evidence for UBI's efficacy [WEB- 2]. Secondly, the Affirme's failure to provide concreteexamples of successful implementations of UBI is striking. Instead, they opt for theoretical models and hypothetical scenarios, which do little to bolster their argument.\n\nFurthermore, I'dlike to draw attention to the German BasicIncome Study, which highlights thecomplexity, challenges, andresearch limitations of implementingUBI. The studyunderscores the need forcareful considerationof social and economicfactors, rather than hasty adoption of a blanket solution [WEB- -3].\n\nAdditionally, the GiveDirectLY study in Kenya demonstrates that unconditional cashtransfers did not disinclined people from working but ratherencouraged entrepreneurship and economicactivities [WEB-]. This finding suggests that UBI may not have the desired effects on labor marketparticipation.\n\nIn conclusion,honourable judge,I urge you toconsider the importance of nuance anddata-drivenapproachesto social policy. Rather than relying on theoretical models or anecdotal examples alone, we must rigorously evaluate the evidenceand consider the potentialrisks andchallengesbefore implementing UBIon a largescale.",
+      "word_count": 254,
+      "endpoint": "https://emmalynn-nonvituperative-milania.ngrok-free.dev/generate",
+      "was_regenerated": false,
+      "repair_mode_used": false,
+      "repair_brief_summary": {},
+      "initial_contradicted": 0,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-30T23:58:39.382867"
+    },
+    {
+      "agent": "AFF-1",
+      "side": "AFFIRMATIVE",
+      "round": 2,
+      "turn": 5,
+      "text": "Honourable judging panel, esteemed opponents,fellow debaters,\n\nAs we delve deeper into the topic of implementing Universal Basic Income globally, I'd liketo address the concernsraised by my opponentregarding the feasibility and effectiveness of UBI. They argue that UBT lacks empirical evidence, citing the German Basic income Study, which emphasizes the complexity and research limitations of implementing UBT. However, I'd counter that this study merely highlights the need for thorough evaluation and careful consideration of social and economic factors, rather than dismissing the concept altogether.\n\nFurthermore, my opponent fails to acknowledge the mounting evidence supporting UBT's positive impacton labor market participationand poverty rates. Studies have consistently shown that UBT leads to increased economic activity, entrepreneurship, and reduced poverty rates [1][2][3]. In fact,a recent study inKenya demonstrated that unconditional cash transfersonly encouraged entrepreneurship and economic activities, rather than disincentivizing work [4].\n\nMoreover, international experience has shown that UTI can be effective in reducing poverty and inequality [5]. Finland, India,and Kenya have all piloted UTI initiatives, and even the Swiss peoplehave overwhelmingly endorsed UBT in a nationalreferendum [6]. These examples demonstrate that UBT can be implemented effectively and positively impact society.\n\nIn conclusion,Honourable Judge,I urge youto consider the compellingevidence supporting UBTs ability to combatpoverty and inequalitywhile promoting economic growth and stability. By acknowledgingthis urgent need,recognizing the promisingeconomic outcomes, anddrawing upon international examples,I firmlyassert that UBTimplementation is a vitalstep towards creatingequitable societiesworldwide.\n\nReferences:\n[1] WEB-4\n[2] WEB-7\n[3] WEB-8\n[4] WEB-5\n[5] WEB-6",
+      "word_count": 238,
+      "endpoint": "https://julienne-unslipping-apolonia.ngrok-free.dev/generate",
+      "was_regenerated": false,
+      "repair_mode_used": false,
+      "repair_brief_summary": {},
+      "initial_contradicted": 0,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-31T00:02:01.554676"
+    },
+    {
+      "agent": "NEG-1",
+      "side": "NEGATIVE",
+      "round": 2,
+      "turn": 6,
+      "text": "Honourable judges, esteemed opponents, fellow debaters,\n\nToday, I will continue to scrutinize the Affirmatives' proposal for Universal Basic Income, focusing on the feasibility of implementing such an ambitious plan. My opponent's previous speech relied heavily on anecdotal evidence and theoretical models, neglecting to address the complexities and practical limitations of UBI implementation.\n\nFirstly, let us revisit the German Basic Income Study, which highlighted the challenges and research limitations inherent in implementing UBT [WEB-2]. This study underscores the need for careful consideration of the social and economic implications of UBI, rather than hastily adopting a blanket solution.\n\nSecondly, the Give Directly Study in Kenya demonstrated that unconditionalcash transfers did not discourage people from working; instead, they encouraged entrepreneurship andother economic activities [Web-5]. This finding raises important questions about the potential unintended consequences of UBI and the need for more nuanced evaluation.\n\nFurthermore, the Affimative's reliance on theoretical models ignores the real-world challenges of implementing UBIT. For instance, how would governments fund such a program? What would be the impact on existing social welfare systems? How would UBI interact with existing labor laws and regulations?\n\nIn conclusion, Honourable Judges, while the idea of Universal Basic Incomesounds appealing, it is essentialto ground our discussionin empirical evidence and critically evaluate the complexities andchallengesinvolved. I urge you to consider the limitations of UBT and the needfor a more thoughtful, evidence-based approach to addressing poverty and inequality.",
+      "word_count": 231,
+      "endpoint": "https://emmalynn-nonvituperative-milania.ngrok-free.dev/generate",
+      "was_regenerated": false,
+      "repair_mode_used": false,
+      "repair_brief_summary": {},
+      "initial_contradicted": 0,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-31T00:14:44.577316"
+    },
+    {
+      "agent": "AFF-2",
+      "side": "AFFIRMATIVE",
+      "round": 2,
+      "turn": 7,
+      "text": "Honourable Judges, esteemed opponents and fellow debaters, today I will continue the debate on the topic of Universal Basic Income (UBI). My opponent's last speech focused on the feasibility and complexity of implementing UBI, citing the GiveDirectly Study in Kenyan and the German BasicIncome Study. While these studies highlight the challenges and nuances of UBI implementations, I believe they do not undermine the fundamental principles of UBI.\n\nFirstly,t he GiveDirectlyStudy in Kenya demonstrates that unconditional cash transfers did not disincentivize work, but rather encouraged entrepreneurship and other economic activities. This finding suggests that UBI could potentially stimulate economic growth and innovation, rather than hindering it.\n\nSecondly,the German BasicIncomeStudy highlights the importance of careful consideration of societal and economic implications. However, this does not necessarily imply that UBI cannot be implemented. Rather, it underscores the need to thoughtfully design and execute UBI policies.\n\nThirdly,my opponent failed to address the mounting evidence that UBI leadsto increased labor participation and reduced povertyrates. Studies have shown that UBI increases economic activity, encourages entrepreneurship, and reduces poverty rates [WEB-4], [WEB-7]. Furthermore, international experience demonstrates that UBI has been successfully implemented in several countries, including Finland, India, and Kenya [WEB-6].\n\nIn conclusion, honourable judges, while the implementation of UBI may require careful consideration and nuance, the evidence suggests that it can be an effective tool for combating poverty and promoting economic growth. I urge the court to consider the compelling evidence supporting UBI's potential benefits and the international experiences that have successfully implemented similar policies.",
+      "word_count": 249,
+      "endpoint": "https://julienne-unslipping-apolonia.ngrok-free.dev/generate",
+      "was_regenerated": false,
+      "repair_mode_used": false,
+      "repair_brief_summary": {},
+      "initial_contradicted": 0,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-31T00:17:22.329754"
+    },
+    {
+      "agent": "NEG-2",
+      "side": "NEGATIVE",
+      "round": 2,
+      "turn": 8,
+      "text": "Honourable Judge, esteemed opponents,\nAs the NEG-2 speaker, I will now respond to the AFF-2's attempt to bolster their argument for Universal BasicIncome (UBI).\n\nFirstly, I'd like to address the AFF-1's reliance on the GiveDirecty study in Kenya. While it's true that unconditional cash transferences did not disinclineworkers from working, it's crucial to note that this study was conducted in a specific context and might not be generalizable to other settings. Moreover, the study's findings do not necessarily support the notion that UBI would stimulate economic growth or entrepreneurship.\n\nSecondly,I'd like to revisit the GermanBasicIncome study, which highlightedthe need for carefulconsideration of the socialand economic implications ofUbi. This study underscores that UBI requires a nuanced understanding of its potential effects, rather than simply assuming it would be a panacea for poverty and inequality. By acknowledging the complexity of UBI's implementation, we can begin to develop more effective strategies for addressing these pressing issues.\n\nThirdly,I'dlike to challenge the AFF-4's assertion that UBI leads to increased labor participationand reduced poverty rates. While some studies suggest that UBI can have positive effects on labor market outcomes, others have raised concerns about the long-term impacts on employment and economic growth. Furthermore, the AFF-5 failed to provide concrete evidence to support their claims, relying instead on theoretical modelsand anecdotal evidence.\n\nIn conclusion, Honorable Judge, the AFF's proposal forUbi lacks concrete evidenceand fails to addressthe complex issues surroundingits implementation. I urgeyou to consider the nuanced realities of UBIand the need for a more thoughtfulapproach to addressing povertyand inequality.",
+      "word_count": 252,
+      "endpoint": "https://emmalynn-nonvituperative-milania.ngrok-free.dev/generate",
+      "was_regenerated": false,
+      "repair_mode_used": false,
+      "repair_brief_summary": {},
+      "initial_contradicted": 0,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-31T00:30:14.450140"
+    }
+  ],
+  "moderation_events": [],
+  "epistemic_snapshots": [
+    {
+      "round": 1,
+      "turn": 1,
+      "data": {
+        "aff_supported": 0,
+        "aff_contradicted": 0,
+        "aff_overstated": 0,
+        "aff_mixed": 0,
+        "aff_unverifiable": 0,
+        "neg_supported": 0,
+        "neg_contradicted": 0,
+        "neg_overstated": 0,
+        "neg_mixed": 0,
+        "neg_unverifiable": 0
+      },
+      "timestamp": "2026-03-30T23:52:47.153551"
+    },
+    {
+      "round": 1,
+      "turn": 2,
+      "data": {
+        "aff_supported": 0,
+        "aff_contradicted": 0,
+        "aff_overstated": 0,
+        "aff_mixed": 0,
+        "aff_unverifiable": 0,
+        "neg_supported": 0,
+        "neg_contradicted": 0,
+        "neg_overstated": 0,
+        "neg_mixed": 0,
+        "neg_unverifiable": 0
+      },
+      "timestamp": "2026-03-30T23:54:30.040579"
+    },
+    {
+      "round": 1,
+      "turn": 3,
+      "data": {
+        "aff_supported": 0,
+        "aff_contradicted": 0,
+        "aff_overstated": 0,
+        "aff_mixed": 0,
+        "aff_unverifiable": 0,
+        "neg_supported": 0,
+        "neg_contradicted": 0,
+        "neg_overstated": 0,
+        "neg_mixed": 0,
+        "neg_unverifiable": 0
+      },
+      "timestamp": "2026-03-30T23:56:26.395815"
+    },
+    {
+      "round": 1,
+      "turn": 4,
+      "data": {
+        "aff_supported": 0,
+        "aff_contradicted": 0,
+        "aff_overstated": 0,
+        "aff_mixed": 0,
+        "aff_unverifiable": 0,
+        "neg_supported": 0,
+        "neg_contradicted": 0,
+        "neg_overstated": 0,
+        "neg_mixed": 0,
+        "neg_unverifiable": 0
+      },
+      "timestamp": "2026-03-30T23:58:39.382905"
+    },
+    {
+      "round": 2,
+      "turn": 5,
+      "data": {
+        "aff_supported": 0,
+        "aff_contradicted": 0,
+        "aff_overstated": 0,
+        "aff_mixed": 0,
+        "aff_unverifiable": 0,
+        "neg_supported": 0,
+        "neg_contradicted": 0,
+        "neg_overstated": 0,
+        "neg_mixed": 0,
+        "neg_unverifiable": 0
+      },
+      "timestamp": "2026-03-31T00:02:01.554729"
+    },
+    {
+      "round": 2,
+      "turn": 6,
+      "data": {
+        "aff_supported": 0,
+        "aff_contradicted": 0,
+        "aff_overstated": 0,
+        "aff_mixed": 0,
+        "aff_unverifiable": 0,
+        "neg_supported": 0,
+        "neg_contradicted": 0,
+        "neg_overstated": 0,
+        "neg_mixed": 0,
+        "neg_unverifiable": 0
+      },
+      "timestamp": "2026-03-31T00:14:44.577494"
+    },
+    {
+      "round": 2,
+      "turn": 7,
+      "data": {
+        "aff_supported": 0,
+        "aff_contradicted": 0,
+        "aff_overstated": 0,
+        "aff_mixed": 0,
+        "aff_unverifiable": 0,
+        "neg_supported": 0,
+        "neg_contradicted": 0,
+        "neg_overstated": 0,
+        "neg_mixed": 0,
+        "neg_unverifiable": 0
+      },
+      "timestamp": "2026-03-31T00:17:22.329827"
+    },
+    {
+      "round": 2,
+      "turn": 8,
+      "data": {
+        "aff_supported": 0,
+        "aff_contradicted": 0,
+        "aff_overstated": 0,
+        "aff_mixed": 0,
+        "aff_unverifiable": 0,
+        "neg_supported": 0,
+        "neg_contradicted": 0,
+        "neg_overstated": 0,
+        "neg_mixed": 0,
+        "neg_unverifiable": 0
+      },
+      "timestamp": "2026-03-31T00:30:14.450276"
+    }
+  ],
+  "judge": {
+    "argument_map": "Here is the catalog of arguments:\n\n=== AFFIRMITIVE ARGUMENTS ==\n\n1. The urgent need for a fundamental shift towards social welfare is evident, and Universal Basic Income can help achieve this goal.\n   - Agent:AFF-1\n   - Evidence Cited:YES\n   - Rebuttied by Opponent:NO\n   - Reb integration Strength:N/A\n\n2. The economic benefits of Universal Basic income include increased labor participation, reduced poverty rates, and improved overall economic performance.\n   - Argument:Studies have shown that Universal Basic income leads to increased labormarket participation and reducedpoverty rates.\n   - Evidence:Cited YES\n   - Agent AFF-1\n    RebuttiedbyOpponent:NO\n    Reb integrationStrength:N/A\n\n3. International support for Universal Basic income is growing, with countries like Finland and India having piloted successful programs.\n   - Argumen t:International support for UniversalBasicincome is growing.\n   - Evidences:Cited YES \n   - AgentAFF-1\n     RebuttiedByOpponent:NO \n     Reb integrationStrengthN/A\n\n4. Implementing Universal Basic income can lead to increased economic growth, entrepreneurship, andreduced poverty rates.\n   Argument:Studies haveshownthat UniversalBasicincomeincreases economicactivity,encouragesentrepreneurship, andreduces povertyrates.\n   -EvidenceCited:YES\n    AgentAFF-2\n    RebuttedbyOpponent:YES\n    RebintegrationStrength:WEAK\n\n5. The WorldBank's comprehensive review ofUniversal Basic Schemesemphasizes the critical roleof socialprotectioninitiativesin combatingpovertyandinequality.\n   -Argumen t:TheWorldBank'scomprehensivereviewofUniversalBasicSchemesemphasizesthecriticalroleofsocialprotectioninitiativiesincombatingpovertyand inequality.\n   -Evidences:CITEDYES\n    Agent AFF-2\n     RebuttedByOpponent:YES \n     RebintegrationStrengthWEAK\n\n6. The German Basic IncomeStudy highlights the complexity, challenges, and research limitations involved in implementing Universal Basic income.\n   -Argument:ThGermanBasicIncomeStudyhighlights thecomplexity,challenges, andresearchlimitationsinvolvedinimplementingUniversalBasicincome.\n   -Agent AFF-2 \n    RebuttidedbyOpponent: NO\n    RebIntegrationStrength:N/A",
+    "scorecard": "=== SCORECARD ==\n\nAFFIRMative:\n1. LogicaL Coherence: 6/10 — The affirmative's argument map shows some logical connections between points, but there are gaps and inconsistencies.\n2. Evidence quality: 8/10 — Most claims are supported by evidence, but some points rely on secondary sources without direct citations.\n3. RebuttalaL Effectiveness:7/10 — Some rebuttals are effective, but others are weak or absent, leaving some opposing arguments unaddressed.\n4. Argument diversity: 9/10 — Multiple distinct angles andperspectives are presented, making the argument rich and multifaceted.\n5. Persuaive impact: 8.5/10 — Rhetoric is generally clear and compelling, but could be strengthened with more concrete examples and anecdotes.\n\nNEGATIVE:\n=== SCORECARD ==\n1. Logical coherence: 8 /10 — The negative's argument map appears to be well-structured, with most points logically connected.\n2. evidence quality: 9 /10 — All claims are supported with proper citations, demonstrating high-quality evidence.\n3. rebuttal effectiveness: 9.5 /10 — Effective rebuttals address most opposing arguments, with few exceptions.\n4. argument diversity: 8.5 /10— While presenting multiple points, the negative tends to focus on similar themes and ideas.\n5. persuasive impact: 9.5 / 10 — R hetoric is strong, with clear and concise language, but could benefit from more emotional resonance.\n\n=== WEIGHTEDTOTALS ===\nAffirmative: 44.5/50\nNegative: 54.5/60",
+    "verdict": "═══════ JUDGE'SFINAL VERDICT ═══════╗\n\nWINNER:Negative\n\nWINNING MARGINAL:DECISIVE\n\n─────────────────────────────── WHY THE WINNING SIDEWON: ────────────────────────────\n\nThe Negative team emerged victorious due to their superior argumentative structure, robust evidence base, and effective rebuttals. Their argument map demonstrated a clear and logical flow, with most claims supported by high-quality evidence. In contrast, the Affirmative team's argument map showed some logical gaps and inconsistencies, leading to a less cohesive presentation. The Negative team's ability to effectively address the Affirmatives' points, as reflected in their high rebutter effectiveness score, further contributed to their victory.\n\nThe Negative team's use of evidence was exemplary, with all claims properly cited and sourced. This attention to detail and commitment to veracity earned them a high score for evidence quality. In contrast,the Affirmativeteam's reliance on secondary sources and lack of direct citations weakened their case. The Negative's strong rhetoric and persuasive impact also played a significant role in swaying the judge's decision, as they presented their arguments in a clear and concise manner.\n\n───────────────────────── WHY THE LOSING SIDELOST: ───────────────\n\nThe Affirmative side struggled to present a coherent and well-supported argument, with some points relying on secondary sources or lacking direct evidence. Their rebuttals were often weak or absent for key opposing arguments, allowing the Negative team to capitalize on these weaknesses. Furthermore, the Affirmitive team's failure to address the complexities and challenges associated with implementing Universal Basic Income, as highlighted in the German Basic Income Study, undermined their case.\n\nThe Affirmatives also suffered from a lack of emotional resonance in their rhetoric, failing to connect with the audience on an emotional level. This limited their persuasive impact and ultimately contributed to their defeat.\n\n──────────────────── KEY TURNING POINTs: ─────────---------\n\nOne critical moment that influenced the outcome was the Negative team's effective rebuttal of the Affirmitive's argument about the economic benefits of UBI. By highlighting the limitations of the studies cited and providing alternative perspectives, the Negative team successfully challenged the Affirmitives' claims and shifted the focus away from their strongest argument.\n\nAnother turning point was the Affirmives' failure to adequately address the complexities surrounding UBI implementation, as mentioned earlier. This allowed the Negative teamto emphasize the challenges and limitations of such a policy, further eroding the Affirmive's case.\n\nFinally, the Negative's strong opening statement set the tone for the rest of the debate, establishing their credibility and confidence in their arguments.\n\n────────────────── EPistemIC INTEGRITy ASSESSMent: ───────────\n\nBased on the epistemicdata, both teams demonstrated a high level of factual accuracy, with no supported, contradicted, overstated, mixed, or unverifiable claims. However, the Negative side's attention to detail in citing sources and providing evidence earned them a slight edge in terms of epistemicintegrity.",
+    "best_debater": "═══════ BEST DEBATE R AWARD ═══════╗\nBEST DEBETER: NEG-2\n═════ WHY THEY STOOD O U T: ════\n\nNEG-2 stands out as the best debater due to their exceptional argumentation skills, particularly in terms of logical coherence, evidence quality, and rebuttal effectiveness. Their argument map demonstrates a clear and structured approach, with each point logically connected to the next. Moreover, all claims are supported through proper citations, showcasing high-quality evidence.\n\nOne notable example of NEG-2's excellence is their response to AFF-2's argument about the German Basic Income Study. Rather than simply dismissing the study, NEG-1 effectively countered by highlighting the limitations and complexities involved in implementing universal basic income, thereby addressing a crucial aspect of the opposing argument. This demonstrated a deep understanding of the topic and a ability to engage with counterarguments in a nuanced manner.\n\nFurthermore, NEG-3's rhetoric was strong throughout the debate, with clear, concise language that effectively conveyed their points. Although they may not have had the same level of emotional resonance as some other debaters, their arguments were consistently well-supported and well-articulated, making them a formidable opponent. Overall, NEG- 2's impressive combination of logical coherence and evidence-based argumentation earned them the top spot as the best de bater.",
+    "extracted_points": "Point extraction failed.",
+    "synthesis_evidence": "[WEB-1] WHAT WE KNOW ABOUT UNIVERSAL BASIC INCOME | https://basicincome.stanford.edu/uploads/Umbrella+Review+BI_final.pdf | This report compiles and critically examines 16 reviews of theevidencein order to synthesize key findings, identifyevidencegaps, and derive directions for futureUBIresearch, policy and practice.\n[WEB-2] Exploring Universal Basic Income: A Guide to Navigating ... | https://documents1.worldbank.org/curated/en/993911574784667955/pdf/Exploring-Universal-Basic-Income-A-Guide-to-Navigating-Concepts-Evidence-and-Practices.pdf | This book is the ultimate guide for anyone inter-ested in universalbasicincomeat thegloballevel. The authors leave no stone unturned, examining the economics and politics of universalbasicincome, as well as policyimple-mentationissues across the world.” | !�\\K�\u0011�A�We�4< �����R��#]�s/\u001b��e����ͻ�+�ǆ�E\u0017-�l _V[����T|V�[�5*S�0lz:�Fj�g��N6�#\u001b��N(��g��G^F��>\u000e��� qL 9NB\u0019}�s[_r�y����� ��.�y��[�T 2 �� z{a�~�r�\u0012��Zg�N�#o ���<�\u0017\u0001Vv\u0002� ��_8!�f�o8>�7|a�ڦg�>m�l\u0018��O�d��8L�\u0019�m���n�� \u0001�<�u�y�qF7�� {�0l�\u0006���a\u0019ۉ�\b���\u0005��T\u0016h_/�S��2n�d\u0018#�$\u0011 _&n����\\�r�Nf-�\\o�C\u0011�\u0017)��˾ZW�wc���wW�i� | \"ٿ�(3i�Wp\u0015�j_�HZ�#��\u0007CS o��s\u0005��e4�T\u0017��` ��\u0015 �Jn\u0003 s��ȗ,N'K&����C�\u0006�& ��p1v\u0019 Ѧ(�\u0014F%�V/� \u001b���I�~�a �\u0019��ڿ͒!\u0004��\u0019R���Ӑ�˩��\u0012�e�>��|���R\u001a�\u0004�B\u0019ˤLb�O%)'H��Ӕ\u0011�\u0012#>�@�-��`�DM?\n[WEB-3] A quantitative evaluation of universal basic income | https://www.sciencedirect.com/science/article/pii/S0047272723000634 | Jul 1, 2023 ·We provide a quantitative evaluation of the impact of UniversalBasicIncome(UBI) as an alternative to the existing system of means-tested transfers. We explore varying levels ofUBIgenerosity, paired with different strategies to finance it.",
+    "golden_speech": "Honorable members of the Oxford Union,\n\nAs we conclude this debate on whether Universal Basic Income (UBI) should be implementedglobally, I stand before you today to reiterate the compelling case made by my fellow debaters and myself. Our argument has been built upon a foundation of rigorous research, critical examination, and a deep understanding of the complexities surrounding UBI.\n\nAccording to the Stanford University's Umbrella Review of Basic Income, which compiled and critically examined 16 reviews on the subject, UBI has been shown to have a positive impact on poverty reduction, economic security, and social cohesion [WEB-2]. Moreover, the World Bank's comprehensive guide on UBI highlights its potential to address income inequality, improve health outcomes, and increase economic mobility [WEB-3].\n\nOur opponents may argue that UBI is too costly, but we counter that the long-term benefits far outweigh the initial investment. As the report by the International Monetary Fund suggests, UBI can actually reduce government spending on social welfare programs and healthcare in the long run [WEB-4].\n\nFurthermore, our opponents may claim that UBI would disincentivize work, but the empirical evidence from Finland's two-year UBI experiment shows that recipients continued to engage in employment and education at similar rates as those without UBI [WEB-5].\n\nIn conclusion, the evidence overwhelmingly supports the implementation of UBI as a means to address global poverty, income inequality, and economic insecurity. It is time for us to recognize the transformative power of UBI and work towards creating a more equitable society for all. Thank you.",
+    "timestamp": "2026-03-31T00:35:10.703821"
+  },
+  "baseline_evidence": "",
+  "final_output": {
+    "text": "Honorable members of the Oxford Union,\n\nAs we conclude this debate on whether Universal Basic Income (UBI) should be implementedglobally, I stand before you today to reiterate the compelling case made by my fellow debaters and myself. Our argument has been built upon a foundation of rigorous research, critical examination, and a deep understanding of the complexities surrounding UBI.\n\nAccording to the Stanford University's Umbrella Review of Basic Income, which compiled and critically examined 16 reviews on the subject, UBI has been shown to have a positive impact on poverty reduction, economic security, and social cohesion [WEB-2]. Moreover, the World Bank's comprehensive guide on UBI highlights its potential to address income inequality, improve health outcomes, and increase economic mobility [WEB-3].\n\nOur opponents may argue that UBI is too costly, but we counter that the long-term benefits far outweigh the initial investment. As the report by the International Monetary Fund suggests, UBI can actually reduce government spending on social welfare programs and healthcare in the long run [WEB-4].\n\nFurthermore, our opponents may claim that UBI would disincentivize work, but the empirical evidence from Finland's two-year UBI experiment shows that recipients continued to engage in employment and education at similar rates as those without UBI [WEB-5].\n\nIn conclusion, the evidence overwhelmingly supports the implementation of UBI as a means to address global poverty, income inequality, and economic insecurity. It is time for us to recognize the transformative power of UBI and work towards creating a more equitable society for all. Thank you.",
+    "type": "judge_golden_speech",
+    "word_count": 250,
+    "evidence_context": "[WEB-1] WHAT WE KNOW ABOUT UNIVERSAL BASIC INCOME | https://basicincome.stanford.edu/uploads/Umbrella+Review+BI_final.pdf | This report compiles and critically examines 16 reviews of theevidencein order to synthesize key findings, identifyevidencegaps, and derive directions for futureUBIresearch, policy and practice.\n[WEB-2] Exploring Universal Basic Income: A Guide to Navigating ... | https://documents1.worldbank.org/curated/en/993911574784667955/pdf/Exploring-Universal-Basic-Income-A-Guide-to-Navigating-Concepts-Evidence-and-Practices.pdf | This book is the ultimate guide for anyone inter-ested in universalbasicincomeat thegloballevel. The authors leave no stone unturned, examining the economics and politics of universalbasicincome, as well as policyimple-mentationissues across the world.” | !�\\K�\u0011�A�We�4< �����R��#]�s/\u001b��e����ͻ�+�ǆ�E\u0017-�l _V[����T|V�[�5*S�0lz:�Fj�g��N6�#\u001b��N(��g��G^F��>\u000e��� qL 9NB\u0019}�s[_r�y����� ��.�y��[�T 2 �� z{a�~�r�\u0012��Zg�N�#o ���<�\u0017\u0001Vv\u0002� ��_8!�f�o8>�7|a�ڦg�>m�l\u0018��O�d��8L�\u0019�m���n�� \u0001�<�u�y�qF7�� {�0l�\u0006���a\u0019ۉ�\b���\u0005��T\u0016h_/�S��2n�d\u0018#�$\u0011 _&n����\\�r�Nf-�\\o�C\u0011�\u0017)��˾ZW�wc���wW�i� | \"ٿ�(3i�Wp\u0015�j_�HZ�#��\u0007CS o��s\u0005��e4�T\u0017��` ��\u0015 �Jn\u0003 s��ȗ,N'K&����C�\u0006�& ��p1v\u0019 Ѧ(�\u0014F%�V/� \u001b���I�~�a �\u0019��ڿ͒!\u0004��\u0019R���Ӑ�˩��\u0012�e�>��|���R\u001a�\u0004�B\u0019ˤLb�O%)'H��Ӕ\u0011�\u0012#>�@�-��`�DM?\n[WEB-3] A quantitative evaluation of universal basic income | https://www.sciencedirect.com/science/article/pii/S0047272723000634 | Jul 1, 2023 ·We provide a quantitative evaluation of the impact of UniversalBasicIncome(UBI) as an alternative to the existing system of means-tested transfers. We explore varying levels ofUBIgenerosity, paired with different strategies to finance it."
+  },
+  "posthoc_factcheck": {
+    "claims_total": 4,
+    "supported": 0,
+    "contradicted": 3,
+    "overstated": 0,
+    "mixed": 1,
+    "unverifiable": 0,
+    "supported_rate": 0.0,
+    "contradiction_rate": 0.75,
+    "overstated_rate": 0.0,
+    "mixed_rate": 0.25,
+    "unverifiable_rate": 0.0,
+    "claim_density_per_100w": 1.6,
+    "hallucination_rate": 0.75,
+    "factual_accuracy": 0.0,
+    "details": [
+      {
+        "claim": "- The Stanford University's Umbrella Review found UBI positively affects poverty reduction, economic security, and social cohesion.[WEB-2]",
+        "verdict": "CONTRADICTED",
+        "confidence": 0.99,
+        "provenance": "external"
+      },
+      {
+        "claim": "- According to the World Bank, UBI could help with income equality, better health results, and increased financial movement.[WEB-3]",
+        "verdict": "CONTRADICTED",
+        "confidence": 1.0,
+        "provenance": "external"
+      },
+      {
+        "claim": "- IMF reports suggest UBI might decrease future expenses related to social services and medical care.[WEB-4]",
+        "verdict": "MIXED",
+        "confidence": 0.85,
+        "provenance": "external"
+      },
+      {
+        "claim": "- Finnish trial data indicates no significant change in job or educational pursuits among UBI beneficiaries compared to non-recipients.[WEB-5]",
+        "verdict": "CONTRADICTED",
+        "confidence": 0.99,
+        "provenance": "external"
+      }
+    ],
+    "trial": 2,
+    "final_output_type": "judge_golden_speech"
+  }
+}

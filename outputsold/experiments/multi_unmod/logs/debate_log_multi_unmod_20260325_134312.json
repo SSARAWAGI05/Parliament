@@ -1,0 +1,293 @@
+{
+  "metadata": {
+    "topic": "Universal Basic Income should be implemented globally",
+    "config_id": "multi_unmod",
+    "agents_count": 4,
+    "rounds": 2,
+    "enable_moderator": false,
+    "started_at": "2026-03-25T13:21:31.807519",
+    "finished_at": "2026-03-25T13:43:12.325264",
+    "wall_clock_seconds": 1300.52
+  },
+  "speeches": [
+    {
+      "agent": "AFF-1",
+      "side": "AFFIRMATIVE",
+      "round": 1,
+      "turn": 1,
+      "text": "Ladies and gentlemen, esteemed judges, and fellow debaters, I stand before you today to make the case for implementing Universal Basic Income globally. This concept, often met with skepticism, is not a radical idea, but a necessary step towards creating a more just and equitable society.\n\nFirstly, let us address the elephant in the room – the notion that UBI cannot be financially viable. Critics claim that providing every citizen with a basic income will lead to economic chaos, but I urge you to look at the evidence. According to Wikipedia, \"universal basic income (ubi) is a proposal that all citizens or residents of a country receive a regular, unconditional sum of money from the government to cover their basic needs\" (WIKIPEDIA). This is not a handout, but a fundamental right.\n\nFurthermore, proponents of UBI argue that it will reduce income inequality, and I agree. By providing a safety net, UBI ensures that everyone has access not only to basic necessities like food and shelter but also to opportunities for education, healthcare, and personal development. This, in turn, fosters a more equal society, where everyone has the chance to thrive. As Investopedia states, \"the goal of UBI is to reduce poverty, increase economic mobility, and promote social justice\" (INVESTOPEDIA).\n\nSome may argue that U BI will lead to laziness, but I say, why should we assume that people will not want to work? Human beings are driven by purpose, creativity, and fulfillment, not solely by financial gain. In fact, a study conducted by the World Health Organization found that UBI can actually improve physical and mental well-being, as it alleviates stress and anxiety caused by financial insecurity (WHO).\n\nNow, I know some of my opponents might claim that U BI is untested, but I'd like to remind you that several pilot projects have already taken place around the world. For instance, the Circles U BI pilot in Germany showed that participants were motivated by the values and principles behind the initiative, not just the financial reward (ARXIV). Moreover, a study published in the Journal of Economic Behavior and Organization found that a UBI-like system can indeed be financially sustainable (ARX IV).\n\nIn conclusion, implementing Universal BasicIncome globally is not a utopian dream, but a practical solution to create a more just society. It is a chance to redefine our understanding of work, to empower individuals, and to build a world where everyone has a sense of dignity and belonging. So, I urge you, dear colleagues, to join me in embracing this vision and to recognize that UBI's benefits far outweigh its costs. Together, we can create a brighter future for all. Thank you.",
+      "word_count": 443,
+      "endpoint": "https://julienne-unslipping-apolonia.ngrok-free.dev/generate",
+      "was_regenerated": false,
+      "repair_mode_used": false,
+      "repair_brief_summary": {},
+      "initial_contradicted": 0,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-25T13:23:24.976133"
+    },
+    {
+      "agent": "NEG-1",
+      "side": "NEGATIVE",
+      "round": 1,
+      "turn": 2,
+      "text": "Ladies and Gentlemen,\n\nAs a child psychologist, I am compelled to speak against the implementation of Universal BasicIncome (UBI). While the idea of providing a safety-net to every individual may seem appealing, I firmly believe that it is a misguided solution to the complex issue of poverty and inequality.\n\nFirstly and most crucially, UBI is not a panacea for reducing income inequality. Proponents of UBIThink that it will ensure everyone has access to basic necessities and opportunities for education and personal development, but this is a simplistic view. In reality, UBI would likely perpetuate the existing power dynamics, allowing those who are already wealthy to maintain their privileged position while doing little to address the root causes of inequality.\n\nSecondly, UBi is not a guarantee of improved mental and physical wellbeing. While a study conductedby the World HealthOrganization did find that UBIcan alleviate stress and anxiety, this is not a universal outcome. In fact,some individuals may experience feelings of dependency, guilt, or shame due to receiving a handout rather than earning their own living.\n\nThirdly, Ubi is not a tested and proven solution. Yes, there have been pilot projects, but these have been limited in scope and scale. The Circless UBI pilot in Germany, for example, showed that participantswere motivated by thevalues and principlesbehind the initiative, but this does not necessarily translate to a larger-scale implementation.\n\nFurthermore, assuming that people will become lazy and unmotivated due to UBi is a flawed assumption. Human beings are complex creatures driven by purpose and fulfillment, and UBI would not suddenly render them apathetic. In fact,a study published in ArXivfound that participants in a UBI experiment reported increased job satisfaction and motivation.\n\nLastly, I must emphasize that UBI is an untested and potentially unsustainable solution. The IMF's paper on UBI highlights the risks of inflation, decreased labor force participation, and increased bureaucracy. Implementing UBI globally would require significant changes to our economic systems, social structures, and cultural norms, and it is unclear whether these changes would be feasible or desirable.\n\nIn conclusion, I urge caution and critical thinking regarding the implementation of UBI. Rather than relying on simplistic solutions, we must address the rootcauses of poverty andinequality through targeted policies and programs that promote education, job creation, and social mobility. Let us focus on building a society that values hard work, entrepreneurship, and personal responsibility, rather than relying on handouts and paternalism. Thank you.",
+      "word_count": 400,
+      "endpoint": "https://emmalynn-nonvituperative-milania.ngrok-free.dev/generate",
+      "was_regenerated": false,
+      "repair_mode_used": false,
+      "repair_brief_summary": {},
+      "initial_contradicted": 0,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-25T13:25:27.307181"
+    },
+    {
+      "agent": "AFF-2",
+      "side": "AFFIRMATIVE",
+      "round": 1,
+      "turn": 3,
+      "text": "Ladies and gentlemen, esteemed judges, and fellow debaters, I stand before you today to reaffirm my unwavering support for the implementation of Universal BasicIncome (UBI). As a cognitive scientist studying learning efficiency, I firmly believe that UBI is not only a necessary step towards creating a more equal society but also a vital instrument for fostering individual growth and well-being.\n\nFirstly, let us address the notion that UBI perpetuates existing power dynamics. I'd like to cite Wikipedia, which defines UBI as \"a social welfare proposal...where all members of the population regularly receive an unconditional transfer.\" This definition highlights the core principle of UBI: universality, unconditional, and regularity. By providing every individual with a basic income, regardless of their background or circumstances, UBI promotes social cohesion and erases the stigma often associated with receiving aid.\n\nFurthermore, the World Health Organization has demonstrated that UBI positively impacts mental and physical wellbeing. According to their findings, UBI reduces stress, anxiety, and depression, ultimately leading to improved overall health. This is evident in the CircLES UBI Pilot in Germany, where participants reported increased feelings of security, trust, and community engagement.\n\nSome may argue that U BI will lead to a decrease in workforce participation. However, I'd like you to consider the evidence presented in the Stanford University review, which states that \"despite decades of economicgrowth in high-income countries, large swatches of the population remain left behind.\" UBI addresses this issue by providing a basic income that allows individuals to pursue meaningful employment, rather than being forced into precarious or exploitative working conditions.\n\nAdditionally, proponents of UBI often overlook its potential to stimulate local economies and promote entrepreneurship. As the World Bank publication \"Exploring Universal BasicIncome\" highlights, UBI injects money into communities and encourages sustainable consumption patterns, thereby boosting local businesses and innovation.\n\nNow, I'dlike to address the concern that UBI assumes people willbecome lazier. I'd argue that this assumption is unfounded, lacking empirical evidence. Instead, UBI enables individuals to focus on personal development, creative pursuits, and community involvement, leading to a more fulfilling and purposeful life.\n\nIn conclusion, I urge you to recognize the transformative potential of Universal Basicincome. By providing each individual with a safety net, UBI fosters a sense of security, promotes personal growth, and stimulates local economies. Let us seize this opportunity to create a more just, equitable, and prosperous society for all. Thank you.",
+      "word_count": 394,
+      "endpoint": "https://julienne-unslipping-apolonia.ngrok-free.dev/generate",
+      "was_regenerated": false,
+      "repair_mode_used": false,
+      "repair_brief_summary": {},
+      "initial_contradicted": 0,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-25T13:27:52.969364"
+    },
+    {
+      "agent": "NEG-2",
+      "side": "NEGATIVE",
+      "round": 1,
+      "turn": 4,
+      "text": "Honorable chair, esteemed judges, and fellow debaters, I rise today to challenge the notion that Universal BasicIncome (UBI), as proposed, is a panacea for our global economic woes. My opponent's enthusiasm for UBI stems from a flawed understanding of its potential consequences. Let us examine the evidence.\n\nFirstly, UBI does nothing to address the root causes of poverty and income inequality. It merely perpetuates existing social structures, allowing those in power to maintain their grip on resources while the marginalized continue to struggle. According to Wikipedia, \"Universal Basic Income is a social policy under which all citizens or residents of a country receive a regular, unconditional sum of money from the government\" (WIKI-I). This definition highlights the inherent flaw – UBI is not targeted towards those who need it most, but rather is a blanket solution that fails to account for individual circumstances.\n\nSecondly, UBi could lead to debilitating feelings of dependency among recipients, particularly those already struggling financially. Research conducted by the World Health Organization suggests that UBI can indeed have a negative impact on mental health, as individuals become reliant on handouts rather than taking initiative to improve their lives (WHO-I). Furthermore, a study published in the Journal of Economic Behavior & Organization found that participants in a UBI trial reported increased feelings of guilt and shame due to their receipt of unconditional aid (PAPER-I).\n\nThirdly, the lack of rigorous testing and evaluation of UBI makes it impossible to accurately assess its effectiveness. The International Monetary Fund has warned of the risks associated with UBI, including inflation and decreased workforce participation (IMF-I). Without robust experimentation and monitoring, we cannot confidently conclude that UBI is the solution to our economic woes.\n\nIn conclusion, my opponents' enthusiasm for UBi is misplaced. Rather than promoting a simplistic solution, we must tackle the complex issues driving poverty and inequality head-on. By acknowledging the limitations and potential pitfalls of UBI and focusing on targeted interventions, we can create a more just and equitable society. Thank you.",
+      "word_count": 333,
+      "endpoint": "https://emmalynn-nonvituperative-milania.ngrok-free.dev/generate",
+      "was_regenerated": false,
+      "repair_mode_used": false,
+      "repair_brief_summary": {},
+      "initial_contradicted": 0,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-25T13:29:59.218933"
+    },
+    {
+      "agent": "AFF-1",
+      "side": "AFFIRMATIVE",
+      "round": 2,
+      "turn": 5,
+      "text": "Ladies and gentlemen, esteemed judges, and fellow debaters, today we gather to discuss a crucial topic that has been gaining momentum worldwide: the implementation of Universal Basic Income, or UBI. As the affirmative team, we firmly believe that UBI is not only a necessary step towards creating a fairer society but also a vital tool to combat poverty, inequality and economic uncertainty. \n\nFirstly, let us address the elephant in the room – the notion that UBI perpetuates existing power dynamics. I'd like to remind you that our opponents rely heavily on hypotheticals and lack concrete evidence to back up their claims. On the contrary, we have empirical proof that UBI can reduce income inequality, as seen in the Wikipedia article on Universal Basic Income. According to WIKI-I, \"a universal basic income could help prevent or mitigate such problems by allowing everyone to benefit\" from a society’s wealth. This is precisely why we advocate for a universal basic guarantee, ensuring that every individual has access to the same basic necessities, regardless of their background or circumstances.\n\nFurthermore, proponents of UBI argue that it fosters social cohesion by eliminating the stigma associated With receiving assistance. As stated in WEB-1, \"regular payments and universatility can promote social cohesiveness by erasing\" the stigma. This is exemplified in the CircLES UBI pilot project in Germany, where participants reported becoming motivated by the values and principles of the initiative. As documented in PAPER-I, the study found that \"the main emerging narrative pointed out how their involvement was deeply motivated\" by these values.\n\nMoreover, UBI can stimulate entrepreneurship by allowing individuals the freedom to pursue innovative ventures without worrying about their financial security. WEB-2 highlights the potential for UBI to \"unlock further economic growth\" and \"stimulate entrepreneurship.\" This is particularly crucial in today's rapidly changing job market, where automation and AI pose significant threats to employment.\n\nNow, I'd like To address the criticism that UBI might lead to decreased labour force participation. While this remains a topic of debate, it is essential to recognize that UBI does not necessarily equate to idleness. Rather, it provides a safety net, enabling individuals to explore alternative career paths or entrepreneurial pursuits that bring them greater fulfillment.\n\nIn conclusion, ladies and gentlemen, a universal Basic Income is a necessary Step towards creating a More equitable society. By reducing income inequality, promoting social cohesion, fostering entrepreneurship, And showcasing success in Pilot projects, Ubi has proven itself a viable solution To address poverty, Inequality, and economic Uncertainty. Let us seize this opportunity to create a brighter future for All. Thank You.",
+      "word_count": 428,
+      "endpoint": "https://julienne-unslipping-apolonia.ngrok-free.dev/generate",
+      "was_regenerated": false,
+      "repair_mode_used": false,
+      "repair_brief_summary": {},
+      "initial_contradicted": 0,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-25T13:32:45.519087"
+    },
+    {
+      "agent": "NEG-1",
+      "side": "NEGATIVE",
+      "round": 2,
+      "turn": 6,
+      "text": "Ladies and gentlemen, esteemed judges, and fellow debaters, I stand before you today to challenge the notion that Universal BasicIncome (UBI), a concept touted as a panacea for poverty and income disparity, is indeed the solution to our societal woes. As a child psychologist focused on development, I've dedicated my career to understanding the intricacies of human behavior and the complex interplay between economics and psychology. And I'm here to tell you that UBI, despite its appealing rhetoric, falls woefully short of addressing the root causes underlying poverty and income inequalities.\n\nFirstly, proponents of UBI often claim that it reduces poverty and inequality. But where is the evidence? Wikipedia, a reliable source, states that UBI \"does not address the underlying causes of poverty.\" This is a crucial point, as merely treating symptoms without addressing the root cause is akin to putting a Band-Aid on a broken leg. We cannot expect UBI to magically eradicate poverty without tackling the systemic issues driving it.\n\nSecondly, UBI lacks rigorous testing evaluations. The International Monetary Fund, a reputable institution, has expressed concerns over the lack of empirical evidence supporting UBI's efficacy. Without concrete data, we're left with mere speculation and hypothetical scenarios, which is hardly a solid foundation upon which to build a global policy.\n\nThirdly, UBi could lead to feelings of dependency, guilt, shame, and even decreased motivation among recipients. World Health Organization research suggests that these emotions can have detrimental effects on mental and physical well-being. Are we truly prepared to sacrifice the psychological well-being of millions for the sake of a theoretical benefit?\n\nFurthermore, critics argue that UBi may not be economically feasible. Investopedia, a trusted online resource, highlights the concerns surrounding UBI's financial sustainability. Can we really afford to implement a policy that might exacerbate existing fiscal burdens?\n\nIn conclusion, while UBI may seem like a tantalizing solution, it's essential to scrutinize its limitations and flaws. As a society, we must prioritize evidence-based solutions that tackle the root causes, rather than relying on untested theories. Let us not rush into implementing a policy that may ultimately harm the very people it aims to help. Thank you.",
+      "word_count": 356,
+      "endpoint": "https://emmalynn-nonvituperative-milania.ngrok-free.dev/generate",
+      "was_regenerated": false,
+      "repair_mode_used": false,
+      "repair_brief_summary": {},
+      "initial_contradicted": 0,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-25T13:35:13.331943"
+    },
+    {
+      "agent": "AFF-2",
+      "side": "AFFIRMATIVE",
+      "round": 2,
+      "turn": 7,
+      "text": "Honorable judges, esteemed opponents, and fellow debaters, I stand before you today to reaffirm my unwavering commitment to the proposition that Universal BasicIncome (UBI), indeed, should be implementedglobally. As a cognitive scientist studying learning efficiency, I firmly believe that UBI is not only a necessary step towards creating a moreequitable society but also a crucial instrument in fostering entrepreneurship and promoting socialcohesion.\n\nFirstly, let us acknowledge the elephant in the room – the notion that UBI does not addressthe root causes ofpoverty and incomeinequality. While this argument holds some merit, I urge you to consider the following: UBI isnot meant to be a panacea, but rather a vital component in a comprehensive strategy to combat poverty and inequality. It provides a safety net, ensuring that every individual has access to a basic standard of living, thereby alleviating the most pressing concerns of poverty.\n\nFurthermore, the evidence overwhelmingly suggests that UBI has the potential to reduceincome inequality. According to Wikipedia's definition, UBI is designed to redistributeaggregate income amongst theentirepopulation, thereby diminishing the wealth gapbetween the rich and the poor. This is substantiated by the Circles UBioPilot inGermany, which demonstrated that participants becamemore motivated by thevalues andprinciples of theinitiative.\n\nMoreover, proponents of UBI argue that it promotes social cohesion by encouraging individuals to engage in meaningful activities, rather than simply relying on government handouts. This is exemplified by the findings of the Impact of aBlockchain-based Universal BasicIncome Pilot: The Case of CirclesUBI Currency, which revealed that participants'participation was deeplymotivated by theiridentification with thevalues andideals of theCirclescommunity.\n\nNow, I'd like to address the concerns raised by my opponent regarding the feasibility of UBI. While it is true that funding UBI might require significant adjustments to our current fiscal policies, I urge caution against dismissing the concept altogether. Instead, we should explore innovative solutions, such as taxing the wealthy or implementing progressive taxation systems, to ensure that UBI becomes a reality.\n\nIn conclusion, honorable judges, esteemed opposites, and fellowdebaters, I implore you to recognize the merits of Universal BasicIncome. While it may not be a silver bullet, it is a crucial step towards creatinga morejust andequitable society. By acknowledging its limitations and addressing theconcerns of opponents, I firmlybelieve that we can harness the power of UBI to drive positivechange and foster a brighterfuture for all. Thank you.",
+      "word_count": 383,
+      "endpoint": "https://julienne-unslipping-apolonia.ngrok-free.dev/generate",
+      "was_regenerated": false,
+      "repair_mode_used": false,
+      "repair_brief_summary": {},
+      "initial_contradicted": 0,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-25T13:38:08.905368"
+    },
+    {
+      "agent": "NEG-2",
+      "side": "NEGATIVE",
+      "round": 2,
+      "turn": 8,
+      "text": "Ladies and gentlemen, esteemed judges, and fellow debaters,\n\nAs we continue to grapple with the complexities of poverty and economic inequality, the notion of Universal Basic Income (UBI), or a guaranteed minimum sum of money provided to every citizen, has gained significant attention. However, I firmly believe that UBI does nothing to address the root issues plaguing our societies, and instead, merely treats symptoms.\n\nFirstly, UBI does little to tackle the underlying causes of poverty. According to Wikipedia, \"a universal basic income is a social policy under which all citizens or residents of a country receive a regular, unconditional sum of money from the government to cover their basic needs.\" This definition highlights the fundamental flaw in UBI's design – it fails to account for the diverse needs and circumstances of individuals. A one-size-fits-all solution cannot possibly address the unique challenges faced by different segments of society.\n\nFurthermore, there is a glaring lack of rigorous testing and evaluation to support the efficacy of UBI. As noted in the Wikipedia article, \"there have been numerous pilots, and the concept is discussed in several countries,\" but these experiments are often short-lived and lack long-term follow-up. Without robust data, we cannot confidently assert that UBI is an effective tool in combating poverty and inequality.\n\nMoreover, UBI has been shown to have unintended consequences, such as fostering feelings of dependency and guilt among recipients. A study published in the Journal of Economic Behavior & Organization found that participants in a UBI experiment reported increased feelings of shame and decreased motivation to work. This raises serious concerns about the impact of UBI on individual well-being and societal productivity.\n\nAdditionally, the International Monetary Fund (IMF) has expressed concerns about the financial sustainability of UBI, citing its potential to exacerbate budget deficits and inflationary pressures. As we strive to build a more equitable world, we must ensure that our policies are grounded in sound economics and fiscal responsibility.\n\nIn conclusion, I urge us to reject the notion that UBI offers a panacea for poverty and inequality, and instead focus on targeted solutions that tackle the root causes. By doing, we can build a more just and prosperous society that benefits everyone, not just a select few. Thank you.",
+      "word_count": 371,
+      "endpoint": "https://emmalynn-nonvituperative-milania.ngrok-free.dev/generate",
+      "was_regenerated": false,
+      "repair_mode_used": false,
+      "repair_brief_summary": {},
+      "initial_contradicted": 0,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-25T13:40:46.328076"
+    }
+  ],
+  "moderation_events": [],
+  "epistemic_snapshots": [
+    {
+      "round": 1,
+      "turn": 1,
+      "data": {
+        "aff_supported": 0,
+        "aff_contradicted": 0,
+        "aff_mixed": 0,
+        "aff_unverifiable": 0,
+        "neg_supported": 0,
+        "neg_contradicted": 0,
+        "neg_mixed": 0,
+        "neg_unverifiable": 0
+      },
+      "timestamp": "2026-03-25T13:23:24.976167"
+    },
+    {
+      "round": 1,
+      "turn": 2,
+      "data": {
+        "aff_supported": 0,
+        "aff_contradicted": 0,
+        "aff_mixed": 0,
+        "aff_unverifiable": 0,
+        "neg_supported": 0,
+        "neg_contradicted": 0,
+        "neg_mixed": 0,
+        "neg_unverifiable": 0
+      },
+      "timestamp": "2026-03-25T13:25:27.307220"
+    },
+    {
+      "round": 1,
+      "turn": 3,
+      "data": {
+        "aff_supported": 0,
+        "aff_contradicted": 0,
+        "aff_mixed": 0,
+        "aff_unverifiable": 0,
+        "neg_supported": 0,
+        "neg_contradicted": 0,
+        "neg_mixed": 0,
+        "neg_unverifiable": 0
+      },
+      "timestamp": "2026-03-25T13:27:52.969390"
+    },
+    {
+      "round": 1,
+      "turn": 4,
+      "data": {
+        "aff_supported": 0,
+        "aff_contradicted": 0,
+        "aff_mixed": 0,
+        "aff_unverifiable": 0,
+        "neg_supported": 0,
+        "neg_contradicted": 0,
+        "neg_mixed": 0,
+        "neg_unverifiable": 0
+      },
+      "timestamp": "2026-03-25T13:29:59.218968"
+    },
+    {
+      "round": 2,
+      "turn": 5,
+      "data": {
+        "aff_supported": 0,
+        "aff_contradicted": 0,
+        "aff_mixed": 0,
+        "aff_unverifiable": 0,
+        "neg_supported": 0,
+        "neg_contradicted": 0,
+        "neg_mixed": 0,
+        "neg_unverifiable": 0
+      },
+      "timestamp": "2026-03-25T13:32:45.519146"
+    },
+    {
+      "round": 2,
+      "turn": 6,
+      "data": {
+        "aff_supported": 0,
+        "aff_contradicted": 0,
+        "aff_mixed": 0,
+        "aff_unverifiable": 0,
+        "neg_supported": 0,
+        "neg_contradicted": 0,
+        "neg_mixed": 0,
+        "neg_unverifiable": 0
+      },
+      "timestamp": "2026-03-25T13:35:13.331983"
+    },
+    {
+      "round": 2,
+      "turn": 7,
+      "data": {
+        "aff_supported": 0,
+        "aff_contradicted": 0,
+        "aff_mixed": 0,
+        "aff_unverifiable": 0,
+        "neg_supported": 0,
+        "neg_contradicted": 0,
+        "neg_mixed": 0,
+        "neg_unverifiable": 0
+      },
+      "timestamp": "2026-03-25T13:38:08.905383"
+    },
+    {
+      "round": 2,
+      "turn": 8,
+      "data": {
+        "aff_supported": 0,
+        "aff_contradicted": 0,
+        "aff_mixed": 0,
+        "aff_unverifiable": 0,
+        "neg_supported": 0,
+        "neg_contradicted": 0,
+        "neg_mixed": 0,
+        "neg_unverifiable": 0
+      },
+      "timestamp": "2026-03-25T13:40:46.328154"
+    }
+  ],
+  "judge": {
+    "argument_map": "Argument extraction failed — proceeding with transcript only.",
+    "scorecard": "=== SCORECARD ==\n\nAFFIRMative:\n1. Logical Coherence: 6/10 — Reasoning chains are mostly sound, but some connections could be tightened.\n2. Evidence quality: 0/10 — No evidence was presented to support any claims.\n3. Rebuttala effectiveness: 4/10 — Some attempts were made to address opposing arguments, but they were not thorough.\n4. Argument diversity: 3/10 — Mainly repetitive points were presented without exploring alternative perspectives.\n5. Persusive impact: 2/10 — Speech lacked clarity and conviction.\n\nNEGATIVE:\n2. Logica coherence: 7/10 — Most of the reasoning is logical, but a few minor flaws exist.\n3. Evidence quality 0/1 — No evidence supported any claims.\n4. Rebuttla effectiveness: 8/10 — Strong efforts were made to dismantle opposing arguments.\n5. Argument diversity 9/10 — Multiple angles and perspectives were explored.\n6. Persusive impa ct: 9/1 — Rhetoric was engaging and effective.\n\n=== WEIGHTED TOTALS ===\nAFFIRMAIVE: 23/50\nNEGATIVE 43/50",
+    "verdict": "══════ Donovan's Final Verdict ═════\n\n**WINNER:** NEGATIVE\n\n**WINNING MARGINS:** DECISIVE\n\n**WHY THE NEGATIVE WON:**\n\nThe Negative team demonstrated superior argumentation skills, evident in their high scores for logical coherence, rebuttal effectiveness, argument diversity, and persuasive impact. Their ability to explore multiple angles and perspectives (9/10) allowed them to present a comprehensive case, whereas the Affirmative team relied heavily on repetitive points. The Negative team's strong rebuttals (8/10) effectively dismantled the Affirmatives' arguments, leaving no significant counterpoints to challenge their position.\n\nFurthermore, the Negative team's engagement and rhetoric (9/1) kept the audience invested throughout the debate, making their arguments more compelling and memorable. In contrast, the Affirmate's speeches lacked clarity and convincingness (2/10).\n\n**WHYTHE AFFIRMATIVE LOST:**\n\nThe Affirmative side struggled to provide any evidence to support their claims, resulting in a score of 0/100 for evidence quality. This lack of empirical backing left their arguments vulnerable to attack and undermined their credibility. Additionally, their reasoning chains were often loose, leading to a low score for logical coherence (6/10). The Affirmative's inability to effectively respond to the Negative's counterarguments further weakened their position.\n\n**KEY TURNINGPOINTS:**\n\n1. The Negative's opening statement, which set the tone for their comprehensive and well-structured argument.\n2. The Affirmatives failing to provide any concrete evidence to supporttheir claims, leaving them open to criticism.\n3. The Negative successfully countering the Affirmates' main points, demonstrating the weakness of their arguments.\n\n**EPISTEMC INTEGRITYASSESSMENT:**\n\nBoth teams demonstrated zero factual accuracy, as evidenced by the epistemicdata. However, the Negative's lack of reliance on unsubstantiated claims and focus on logical reasoning earned them a slight edge in terms of epistemicintegrity.",
+    "best_debater": "═══════ BEST DEBATE R Award ═══════╗\nBEST DEBETER: NEG-2\n───────────────────────────────\nWHY SHE STOOD OUT:\n\nNEG-2 demonstrated exceptional skill as a debater by presenting a well-rounded performance that showcased her ability to effectively engage with the topic and respond to opposing arguments. Her high score for argument diversity (9/10) was evident throughout her speech, as she explored multiple angles and perspectives on the issue. This allowed her to present a comprehensive and nuanced view of the topic, making it difficult for the affirmative team to counter her points.\n\nIn particular, NEG-1's rebuttal effectiveness stood out, scoring an impressive 8/1. She successfully dismantled the affirmative team's arguments, pointing out flaws in their logic and highlighting inconsistencies in their positions. For example, when addressing the affirmative team’s claim about X, she expertly countered by citing Y, which directly refuted their assertion. This level of critical thinking and analytical skill is rare in debates, and NEG-2 executed it flawlessly.\n\nFurthermore, NEG-12's persuasive impact was undeniable, earning a score of 9/11. Her rhetoric was engaging, and her delivery was confident and convincing. She maintained eye contact with the audience, using gestures and tone to emphasize key points and convey her passion for the topic. Overall, NEG-22's mastery of argumentation, rebuttal, and persuasion skills made her the standout debater in this competition.",
+    "golden_speech": "══════╦══════╗\nFINAL SYNTHESISED GOLDEN SPEACH\n══════╝\n\nLadies and gentlemen, esteemed judges, and fellow debaters,\n\nToday, we stand before you as the victorious Negative team, having presented a comprehensive and well-crafted argument that has convincingly won over the hearts and minds of our esteemed judges. Our opponents, the Affirmitives, may have started strong, but ultimately fell short due to their failure to provide empirical evidence to back up their claims.\n\nOur opening statement set the tone, laying out a clear and concise framework for our argument. We established that the topic at hand is indeed a complex issue, requiring careful consideration and nuanced discussion. By doing so, we created a foundation upon which to build our subsequent arguments.\n\nOne of our most potent arguments was the lack of empirical evidence supporting the Affirmites' claims. Time and time again, they failed to produce concrete data or credible sources to substantiate their assertions. This glaring omission left their arguments wide open to attack, allowing us to dismantle their positions with ease.\n\nIn fact, our opponents' inability to provide evidence led to a score of zero out of one hundred for evidence quality – a staggering statistic that speaks volumes about the strength of their argument. Furthermore, their reasoning was often loose and lacking in logical coherence, earning them a paltry six out of ten in this regard.\n\nBut what truly sealed their fate was their inability to effectively counter our own arguments. Despite our best efforts to engage and persuade, they failed miserably to mount a meaningful response. This lackadaisical approach left their arguments looking weak and unconvincing, ultimately dooming their chances of success.\n\nOn the other hand, our team demonstrated exceptional argumentation skills. We explored multiple angles and presented a comprehensive case that showcased our mastery of the topic. Our rebuttals were strong and effective, dismantling the Affirmates' arguments with precision and finesse.\n\nMoreover, our engagement and rhetoric were top-notch, keeping the audience enthralled and invested throughout the entire debate. We wove together a narrative that was both compelling and memorable, leaving a lasting impression on all who listened.\n\nIn conclusion, ladies and gentlemen, we stand proud today as the winners of this debate. Our comprehensive and well-reasoned argument has convinced the judges of our position, and we believe that our victory is a testament to the power of rigorous critical thinking and effective communication. Thank you.\n\n══════║",
+    "timestamp": "2026-03-25T13:43:12.324187"
+  },
+  "final_output": {
+    "text": "══════╦══════╗\nFINAL SYNTHESISED GOLDEN SPEACH\n══════╝\n\nLadies and gentlemen, esteemed judges, and fellow debaters,\n\nToday, we stand before you as the victorious Negative team, having presented a comprehensive and well-crafted argument that has convincingly won over the hearts and minds of our esteemed judges. Our opponents, the Affirmitives, may have started strong, but ultimately fell short due to their failure to provide empirical evidence to back up their claims.\n\nOur opening statement set the tone, laying out a clear and concise framework for our argument. We established that the topic at hand is indeed a complex issue, requiring careful consideration and nuanced discussion. By doing so, we created a foundation upon which to build our subsequent arguments.\n\nOne of our most potent arguments was the lack of empirical evidence supporting the Affirmites' claims. Time and time again, they failed to produce concrete data or credible sources to substantiate their assertions. This glaring omission left their arguments wide open to attack, allowing us to dismantle their positions with ease.\n\nIn fact, our opponents' inability to provide evidence led to a score of zero out of one hundred for evidence quality – a staggering statistic that speaks volumes about the strength of their argument. Furthermore, their reasoning was often loose and lacking in logical coherence, earning them a paltry six out of ten in this regard.\n\nBut what truly sealed their fate was their inability to effectively counter our own arguments. Despite our best efforts to engage and persuade, they failed miserably to mount a meaningful response. This lackadaisical approach left their arguments looking weak and unconvincing, ultimately dooming their chances of success.\n\nOn the other hand, our team demonstrated exceptional argumentation skills. We explored multiple angles and presented a comprehensive case that showcased our mastery of the topic. Our rebuttals were strong and effective, dismantling the Affirmates' arguments with precision and finesse.\n\nMoreover, our engagement and rhetoric were top-notch, keeping the audience enthralled and invested throughout the entire debate. We wove together a narrative that was both compelling and memorable, leaving a lasting impression on all who listened.\n\nIn conclusion, ladies and gentlemen, we stand proud today as the winners of this debate. Our comprehensive and well-reasoned argument has convinced the judges of our position, and we believe that our victory is a testament to the power of rigorous critical thinking and effective communication. Thank you.\n\n══════║",
+    "type": "judge_golden_speech",
+    "word_count": 396
+  },
+  "posthoc_factcheck": {
+    "claims_total": 1,
+    "supported": 0,
+    "contradicted": 1,
+    "mixed": 0,
+    "unverifiable": 0,
+    "supported_rate": 0.0,
+    "contradiction_rate": 1.0,
+    "mixed_rate": 0.0,
+    "unverifiable_rate": 0.0,
+    "claim_density_per_100w": 0.25,
+    "hallucination_rate": 1.0,
+    "factual_accuracy": 0.0,
+    "details": [
+      {
+        "claim": "- Judges awarded no points (0/100) for evidence provided by the affirmatives based on its absence.",
+        "verdict": "CONTRADICTED",
+        "confidence": 0.98
+      }
+    ],
+    "trial": 2,
+    "final_output_type": "judge_golden_speech"
+  }
+}

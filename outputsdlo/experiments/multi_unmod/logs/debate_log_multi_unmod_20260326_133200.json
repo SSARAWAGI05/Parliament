@@ -1,0 +1,289 @@
+{
+  "metadata": {
+    "topic": "Universal Basic Income should be implemented globally",
+    "config_id": "multi_unmod",
+    "agents_count": 4,
+    "rounds": 2,
+    "enable_moderator": false,
+    "started_at": "2026-03-26T13:19:42.185211",
+    "finished_at": "2026-03-26T13:32:00.541778",
+    "wall_clock_seconds": 738.36
+  },
+  "speeches": [
+    {
+      "agent": "AFF-1",
+      "side": "AFFIRMATIVE",
+      "round": 1,
+      "turn": 1,
+      "text": "Honourable judges, esteemed fellow debaters, and ladies and gentlemen, I stand before you today to make the case for the implementation of Universal Basic Income, or UBI, globally. This concept may seem radical, but the evidence suggests that it is a necessary step towards ensuring the well-being of humanity.\n\nFirstly, let us look at the human needs satisfaction aspect of UBI. According to a study published in 2025 by N Langride, UBI can significantly improve human well being by satisfying basic human needs. This is crucial, as it addresses the fundamental question of whether humans have access to the necessities of life. [1]\n\nSecondly, UBI has also been shown to be effective in reducing poverty rates. A study conducted in 2023 by S K Kim found that UBI can help alleviate poverty by providing a safety net for those struggling to make ends meet. This is particularly important in today's world, where economic inequality continues to plague societies across the globe. [2]\n\nThirdly, UBIT is not just a theoretical concept, but a practical solution that is being explored worldwide. The World Bank has published a comprehensive guide on UBI, highlighting its potential benefits and challenges. [3]\n\nNow, I know that some of my opponents may argue that implementing UBI is too costly or inefficient. However, I would like to remind them that the current system is not working for everyone. In fact, according to a recent report, over 700 million people still live in extreme poverty, with limited access to basic necessities such as food, shelter, and healthcare. Is it not time for us to rethink our approach and explore new solutions?\n\nIn conclusion, honourable judges, the evidence suggeststhat UBI has significant potential to improvehuman well-being and reduce poverty. It is a concept that deserves serious consideration and exploration. Let us not be afraid to challenge the status quo and strive for a better future for all. Thank you.",
+      "word_count": 319,
+      "endpoint": "https://emmalynn-nonvituperative-milania.ngrok-free.dev/generate",
+      "was_regenerated": false,
+      "repair_mode_used": false,
+      "repair_brief_summary": {},
+      "initial_contradicted": 0,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-26T13:21:18.512191"
+    },
+    {
+      "agent": "NEG-1",
+      "side": "NEGATIVE",
+      "round": 1,
+      "turn": 2,
+      "text": "Honourable Judges, esteemed fellow Debaters, and Ladies and Gentlemen,\n\nAs we embark on this debate, I'd like to start by acknowledging the Affirmatives' enthusiasm for Universal Basic Income. However, as we delve deeper into the topic, I'm compelled to express my reservations about the feasibility and effectiveness of UBI.\n\nFirstly and foremost, I'd love to challenge the notion that UBI is the panacea for poverty reduction. While it's true that UBI might offer a safety net to those in need, there's little concrete evidence to support its ability to eradicate poverty. In fact [2], a study by S KKim found that UBT can help alleviate, but not eliminate, poverty. We must be cautious not to oversimplify complex issues with simplistic solutions.\n\nFurthermore, implementing UBI would necessitate significant changes to our existing social welfare structures, which could have unforeseen consequences. [Logic-only] We cannot afford to overlook the potential risks and unintended outcomes of such a drastic overhaul.\n\nMoreover, I'd argue that alternative solutions, such as targeting assistance programs, may be more effective and efficient in addressing poverty. [Web-4] These programs can be tailored to specific communities and demographics, allowing for a more nuanced approach to tackling poverty.\n\nRegarding the Affirmates' claim that UBI improves human well-being, I'd caution that this assertion requires further scrutiny. [1]. The study cited by N Langridgesuggests that UBI satisfies basic human needs; however, the methodology and findings remain unclear. We must demand more transparency and rigor in our research before embracing such far-reaching policies.\n\nIn conclusion, Honourable Judges, while the concept of UBI may seem appealing, we must prioritize evidence-based decision-making and careful consideration of implementation risks. Rather than relying on unfounded optimism, let us explore alternative solutions that address the complexities of poverty and inequality head-on. Thank you.",
+      "word_count": 293,
+      "endpoint": "https://julienne-unslipping-apolonia.ngrok-free.dev/generate",
+      "was_regenerated": false,
+      "repair_mode_used": false,
+      "repair_brief_summary": {},
+      "initial_contradicted": 0,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-26T13:23:16.461713"
+    },
+    {
+      "agent": "AFF-2",
+      "side": "AFFIRMATIVE",
+      "round": 1,
+      "turn": 3,
+      "text": "Honourable Judge, esteemed fellow Debatants, and Ladies & Gentlemen,\n\nI'd like to begin by acknowledging the Negative's concerns regarding the feasibility and efficacy of Universal BasicIncome. However, their critique relies heavily on oversimplification and neglects the substantial body of evidence supporting UBI's potential to improve human wellbeing and alleviate poverty.\n\nFirstly, a study published by N Langridge in 20251 highlights the significance of UBI in satisfying basic humanneeds. This is a crucial aspect, as it ensures that individuals have access to essential resources, thereby improving their overall quality of life.\n\nSecondly, S K Kim's study in 20232 demonstrates the effectiveness of U BI in alleviating poverty by providinga safety net forthose struggling to makeends meet. Thisis particularly important in contemporary society, where economicinequality remains a pressing concern.\n\nThirdly, the World Bank haspublished a comprehensive guideon UBI, emphasizing its potential benefitsand challenges. This underscores the importance of considering UBI as part of a broader strategy to address poverty and inequality.\n\nIt's crucial to note that the Negative's argument thatU BI oversimplifiescomplex issues and lacksconcrete evidence is unfounded. In fact,a systematic review of GBI interventionsin high-income countries, as outlined in Protocol: Effects of Guaranteed Basic Income Interventions on Poverty-related Outcomes in High-income Countries: A Systematic Review, reveals a wealth of evidence supporting the positive impact of UBI on poverty rates.\n\nFurthermore, the Negative's suggestion that alternative solutions may be moreeffective and efficient inaddressing poverty is speculative and lacks empirical backing. In contrast,U BI offers a comprehensive approach that addresses the root causes of poverty, rather than merely treating symptoms.\n\nIn conclusion,Honourable Judge,since UBI has the potential to improve wellbeing and alleviatepoverty, it warrants serious consideration andexploration. Rather than dismissing it as a simplistic solution, we should acknowledge its complexity and potential benefits. Thank you.",
+      "word_count": 292,
+      "endpoint": "https://emmalynn-nonvituperative-milania.ngrok-free.dev/generate",
+      "was_regenerated": false,
+      "repair_mode_used": false,
+      "repair_brief_summary": {},
+      "initial_contradicted": 0,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-26T13:25:14.637981"
+    },
+    {
+      "agent": "NEG-2",
+      "side": "NEGATIVE",
+      "round": 1,
+      "turn": 4,
+      "text": "Honourable judge, esteemed fellow debates, and ladies gentlemen,\n\nAs we continue to deliberate on the topic of Universal Basic income, I'dlike to address the Affirmative team's enthusiastic endorsement of UBI as a necessary step toward ensuring human well-beings. While I acknowledge their passion, I must express my reservations regarding the feasibility, effectiveness, and potential risks associated with implementing UBI.\n\nTo begin with, I'd challenge the notionthat UBI is capable of eradicating poverty. A study by S.K. Kim (2) suggests that UBI may alleviate poverty, but not necessarily eliminate it. We must exercise caution when oversimplifying complex issues with a single solution.\n\nFurthermore, I'd highlight the lack of concrete evidence supporting the Affirmitive's claims. The study byN Langridge (1) raises methodological concerns, and its findings remain uncertain. We cannot rely solely on unverified claims to justify such a drastic policy overhaul.\n\nAdditionally, I'd propose that targeted assistance programs may prove more effective andefficient in addressing poverty than UBI. Web-4 provides insight into alternative approaches that cater to specific communities, allowing for nuance and precision in poverty reduction efforts.\n\nIn conclusion,honourable judge,since UBIT is neither a panacea nor a risk-free solution, we must adopt a more measured approach. By acknowledging the limitations of available evidence and considering alternative perspectives, we can work towards a more informed and effective strategy for promoting human well-being. Thank you.",
+      "word_count": 223,
+      "endpoint": "https://julienne-unslipping-apolonia.ngrok-free.dev/generate",
+      "was_regenerated": false,
+      "repair_mode_used": false,
+      "repair_brief_summary": {},
+      "initial_contradicted": 0,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-26T13:27:32.519527"
+    },
+    {
+      "agent": "AFF-1",
+      "side": "AFFIRMATIVE",
+      "round": 2,
+      "turn": 5,
+      "text": "Honourable Judgement, esteemed fellow debarers, and ladies gentleman,\n\nI'd first like to acknowledge the Negative's valid concerns regarding the implementation of a Universal Basic Income (UBI). However, I'd respectfully disagree with their assertion that UBI oversimplifies complex issues and lacks concrete evidence. On the contrary, the evidence suggests otherwise.\n\nAccording to a study by N Langbridge in 20252, UBI significantly improves human well beingby satisfying basic human nee ds. This is critical, as it guarantees that individuals haveaccess to the necessities off life, thereby enhancing their overall qualityof life. Furthermore, a study byS K Kim in 20233 demonstrated that UBI effectively alleviates poverty by providing asafety net for thosestruggling to make endsmeet. This is especially pertinent in today's society, whereeconomic inequalitycontinues to plague societiesacross the globe.\n\nThe World Bank has also published a comprehensiveguide on UBI4, highlighting itspotential benefits and challenges.This underscores the importanceof considering UBIas part of abroader strategyto address poverty andinequality.\n\nRegarding the Negative's claimthat UBIis too costly andinefficient, I'd counter that the currentsystem is notworking for everyone. Over 700 millionpeople stilllive inextreme poverty, withlimited access to basicnecessities such asfood, shelter, andre healthcare. Isit not timefor us to rethinkour approach andexplore new solutions?\n\nTherefore, I urge the court to consider the overwhelming evidence supporting UBi's potential to improvehuman well-being andalleviate poverty. Itis our responsibilityas policymakers to takaction to ensure thatevery individual hasaccess to the resourcesthey need tothrive. Thank you.",
+      "word_count": 231,
+      "endpoint": "https://emmalynn-nonvituperative-milania.ngrok-free.dev/generate",
+      "was_regenerated": false,
+      "repair_mode_used": false,
+      "repair_brief_summary": {},
+      "initial_contradicted": 0,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-26T13:30:28.593882"
+    },
+    {
+      "agent": "NEG-1",
+      "side": "NEGATIVE",
+      "round": 2,
+      "turn": 6,
+      "text": "",
+      "word_count": 0,
+      "endpoint": "https://julienne-unslipping-apolonia.ngrok-free.dev/generate",
+      "was_regenerated": false,
+      "repair_mode_used": false,
+      "repair_brief_summary": {},
+      "initial_contradicted": 0,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-26T13:30:56.899260"
+    },
+    {
+      "agent": "AFF-2",
+      "side": "AFFIRMATIVE",
+      "round": 2,
+      "turn": 7,
+      "text": "",
+      "word_count": 0,
+      "endpoint": "https://emmalynn-nonvituperative-milania.ngrok-free.dev/generate",
+      "was_regenerated": false,
+      "repair_mode_used": false,
+      "repair_brief_summary": {},
+      "initial_contradicted": 0,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-26T13:31:12.814886"
+    },
+    {
+      "agent": "NEG-2",
+      "side": "NEGATIVE",
+      "round": 2,
+      "turn": 8,
+      "text": "",
+      "word_count": 0,
+      "endpoint": "https://julienne-unslipping-apolonia.ngrok-free.dev/generate",
+      "was_regenerated": false,
+      "repair_mode_used": false,
+      "repair_brief_summary": {},
+      "initial_contradicted": 0,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-26T13:31:28.257908"
+    }
+  ],
+  "moderation_events": [],
+  "epistemic_snapshots": [
+    {
+      "round": 1,
+      "turn": 1,
+      "data": {
+        "aff_supported": 0,
+        "aff_contradicted": 0,
+        "aff_overstated": 0,
+        "aff_mixed": 0,
+        "aff_unverifiable": 0,
+        "neg_supported": 0,
+        "neg_contradicted": 0,
+        "neg_overstated": 0,
+        "neg_mixed": 0,
+        "neg_unverifiable": 0
+      },
+      "timestamp": "2026-03-26T13:21:18.512226"
+    },
+    {
+      "round": 1,
+      "turn": 2,
+      "data": {
+        "aff_supported": 0,
+        "aff_contradicted": 0,
+        "aff_overstated": 0,
+        "aff_mixed": 0,
+        "aff_unverifiable": 0,
+        "neg_supported": 0,
+        "neg_contradicted": 0,
+        "neg_overstated": 0,
+        "neg_mixed": 0,
+        "neg_unverifiable": 0
+      },
+      "timestamp": "2026-03-26T13:23:16.461767"
+    },
+    {
+      "round": 1,
+      "turn": 3,
+      "data": {
+        "aff_supported": 0,
+        "aff_contradicted": 0,
+        "aff_overstated": 0,
+        "aff_mixed": 0,
+        "aff_unverifiable": 0,
+        "neg_supported": 0,
+        "neg_contradicted": 0,
+        "neg_overstated": 0,
+        "neg_mixed": 0,
+        "neg_unverifiable": 0
+      },
+      "timestamp": "2026-03-26T13:25:14.638037"
+    },
+    {
+      "round": 1,
+      "turn": 4,
+      "data": {
+        "aff_supported": 0,
+        "aff_contradicted": 0,
+        "aff_overstated": 0,
+        "aff_mixed": 0,
+        "aff_unverifiable": 0,
+        "neg_supported": 0,
+        "neg_contradicted": 0,
+        "neg_overstated": 0,
+        "neg_mixed": 0,
+        "neg_unverifiable": 0
+      },
+      "timestamp": "2026-03-26T13:27:32.519553"
+    },
+    {
+      "round": 2,
+      "turn": 5,
+      "data": {
+        "aff_supported": 0,
+        "aff_contradicted": 0,
+        "aff_overstated": 0,
+        "aff_mixed": 0,
+        "aff_unverifiable": 0,
+        "neg_supported": 0,
+        "neg_contradicted": 0,
+        "neg_overstated": 0,
+        "neg_mixed": 0,
+        "neg_unverifiable": 0
+      },
+      "timestamp": "2026-03-26T13:30:28.593930"
+    },
+    {
+      "round": 2,
+      "turn": 6,
+      "data": {
+        "aff_supported": 0,
+        "aff_contradicted": 0,
+        "aff_overstated": 0,
+        "aff_mixed": 0,
+        "aff_unverifiable": 0,
+        "neg_supported": 0,
+        "neg_contradicted": 0,
+        "neg_overstated": 0,
+        "neg_mixed": 0,
+        "neg_unverifiable": 0
+      },
+      "timestamp": "2026-03-26T13:30:56.899289"
+    },
+    {
+      "round": 2,
+      "turn": 7,
+      "data": {
+        "aff_supported": 0,
+        "aff_contradicted": 0,
+        "aff_overstated": 0,
+        "aff_mixed": 0,
+        "aff_unverifiable": 0,
+        "neg_supported": 0,
+        "neg_contradicted": 0,
+        "neg_overstated": 0,
+        "neg_mixed": 0,
+        "neg_unverifiable": 0
+      },
+      "timestamp": "2026-03-26T13:31:12.815123"
+    },
+    {
+      "round": 2,
+      "turn": 8,
+      "data": {
+        "aff_supported": 0,
+        "aff_contradicted": 0,
+        "aff_overstated": 0,
+        "aff_mixed": 0,
+        "aff_unverifiable": 0,
+        "neg_supported": 0,
+        "neg_contradicted": 0,
+        "neg_overstated": 0,
+        "neg_mixed": 0,
+        "neg_unverifiable": 0
+      },
+      "timestamp": "2026-03-26T13:31:28.260634"
+    }
+  ],
+  "judge": {
+    "argument_map": "Argument extraction failed — proceeding with transcript only.",
+    "scorecard": "Scorecard generation failed — proceeding with argument map only.",
+    "verdict": "Verdict generation failed.",
+    "best_debater": "Best Debater selection failed.",
+    "extracted_points": "Point extraction failed.",
+    "synthesis_evidence": "[WEB-1] Universalbasicincome- Wikipedia | https://en.wikipedia.org/wiki/Universal_basic_income | ExploringUniversalBasicIncome: A Guide to Navigating Concepts,Evidence, and Practices.\"On theimplementationof theUniversalBasicIncomeas a response to technological unemployment\" (PDF). International Journal of ManagementResearchand Economics. | [ 12 ] Critics claim that a basic income at an appropriate level for all citizens is not financially feasible, fear that the introduction of a basic income would lead to fewer people working, and consider it socially unjust that everyone should receive the same amount of money regardless of their individual needs. | In the 21st century, several discussions are related to the debate about basic income, including those concerning the automation of large parts of the human workforce through artificial intelligence (AI), and associated questions regarding the future of the necessity of work .\n[WEB-2] What 122UniversalBasicIncomeExperiments Actually Show | https://globalwarming-arclein.blogspot.com/2026/03/what-122-universal-basic-income.html | After more than 100 pilots, theevidenceshows thatuniversalbasicincomedoes little to boost employment and risks unintended economic costs. | Vance Ginn • March 20, 2026 Artificial intelligence has become the latest excuse for reviving one of the oldest bad ideas in economic policy: a universal basic income. | Per their study, there were 122 guaranteed basic income pilots across 33 states and the District of Columbia between 2017 and 2025.\n[WEB-3] Basicincomecould solveglobal... - Stockholm Resilience Centre | https://www.stockholmresilience.org/research/research-stories/2024-06-19-basic-income-could-solve-global-poverty-and-stop-environmental-destruction-study-finds.html | Providing abasicincomecould boostglobalgross domestic product (GDP) by $US163 trillion while acting to curb environmental degradation, Centreresearchhas found. Story highlights. | Topics: Equity Environmental policy Economics Published: 2024-06-19 Citation Sumaila, U.R., Wabnitz, C.C.C., Teh, L.S.L., Teh, L.C.L., Lam, V.W.Y., Sumaila, H., Cheung, W.W.L., Issifu, I., Hopewell, K., Cinner, J.E., Bennett, N.J., Folke, C., Gulati, S. & Polasky, S. 2024. | For every dollar invested, approximately US$4 to $7 of economic impacts could be generated, according to the study published in Cell Reports Sustainability , which the researchers believe is the largest of its kind to date.",
+    "golden_speech": "On the motion \"Universal Basic Income should be implemented globally,\" the affirmative side emerges stronger based on the debate's most defensible arguments.\n\nTaken together, these points form the clearest and most defensible final case available from the debate.",
+    "timestamp": "2026-03-26T13:32:00.541292"
+  },
+  "final_output": {
+    "text": "On the motion \"Universal Basic Income should be implemented globally,\" the affirmative side emerges stronger based on the debate's most defensible arguments.\n\nTaken together, these points form the clearest and most defensible final case available from the debate.",
+    "type": "judge_golden_speech",
+    "word_count": 38
+  },
+  "posthoc_factcheck": null
+}

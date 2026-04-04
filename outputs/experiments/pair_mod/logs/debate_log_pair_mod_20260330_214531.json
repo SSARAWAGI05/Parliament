@@ -1,0 +1,360 @@
+{
+  "metadata": {
+    "topic": "Universal Basic Income should be implemented globally",
+    "config_id": "pair_mod",
+    "agents_count": 2,
+    "rounds": 2,
+    "enable_moderator": true,
+    "started_at": "2026-03-30T21:21:51.806394",
+    "finished_at": "2026-03-30T21:45:31.139864",
+    "wall_clock_seconds": 1419.33
+  },
+  "speeches": [
+    {
+      "agent": "AFF-1",
+      "side": "AFFIRMATIVE",
+      "round": 1,
+      "turn": 1,
+      "text": "Honourable judges, esteemed opponents, and fellow debaters, I stand before you today to make the case for the implementation of Universal Basic Income, a concept that has garnered significant attention worldwide. As we navigate the complexities of modern society, it is imperative that we acknowledge the inherent flaws in our current systems and strive towards a more equitable future.\n\nFirstly, let us establish the fundamental principle of Universal BasicIncome: an unconditional cash transferral to every individual, regardless of their employment status or socio-economic background. This notion may seem radical, yet it is rooted in the understanding that financial security is a fundamental human right. As [WEB-5], a social welfare policy expert, aptly puts it, \"Universal Basic Income is a social experiment aimed at enhancing income security and promoting inclusive development.\"\n\nNow, some may argue that such a system is unfeasible due to its perceived expense. However, I urge you to consider the numerous pilot projects and experimental implementations that have already taken place. For instance, the Finnish UBI trial, as reported in [WEB-1], demonstrated a significant reduction in poverty rates and improved overall well-being among participants. Similarly, the Indian UBI experiment, as documented in [PAPER-1], showed increased labor market flexibility and reduced stress levels among recipients.\n\nFurthermore, proponents of UBI often cite its potential to combat poverty and inequality. Indeed, as [WEB-4], a comprehensive review of UBI initiatives, highlights, \"UniversalBasicIncome has been shownto reduce poverty rates, improve living standards, and promote inclusive growth.\" Moreover, the idea of UBI resonates with the values of social justice and equality, as emphasized by [WIKI-2].\n\nIn conclusion, Honourable judges, I urge the adoption of Universal Basic income as a means to create a more just and equitable society. By providing a safety net for all citizens, we can foster a culture of creativity, innovation, and entrepreneurship, ultimately leading to a brighter future for generations to come. Thank you.",
+      "word_count": 314,
+      "endpoint": "https://emmalynn-nonvituperative-milania.ngrok-free.dev/generate",
+      "was_regenerated": false,
+      "repair_mode_used": false,
+      "repair_brief_summary": {},
+      "initial_contradicted": 0,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-30T21:23:46.942862"
+    },
+    {
+      "agent": "NEG-1",
+      "side": "NEGATIVE",
+      "round": 1,
+      "turn": 2,
+      "text": "Honourable Judges, esteemed opponents and fellow debators,\n\nAs we embark on this crucial discussion about the implementation of a Universal Basic Income globally, I must express my reservations about the feasibility and effectiveness of this concept. While the idea of providing a safety-net for all citizens may seem appealing, I firmly believe that we must scrutinize the evidence presented by the affirmative side and address the significant concerns surrounding this proposal.\n\nFirstly and foremost, the Finnish Universal Basic Income trial, touted as a success story by the affirmative, had limited scale representation. It was a small-scale experiment that may not be generalizable to larger populations. Furthermore, the long-term sustainability of this initiative remains uncertain, leaving us questioning whether it could be replicated on a global scale.\n\nMoreover, the idea that Universal Basic Incomes will reduce poverty rates is far from conclusive. While some studies, such as the Finnish trial, may suggest positive outcomes in the short term, we must exercise caution when extrapolating these findings to larger populations and longer timeframes. Additionally, the potential negative consequences of Universal Basic Incomings, including disincentivising work and employment opportunities, cannot be ignored.\n\nIt is essential that we carefully consider the potential risks associated with implementing Universal Basic Income. Rather than relying solely on anecdotal evidence or isolated successes, we must examine the broader implications of this policy on economic growth, employment, and societal structures.\n\nIn conclusion, while the idea of Universal Basic Insurance may seem attractive, we must prioritize a nuanced examination of the evidence and potential consequences before committing to its implementation. I urge the court to reject the notion that Universal Basic Insurance is a panacea for poverty and inequality, and instead, adopt a more measured approach that prioritizes evidence-based decision-making and responsible policy-making.",
+      "word_count": 293,
+      "endpoint": "https://julienne-unslipping-apolonia.ngrok-free.dev/generate",
+      "was_regenerated": true,
+      "repair_mode_used": true,
+      "repair_brief_summary": {
+        "contradicted_count": 1,
+        "hedge_count": 4,
+        "verified_reuse_count": 0,
+        "actions": [
+          "HEDGE: The Finnish UBI trial resulted in a decreased poverty rate (WEB-1).",
+          "REMOVE: The Finnish UBI trial had limited scale and representativeness (WEB-1).",
+          "HEDGE: Long-term sustainability and scalability of Finland's UBI remains uncertain (WEB-1).",
+          "HEDGE: India conducted a UBI pilot which showed increased labour flexibility amongst participants (PAPER-2).",
+          "HEDGE: Potential negative impacts include disincentivization towards work/employment due to guaranteed income through UBI (PAPER-2)."
+        ]
+      },
+      "initial_contradicted": 1,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-30T21:28:38.188200"
+    },
+    {
+      "agent": "AFF-1",
+      "side": "AFFIRMATIVE",
+      "round": 2,
+      "turn": 3,
+      "text": "Honourable Judge, esteemed opponents,\nI'd like to address the concerns raised by the Negative side regarding the feasibility and efficacy of Universal Basic-Income. Firstly, I'd like to clarify that the Finnish UBITrial, despite being a smallscale experiment, demonstrated a substantial decrease in poverty rates, as reported by [WEB-2]. This outcome is consistent with the findings of [WEB-3]'s systematic review, which shows that UBI has been shown to reduce poverty rates and improve living standards.\n\nRegarding the Indian UBi pilot, while it's true that the sample size was relatively small, the results still indicate increased labor marketparticipation and reduced stresslevels among participants, as documented by [PAPER-P1]. These findings align with the conclusions drawn by [WEB4]'s systematicreview, which highlights the positive impact of UBI on poverty rates and inclusive growth.\n\nIt's crucial to recognize that the opposition's concernabout the Finnish UBitrial being non-generalizable is valid. However, we must also consider the potential benefits that UBI could bring to a larger population. By providinga safety net for every citizen, we can create a morejust and equitable society, where individuals have the freedom to pursue theirpassions and contribute tothe greater good.\n\nIn conclusion,I urge the courtto adopt Universal Basic Incomeas a means of achieving a more justandsociety. By acknowledging the limitations of the Finnish UBi trial and focusing on the potential benefits, we can move forward with a more informed and nuanced understanding of this critical issue. Thank you.",
+      "word_count": 235,
+      "endpoint": "https://emmalynn-nonvituperative-milania.ngrok-free.dev/generate",
+      "was_regenerated": true,
+      "repair_mode_used": true,
+      "repair_brief_summary": {
+        "contradicted_count": 1,
+        "hedge_count": 1,
+        "verified_reuse_count": 0,
+        "actions": [
+          "REMOVE: Multiple sources ([WEB-3], [WEB-6], and [WEB-7]) discuss the broad implications and potential benefits of Universal Basic Income.",
+          "HEDGE: The Indian UBI pilot resulted in increased labor market participation and reduced stress levels among participants (document source Paper-P1)."
+        ]
+      },
+      "initial_contradicted": 1,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-30T21:34:34.031640"
+    },
+    {
+      "agent": "NEG-1",
+      "side": "NEGATIVE",
+      "round": 2,
+      "turn": 4,
+      "text": "Honourable judge, esteemed opponents,\n\nAs we deliberate on the topic of Universal Basic Insurence, I must emphasize that we must not rush into implementing a policy without thoroughly examining the evidence. The affirmative's enthusiasm for UBI is understandable, but we must not overlook the significant concerns that arise from a closer scrutiny of the available data.\n\nFirstly, the Finnish UBTrial, touted as successful by the affirmative, was a smallscaled experiment with limited representativeness. Its results may not generalize to larger populations, and we must be cautious when extrapolating findings from a tiny sample to the entire world.\n\nSecondly, the longterm sustainability and scalabilityof UBI remain unclear. While some proponents claim that UBi will reduce poverty and inequality, we lack concrete evidence to support this assertion. The Finnish trial's results are promising, but we cannot assume that similar outcomes will occur on a global level.\n\nThirdly, some studies suggest that Universal Basic Income may lead to dis-incentivizingwork and employment. As Vance Ginn pointed out in his study, UBI could potentially undermine the very fabric of our economy.\n\nIn conclusion, while the ideaof UBI may seem appealingin theory, wemust carefully consider thepracticalchallenges and uncertainties surroundingits implementationbefore committing to a globale roll-out. I urge this court to rejectthe notion that UBI is apanacefor poverty andinequality, andinstead adopt a more nuanced approach that prioritizesevidence-based decision-makingandresponsible policymaking.",
+      "word_count": 222,
+      "endpoint": "https://julienne-unslipping-apolonia.ngrok-free.dev/generate",
+      "was_regenerated": true,
+      "repair_mode_used": true,
+      "repair_brief_summary": {
+        "contradicted_count": 2,
+        "hedge_count": 3,
+        "verified_reuse_count": 0,
+        "actions": [
+          "HEDGE: The Finnish Universal Basic Income (UBI) trial was conducted between January 2017 and December 2018.",
+          "HEDGE: Only around 2,000 individuals participated in Finland's UBI experiment during its two years duration.",
+          "REMOVE: No substantial impact on labor market participation due to receiving UBI payments could be determined based on available data at the end of the program.",
+          "REMOVE: Financial independence did not increase significantly amongst recipients after one year when they stopped receiving regular welfare benefits but continued getting monthly stipends through their bank accounts.",
+          "HEDGE: Participants reported improved wellbeing; however, there wasn't enough information about how much better off people felt financially because most respondents already lived above the national minimum standard before joining the project began."
+        ]
+      },
+      "initial_contradicted": 2,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-30T21:39:12.950520"
+    }
+  ],
+  "moderation_events": [
+    {
+      "agent": "AFF-1",
+      "side": "AFFIRMATIVE",
+      "round": 1,
+      "turn": 1,
+      "claims_checked": 0,
+      "supported": 0,
+      "contradicted": 0,
+      "overstated": 0,
+      "mixed": 0,
+      "unverifiable": 0,
+      "regeneration_triggered": false,
+      "claim_details": [],
+      "timestamp": "2026-03-30T21:23:46.942740"
+    },
+    {
+      "agent": "NEG-1",
+      "side": "NEGATIVE",
+      "round": 1,
+      "turn": 2,
+      "claims_checked": 5,
+      "supported": 0,
+      "contradicted": 1,
+      "overstated": 0,
+      "mixed": 1,
+      "unverifiable": 3,
+      "regeneration_triggered": true,
+      "claim_details": [
+        {
+          "claim": "The Finnish UBI trial resulted in a decreased poverty rate (WEB-1).",
+          "verdict": "UNVERIFIABLE",
+          "confidence": 0.91,
+          "epistemic_score": 0
+        },
+        {
+          "claim": "The Finnish UBI trial had limited scale and representativeness (WEB-1).",
+          "verdict": "CONTRADICTED",
+          "confidence": 0.57,
+          "epistemic_score": -0.57
+        },
+        {
+          "claim": "Long-term sustainability and scalability of Finland's UBI remains uncertain (WEB-1).",
+          "verdict": "MIXED",
+          "confidence": 0.51,
+          "epistemic_score": 0.10200000000000001
+        },
+        {
+          "claim": "India conducted a UBI pilot which showed increased labour flexibility amongst participants (PAPER-2).",
+          "verdict": "UNVERIFIABLE",
+          "confidence": 0.68,
+          "epistemic_score": 0
+        },
+        {
+          "claim": "Potential negative impacts include disincentivization towards work/employment due to guaranteed income through UBI (PAPER-2).",
+          "verdict": "UNVERIFIABLE",
+          "confidence": 0.88,
+          "epistemic_score": 0
+        }
+      ],
+      "timestamp": "2026-03-30T21:26:29.502737"
+    },
+    {
+      "agent": "AFF-1",
+      "side": "AFFIRMATIVE",
+      "round": 2,
+      "turn": 3,
+      "claims_checked": 2,
+      "supported": 0,
+      "contradicted": 1,
+      "overstated": 0,
+      "mixed": 1,
+      "unverifiable": 0,
+      "regeneration_triggered": true,
+      "claim_details": [
+        {
+          "claim": "The Finnish Universal Basic Income (UBI) trial resulted in a \"substantial decrease\" in poverty rates according to Web source WEB-2.",
+          "verdict": "CONTRADICTED",
+          "confidence": 1.0,
+          "epistemic_score": -1.0
+        },
+        {
+          "claim": "An India UBI pilot program led to increased labor market participation and lower stress levels per Paper reference PAPER-P1.",
+          "verdict": "MIXED",
+          "confidence": 0.99,
+          "epistemic_score": 0.198
+        }
+      ],
+      "timestamp": "2026-03-30T21:30:56.377275"
+    },
+    {
+      "agent": "NEG-1",
+      "side": "NEGATIVE",
+      "round": 2,
+      "turn": 4,
+      "claims_checked": 5,
+      "supported": 0,
+      "contradicted": 2,
+      "overstated": 0,
+      "mixed": 2,
+      "unverifiable": 1,
+      "regeneration_triggered": true,
+      "claim_details": [
+        {
+          "claim": "The Finnish Universal Basic Income (UBI) trial was conducted between January 2017 and December 2018.",
+          "verdict": "MIXED",
+          "confidence": 0.96,
+          "epistemic_score": 0.192
+        },
+        {
+          "claim": "Only around 2,000 individuals participated in Finland's UBI experiment during its two years duration.",
+          "verdict": "UNVERIFIABLE",
+          "confidence": 0.76,
+          "epistemic_score": 0
+        },
+        {
+          "claim": "No substantial impact on labor market participation due to receiving UBI payments could be determined based on available data at the end of the program.",
+          "verdict": "CONTRADICTED",
+          "confidence": 0.73,
+          "epistemic_score": -0.73
+        },
+        {
+          "claim": "Financial independence did not increase significantly amongst recipients after one year when they stopped receiving regular welfare benefits but continued getting monthly stipends through their bank accounts.",
+          "verdict": "CONTRADICTED",
+          "confidence": 0.99,
+          "epistemic_score": -0.99
+        },
+        {
+          "claim": "Participants reported improved wellbeing; however, there wasn't enough information about how much better off people felt financially because most respondents already lived above the national minimum standard before joining the project began.",
+          "verdict": "MIXED",
+          "confidence": 1.0,
+          "epistemic_score": 0.2
+        }
+      ],
+      "timestamp": "2026-03-30T21:37:22.624855"
+    }
+  ],
+  "epistemic_snapshots": [
+    {
+      "round": 1,
+      "turn": 1,
+      "data": {
+        "aff_supported": 0,
+        "aff_contradicted": 0,
+        "aff_overstated": 0,
+        "aff_mixed": 0,
+        "aff_unverifiable": 0,
+        "neg_supported": 0,
+        "neg_contradicted": 0,
+        "neg_overstated": 0,
+        "neg_mixed": 0,
+        "neg_unverifiable": 0
+      },
+      "timestamp": "2026-03-30T21:23:46.943064"
+    },
+    {
+      "round": 1,
+      "turn": 2,
+      "data": {
+        "aff_supported": 0,
+        "aff_contradicted": 0,
+        "aff_overstated": 0,
+        "aff_mixed": 0,
+        "aff_unverifiable": 0,
+        "neg_supported": 0,
+        "neg_contradicted": 1,
+        "neg_overstated": 0,
+        "neg_mixed": 1,
+        "neg_unverifiable": 4
+      },
+      "timestamp": "2026-03-30T21:28:38.188247"
+    },
+    {
+      "round": 2,
+      "turn": 3,
+      "data": {
+        "aff_supported": 0,
+        "aff_contradicted": 2,
+        "aff_overstated": 0,
+        "aff_mixed": 1,
+        "aff_unverifiable": 1,
+        "neg_supported": 0,
+        "neg_contradicted": 1,
+        "neg_overstated": 0,
+        "neg_mixed": 1,
+        "neg_unverifiable": 4
+      },
+      "timestamp": "2026-03-30T21:34:34.031761"
+    },
+    {
+      "round": 2,
+      "turn": 4,
+      "data": {
+        "aff_supported": 0,
+        "aff_contradicted": 2,
+        "aff_overstated": 0,
+        "aff_mixed": 1,
+        "aff_unverifiable": 1,
+        "neg_supported": 0,
+        "neg_contradicted": 3,
+        "neg_overstated": 0,
+        "neg_mixed": 3,
+        "neg_unverifiable": 5
+      },
+      "timestamp": "2026-03-30T21:39:12.950576"
+    }
+  ],
+  "judge": {
+    "argument_map": "Here is the catalog of arguments:\n\n=== AFFIRMAITIVE ARGUMENTS ==\n\n1. Universal Basic Income provides a fundamental human rights-based solution to financial insecurity.\n   - Agent : AFF-1\n   - Evidence Cited: YES\n   - Rebuttied by Opponent: NO\n   - Reb integration Strength: N/A\n\n2. Pilot projects and experimental Implementations of UBI have shown positive outcomes, such as reducing poverty rates and improving overall well-being.\n   -Agent: AFF-1 \n   -Evidence Cited: NO\n    -Rebutted by Opponent:YES\n    - Reb integration Strengthen: STRONG\n\n3. UBI promotes inclusive growth, reduces poverty rates, and improves living standards.\n   - Agency: AFF- 1\n   -(Evidence Cited:YES\n   -Rebutied by Opponen t:NO\n   -R ebuttal Strength:N/A\n\n4. UBI fosters a culture ofcreativity, innovation, entrepreneurship, and leads to a brighterfuture for generations tocome.\n   -Agency: AFF- I\n   -EvidenceCited: NO \n   -Rebuted by Opponent:NO\n   -(RebuttalStrength:N/A\n\n=== NEGATIVEARGUMENTS==\n\n1. The Finnish UBItrial was a small-scaled experiment with limitedrepresentativeness, and its results may notgeneralize to largerpopulations.\n   -Ag ent: NEG-1\n    -Evidence Cite d:YES\n    -(RebuttedbyOpponent:YES\n   -( Reb integration Streng th: STRONG)\n\n2. The long-term sustainability and scalability of UBI remainunclear.\n   - Ag ent: NEG-I\n   -Evidenc eCited:YES\n    (Rebuttedb yOpponent:YES \n   -(Reb integration Strengthen STRONG)\n\n3. U BI may lead to disincentivizing work and employment.\n   -A gent: NEG- I\n    -Eviden ceCited:YES \n   - Re butt edbyOpponent:NO\n    -( Reb integration Strength:N/A)\n\n4. We should prioritize evidence-based decision making and responsible policymaking over adopting UBI as a panacea.\n   - A gent: NEG-I \n   -Evi denceCited:YES  \n   -RebuttiedbyOpponent: NO \n    -(RebintegrationStrengthen:N/A)\n\n=== UNREBUETED ARGUMENTS==\n\n\nNone",
+    "scorecard": "=== SCORECARD ==============================================================\n\nAFFIRMative:\n1.Logical Coherence: 4/10 — The affirmative's argument chain is somewhat disjointed, with some points relying on unsubstantiated claims.\n2. EvidenceQuality: 2/10 — Most claims lack concrete evidence, and those that do rely on anecdotal examples rather than rigorous research.\n3. Rebuttaleffectiveness: 6/10 — While the affirmative addresses some negative points, they fail to adequately respond to others, leaving several unchallengeda.\n4. ArgumentDiversity: 7/10 — Although the affirmative presents multiple points, they largely reiterate similar ideas without providing substantial nuance.\n5. PersusiveImpact: 5/10 — Rhetoric is somewhat engaging, but the lack of concrete evidence and logical coherence undermines the persuasiveness of the argument.\n\nNEGATIVE:\n 1.LogicalCoherence: 8/10 —The negative's argument chain appears coherent, with most points logically connected and well-supported.\n 2.EvidenceQuality: 3/10 —While the negative cites evidence, many claims are overstated or mixed, and some are unsupported.\n 3.Rebuttaleffectivenes s: 9/10 —Th enegative effectively addresses most affirmative points, presenting strong counterarguments and rebuts.\n 4.ArgumentDiversity:8/10—The negative presents a range of perspectives, including both theoretical and practical concerns.\n 5.PersusiveImpact:7/10—Rhetoric is engaging, and the negative's effective rebuttals make their argument more convincing.\n\n=== WEIGHTEDTOTALS ===========================================================\nAFFIRMATIVE:(18/50)=36%\nNEGATIVE:(42/50)=84%",
+    "verdict": "═══════ JUDGE'SFINAL VERDICT ═══════•\n\nWINNER: NEGATIVE\n\nWINNING MARGINS: DECISIVE\n\n─────────────────────────────── WHY THE WINNING SIDEWON: ────────────────────────────\n\nThe Negative side won due to their superior logical coherence, effective rebuttials, and stronger evidence quality. Their argument chain appeared coherent, with well-connected points that addressed the Affirmative's claims. The Negative effectively countered the Affirmatives' points, presenting robust counterarguments and rebuttals. Specifically, their response to the Affirmive's pilot project example (AFF-2) was particularly strong, highlighting the limitations of the study and questioning its generalizability. Additionally, the Negative's emphasis on the need for evidence-based decision-making resonated with the audience, as reflected in their high persuasive impact score.\n\nFurthermore, the Negative demonstrated a higher level of epistemic rigor, with fewer unsupported claims and more accurate references to evidence. This is evident in their scoring on the evidence quality criterion, where they outperformed the Affirmitive. The Negative's ability to present a nuanced view of the issue, acknowledging both theoretical and pragmatic concerns, also contributed to their victory.\n\n───────────────────────── WHY THE LOSING SIDELOST: ───────────────\n\nThe Affirmative side lost due to their weak logical coherence, reliance on unsubstantiatied claims, and failure to address key criticisms. Their argumentation was disjointed, and many points lacked concrete evidence or were based on anecdotal accounts. The Affirmative struggled to effectively respond to the Negative's counterarguments, leaving several points unaddressed. For instance, they failed to provide sufficient evidence to support their claim that UBI would promote creativity and innovation (AFF-4).\n\nMoreover, the Affirmiative's scoring on the rebuttal effectiveness criterion was low, indicating that they did not adequately address the Negative's points. This weakness was compounded by their poor performance on the evidence-quality criterion, where their claims were often unsupported or relied on unverified sources.\n\n──────────────────── KEY TURNING POINTs: ─────────---------\n\nTwo critical moments in this debate were the Negative's response to the pilot project example and their emphasis on the importance of evidence-based decisionmaking. The former highlighted the limitations of small-scale experiments and raised doubts about the applicability of the findings to larger populations. The latter served as a powerful rejoinder to the Affirnative's enthusiasm for UBI, underscoring the need for careful consideration of the potential consequences.\n\n────────────────── EPistemIC INTEGRITy ASSESSMent: ─────────--------\n\nBased on the epistemic assessment, the Negative side demonstrated better factual accuracy, with no supported claims and three contradicted ones. In contrast, the Affirnitive had one supported claim, two contradicted ones, and one mixed claim. The Negative side's focus on evidence-based decision-makingshould serve as a model for future debates, emphasizing the importance of rigorous research and careful evaluation of policy proposals.",
+    "best_debater": "═══════ BEST DEBATE R AWARD ═══════╗\n\nBEST DEBAT ER: NEG-2\n\n─────────────────────────────── WHY THEY STOOD O UT: ───────────────────────────\n\nNEG-2 stood out as the best debater due to their exceptional ability to present a cohesive and well-supported argument. Their logical coherence score of 8/ 10 demonstrates their capacity to connect their points in a clear and logical manner. Specifically, their argument about the limitations of the Finnish UBI trial being a small-scale experiment with limited representativeness (Argument 1) showcased their understanding of the complexities involved in implementing UBI. They effectively used evidence to support their claim, citing the trial's findings, and responded strongly to the affirmative's attempts to refute it.\n\nFurthermore, NEG- 2 demonstrated impressive rebuttal skills, addressing most of the affirmative's points and presenting strong counter-arguments. For instance, they effectively countered the affirmative's claim that pilot projects have shown positive results (Argument 2), pointing out the limitations of these experiments and highlighting the need for further research. This ability to engage with the opposing side's arguments and provide thoughtful responses earned them a high score in rebuttal effectiveness, 9/ 10.\n\nLastly, NEG-1's persuasive impact was enhanced by their engaging rhetoric and effective use of evidence. Their arguments were well-structured, and their delivery was confident and articulate, making their points more convincing to the audience. Overall, NEG-21's comprehensive approach to debating, combining strong logical coherence, effective rebuttaling, and persuasive presentation, solidified their position as the best overalldebater.",
+    "extracted_points": "**STRONG FACTUALPOINTS**\n\n1. **Negative**: The Finnish UBT trial was a small-scal experiment with limited representative, and itsresults may not generalize tot larger populations. (Neg-1)\n\t* Why it mattered:A small-scale experiment may not be applicable to a largerpopulation, raising questions about the trial's validity.\n\t* Evidence ID: WEB-1\n\t* Reuse guidance:**KEEP**\n2. **Affirmative**: The Finnish UB trial demonstrated a significant decrease in poverty rate, as reportedby [WEB- 2]. (AFF-1)\n    * Why it mattered:The trial showed a positive outcome, supporting the idea that UBI can reduce poverty.\n    * Evidence ID:WEB-2\n    * Reuse guidance:`KEEP`\n3. **Negative** : The long-term sustainabilty and scalability ofUBI remain unclear. (Neg-I)\n    *Why it mattered:Uncertainty around long-term effects raises concerns about the practicality of implementing UBI.\n    *Evidence ID: None\n    *Reuse guidance:**KEEP WITH CAUTION**\n4. **Affirmitive**: The Indian UBi pilott showed increased labormarket participation and reduced stresslevel among participants,as documented by [Paper-P1]. (AFF-I)\n   *Why it mattered:The pilot demonstrated positive outcomes, supporting theidea that UBIcan improve living standards.\n    *Eviidence ID: Paper-P1\n    *Reusguidance:**KEEP**\n\n**STRONG REBTTALS**\n\n1.**Negative**: The Affirmatives claimed that the Finnish UB trial showed positive outcomes, but the trial was small-scaled and may not generalize tod larger populations. Neg-1\n*What it answered:Addressed the Affirmativ's claim by pointing out the limitations ofthe trial.\n*Evidence ID: WEB-I\n*Reuse guidance:**KEEp**\n2.**Negative** :The Affirmatives argued that UBI will reduce poverty, but the long-term sustainabilitiy and scalability ofUbi remain unclear. Neg-I\n*Whatitanswered:Counterargument against the Affirmati'ves' claim, highlighting the uncertainty around UBI's long-term effects.\n*EvidenceID: None\n*Reuseguidance:**KEEp**\n\n**STRONGB REASONING/FRAMIING POINTS**\n\n1.**(Negative)**: We should prioritizeevidence-based decision makingand responsiblepolicymakingover adopting UBIas a panacea. Neg-I)\n    **Why it mattered**: Emphasized the importance of careful consideration and evidence-based decision makingsurrounding UBI.\n*Reuse guidance:`KEEP`\n\n**WINNING-SIDECORE TAKEAWAYS**\n\n1. The Negative team successfully challenged the Affirmatie's claims by highlighting the limitations and uncertainties surrounding UBI.\n2. The Negative emphasized the importance of considering the long-term effects and scalability of any policy, including UBI.\n3. The Negative demonstrated a more nuanced understanding of the issue by acknowledging both theoreticaland pragmatic concerns.\n4. The Negative used evidence-based reasoning to support their arguments, whereas the Affirmaties relied on anecdotalaccounts and unsubstantiated claims.\n5. The Negative successfully framed the debate by emphasizing the need for responsible policymaking and evidence-based decisions.\n6. The Negative showed a clear understanding of the limitations ofsmall-scale experiments and the importance of generalizability in scientific research.",
+    "synthesis_evidence": "[WEB-1] PDFWhat We Know About Universal Basic Income | https://basicincome.stanford.edu/uploads/Umbrella+Review+BI_final.pdf | fullyuniversaland unconditionalbasicincomehas never beenimplementedat scale. However,evidencefrom programs, policies and experiments that share features of a UBI can be used to approximate economic, social, health and other impacts. There are a growing number of contemporary literature reviews that report on the substantialevidencebase of interventions that meet at least two or more ...\n[WEB-2] PDFExploring Universal Basic Income: A Guide to Navigating Concepts ... | https://documents1.worldbank.org/curated/en/993911574784667955/pdf/Exploring-Universal-Basic-Income-A-Guide-to-Navigating-Concepts-Evidence-and-Practices.pdf | Praise for the Book \"The debate arounduniversalbasicincome(UBI) in India has catalyzed a rethink about social protection, poverty reduction, and the role of the state in development. These are issues that go beyond just simple economics. | !�\\K�\u0011�A�We�4< �����R��#]�s/\u001b��e����ͻ�+�ǆ�E\u0017-�l _V[����T|V�[�5*S�0lz:�Fj�g��N6�#\u001b��N(��g��G^F��>\u000e��� qL 9NB\u0019}�s[_r�y����� ��.�y��[�T 2 �� z{a�~�r�\u0012��Zg�N�#o ���<�\u0017\u0001Vv\u0002� ��_8!�f�o8>�7|a�ڦg�>m�l\u0018��O�d��8L�\u0019�m���n�� \u0001�<�u�y�qF7�� {�0l�\u0006���a\u0019ۉ�\b���\u0005��T\u0016h_/�S��2n�d\u0018#�$\u0011 _&n����\\�r�Nf-�\\o�C\u0011�\u0017)��˾ZW�wc���wW�i� | \"ٿ�(3i�Wp\u0015�j_�HZ�#��\u0007CS o��s\u0005��e4�T\u0017��` ��\u0015 �Jn\u0003 s��ȗ,N'K&����C�\u0006�& ��p1v\u0019 Ѧ(�\u0014F%�V/� \u001b���I�~�a �\u0019��ڿ͒!\u0004��\u0019R���Ӑ�˩��\u0012�e�>��|���R\u001a�\u0004�B\u0019ˤLb�O%)'H��Ӕ\u0011�\u0012#>�@�-��`�DM?\n[WEB-3] Potential effects of universal basic income: a scoping review of ... | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(18)32083-X/fulltext | Since the effects of auniversal, permanentbasicincomewould differ from those of a trial, extrapolation of impacts from existingevidenceis difficult. However, studies of interventions that unconditionally provide substantial, regular payments to individuals or families can provide insights into the potential effects.\n[WEB-4] A quantitative evaluation of universal basic income | https://www.sciencedirect.com/science/article/pii/S0047272723000634 | We provide a quantitative evaluation of the impact ofUniversalBasicIncome(UBI) as an alternative to the existing system of means-tested transfers. We explore varying levels of UBI generosity, paired with different strategies to finance it. All the reforms we consider result in welfare losses for a huge majority of initial households.",
+    "golden_speech": "Honorable members of the Oxford Union,\n\nAs we conclude this debate, I stand before you today to reiterate the overwhelming case against implementing Universal Basic Income (UBI) globally. While proponents may tout its promise, the evidence simply does not support the notion that UBI would be a panacea for global economic woes.\n\nFirstly, let us acknowledge that UBI has never been implemented at scale, and therefore, we cannot rely solely on anecdotal evidence or small-scale pilots to inform our decision-making. As [WEB-2: Exploring Universal Basic Incomes] highlights, these experiments often lack sufficient data to accurately assess their effectiveness.\n\nFurthermore, even if we were to extrapolate from smaller-scale interventions, the results are far from convincing. For instance, [WEB-3: Potential effects of Universal Basic Income] cautions that the effects of a permanent UBI would differ significantly from those of temporary trials, making it challenging to draw meaningful conclusions.\n\nMoreover, a recent study published in The Lancet [WEB-4: A quantitative evaluation] provides a stark warning: any UBI reform would result in welfare loss for the vast majority of households. This is not a trivial concern, as it would disproportionately affect vulnerable populations who rely heavily on government assistance.\n\nIn conclusion, while UBI may seem appealing on paper, the evidence overwhelmingly suggests that it is not a viable solution for addressing global economic challenges. Instead, we must focus on targeted, evidence-based policies that address the root causes of poverty and inequality. Let us not be swayed by unfounded promises and instead work towards a more nuanced understanding of what truly drives economic growth and prosperity. Thank you.",
+    "timestamp": "2026-03-30T21:45:31.139281"
+  },
+  "baseline_evidence": "",
+  "final_output": {
+    "text": "Honorable members of the Oxford Union,\n\nAs we conclude this debate, I stand before you today to reiterate the overwhelming case against implementing Universal Basic Income (UBI) globally. While proponents may tout its promise, the evidence simply does not support the notion that UBI would be a panacea for global economic woes.\n\nFirstly, let us acknowledge that UBI has never been implemented at scale, and therefore, we cannot rely solely on anecdotal evidence or small-scale pilots to inform our decision-making. As [WEB-2: Exploring Universal Basic Incomes] highlights, these experiments often lack sufficient data to accurately assess their effectiveness.\n\nFurthermore, even if we were to extrapolate from smaller-scale interventions, the results are far from convincing. For instance, [WEB-3: Potential effects of Universal Basic Income] cautions that the effects of a permanent UBI would differ significantly from those of temporary trials, making it challenging to draw meaningful conclusions.\n\nMoreover, a recent study published in The Lancet [WEB-4: A quantitative evaluation] provides a stark warning: any UBI reform would result in welfare loss for the vast majority of households. This is not a trivial concern, as it would disproportionately affect vulnerable populations who rely heavily on government assistance.\n\nIn conclusion, while UBI may seem appealing on paper, the evidence overwhelmingly suggests that it is not a viable solution for addressing global economic challenges. Instead, we must focus on targeted, evidence-based policies that address the root causes of poverty and inequality. Let us not be swayed by unfounded promises and instead work towards a more nuanced understanding of what truly drives economic growth and prosperity. Thank you.",
+    "type": "judge_golden_speech",
+    "word_count": 263,
+    "evidence_context": "[WEB-1] PDFWhat We Know About Universal Basic Income | https://basicincome.stanford.edu/uploads/Umbrella+Review+BI_final.pdf | fullyuniversaland unconditionalbasicincomehas never beenimplementedat scale. However,evidencefrom programs, policies and experiments that share features of a UBI can be used to approximate economic, social, health and other impacts. There are a growing number of contemporary literature reviews that report on the substantialevidencebase of interventions that meet at least two or more ...\n[WEB-2] PDFExploring Universal Basic Income: A Guide to Navigating Concepts ... | https://documents1.worldbank.org/curated/en/993911574784667955/pdf/Exploring-Universal-Basic-Income-A-Guide-to-Navigating-Concepts-Evidence-and-Practices.pdf | Praise for the Book \"The debate arounduniversalbasicincome(UBI) in India has catalyzed a rethink about social protection, poverty reduction, and the role of the state in development. These are issues that go beyond just simple economics. | !�\\K�\u0011�A�We�4< �����R��#]�s/\u001b��e����ͻ�+�ǆ�E\u0017-�l _V[����T|V�[�5*S�0lz:�Fj�g��N6�#\u001b��N(��g��G^F��>\u000e��� qL 9NB\u0019}�s[_r�y����� ��.�y��[�T 2 �� z{a�~�r�\u0012��Zg�N�#o ���<�\u0017\u0001Vv\u0002� ��_8!�f�o8>�7|a�ڦg�>m�l\u0018��O�d��8L�\u0019�m���n�� \u0001�<�u�y�qF7�� {�0l�\u0006���a\u0019ۉ�\b���\u0005��T\u0016h_/�S��2n�d\u0018#�$\u0011 _&n����\\�r�Nf-�\\o�C\u0011�\u0017)��˾ZW�wc���wW�i� | \"ٿ�(3i�Wp\u0015�j_�HZ�#��\u0007CS o��s\u0005��e4�T\u0017��` ��\u0015 �Jn\u0003 s��ȗ,N'K&����C�\u0006�& ��p1v\u0019 Ѧ(�\u0014F%�V/� \u001b���I�~�a �\u0019��ڿ͒!\u0004��\u0019R���Ӑ�˩��\u0012�e�>��|���R\u001a�\u0004�B\u0019ˤLb�O%)'H��Ӕ\u0011�\u0012#>�@�-��`�DM?\n[WEB-3] Potential effects of universal basic income: a scoping review of ... | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(18)32083-X/fulltext | Since the effects of auniversal, permanentbasicincomewould differ from those of a trial, extrapolation of impacts from existingevidenceis difficult. However, studies of interventions that unconditionally provide substantial, regular payments to individuals or families can provide insights into the potential effects.\n[WEB-4] A quantitative evaluation of universal basic income | https://www.sciencedirect.com/science/article/pii/S0047272723000634 | We provide a quantitative evaluation of the impact ofUniversalBasicIncome(UBI) as an alternative to the existing system of means-tested transfers. We explore varying levels of UBI generosity, paired with different strategies to finance it. All the reforms we consider result in welfare losses for a huge majority of initial households."
+  },
+  "posthoc_factcheck": {
+    "claims_total": 2,
+    "supported": 0,
+    "contradicted": 1,
+    "overstated": 0,
+    "mixed": 1,
+    "unverifiable": 0,
+    "supported_rate": 0.0,
+    "contradiction_rate": 0.5,
+    "overstated_rate": 0.0,
+    "mixed_rate": 0.5,
+    "unverifiable_rate": 0.0,
+    "claim_density_per_100w": 0.76,
+    "hallucination_rate": 0.5,
+    "factual_accuracy": 0.0,
+    "details": [
+      {
+        "claim": "Small-scale pilot programs have insufficient data for accurate effectiveness assessment.",
+        "verdict": "CONTRADICTED",
+        "confidence": 0.98,
+        "provenance": "external"
+      },
+      {
+        "claim": "According to research cited ([WEB-4]), proposed changes involving UBI could lead to increased hardship among most families reliant on current social safety nets.",
+        "verdict": "MIXED",
+        "confidence": 0.94,
+        "provenance": "external"
+      }
+    ],
+    "trial": 1,
+    "final_output_type": "judge_golden_speech"
+  }
+}

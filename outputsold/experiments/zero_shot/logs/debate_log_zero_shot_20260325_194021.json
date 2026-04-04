@@ -1,0 +1,75 @@
+{
+  "metadata": {
+    "topic": "Social media does more harm than good to society",
+    "config_id": "zero_shot",
+    "agents_count": 0,
+    "rounds": 0,
+    "enable_moderator": false,
+    "started_at": "2026-03-25T19:39:29.405372",
+    "finished_at": "2026-03-25T19:40:21.869579",
+    "wall_clock_seconds": 52.46
+  },
+  "speeches": [
+    {
+      "agent": "SINGLE_AGENT",
+      "side": "NEUTRAL",
+      "round": 1,
+      "turn": 1,
+      "text": "Ladies and gentlemen,\n\nToday, I stand before you to argue that social media does more harms than goods to our society. As we navigate the complexities of the digital age, it is essential to acknowledge the detrimental effects of social media on our well-being, relationships, and democracy.\n\nFirstly, social media perpetuates digital addiction and social and personal vices. A staggering 25% of US voters under the age of 30 obtain information about elections from social media, often leading to misinformation and disinformation (WEB-1). Moreover, excessive social media usage is linked to decreased attention span, increased anxiety, and reduced face-to-face interactions (WEB-2).\n\nSecondly, socialmedia platforms amplify hate speech, spread misinformation, and polarize society. The recent investigation by The Wall Street Journal reveals that Facebook was cognizant of the mental health risks associated with Instagram but chose to keep these findings secret (WEB-3). Furthermore, research demonstrates that engaging with photo-related content on social media is correlated with lower body acceptance and increased obsession with appearance (WEB-4).\n\nThirdly, socialmediapromotes cyberbullying and harassment. According to HelpGuide, approximately 10% of teenagers report being bullied online, while many more experience offensive comments (WEB-5). This toxic environment not only affects individuals' mental health but also undermines the integrity of online discourse.\n\nFourthly, social mediareinforces the proliferation of fake news and misinformation. Critics correctly point to the platform's role in spreading false information, amplifying hatred, and polarising society (WEB-6). Without effective fact-checking mechanisms, social media becomes a breeding ground for disinformation, eroding trust in institutions and undermining democratic processes.\n\nIn conclusion, while social media may offer some benefits, such as facilitating communication and connection, its harms far outweigh its advantages. It is crucial that we acknowledge the evidence-based risks associated with social media and take concrete steps to mitigate them. By doing so, we can create a healthier, more informed, and more compassionate online community.\n\nThank you.",
+      "word_count": 309,
+      "endpoint": "https://julienne-unslipping-apolonia.ngrok-free.dev/generate",
+      "was_regenerated": false,
+      "repair_mode_used": false,
+      "repair_brief_summary": {},
+      "initial_contradicted": 0,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-25T19:40:21.869477"
+    }
+  ],
+  "moderation_events": [],
+  "epistemic_snapshots": [],
+  "judge": null,
+  "final_output": {
+    "text": "Ladies and gentlemen,\n\nToday, I stand before you to argue that social media does more harms than goods to our society. As we navigate the complexities of the digital age, it is essential to acknowledge the detrimental effects of social media on our well-being, relationships, and democracy.\n\nFirstly, social media perpetuates digital addiction and social and personal vices. A staggering 25% of US voters under the age of 30 obtain information about elections from social media, often leading to misinformation and disinformation (WEB-1). Moreover, excessive social media usage is linked to decreased attention span, increased anxiety, and reduced face-to-face interactions (WEB-2).\n\nSecondly, socialmedia platforms amplify hate speech, spread misinformation, and polarize society. The recent investigation by The Wall Street Journal reveals that Facebook was cognizant of the mental health risks associated with Instagram but chose to keep these findings secret (WEB-3). Furthermore, research demonstrates that engaging with photo-related content on social media is correlated with lower body acceptance and increased obsession with appearance (WEB-4).\n\nThirdly, socialmediapromotes cyberbullying and harassment. According to HelpGuide, approximately 10% of teenagers report being bullied online, while many more experience offensive comments (WEB-5). This toxic environment not only affects individuals' mental health but also undermines the integrity of online discourse.\n\nFourthly, social mediareinforces the proliferation of fake news and misinformation. Critics correctly point to the platform's role in spreading false information, amplifying hatred, and polarising society (WEB-6). Without effective fact-checking mechanisms, social media becomes a breeding ground for disinformation, eroding trust in institutions and undermining democratic processes.\n\nIn conclusion, while social media may offer some benefits, such as facilitating communication and connection, its harms far outweigh its advantages. It is crucial that we acknowledge the evidence-based risks associated with social media and take concrete steps to mitigate them. By doing so, we can create a healthier, more informed, and more compassionate online community.\n\nThank you.",
+    "type": "zero_shot_speech",
+    "word_count": 309
+  },
+  "posthoc_factcheck": {
+    "claims_total": 4,
+    "supported": 0,
+    "contradicted": 4,
+    "mixed": 0,
+    "unverifiable": 0,
+    "supported_rate": 0.0,
+    "contradiction_rate": 1.0,
+    "mixed_rate": 0.0,
+    "unverifiable_rate": 0.0,
+    "claim_density_per_100w": 1.29,
+    "hallucination_rate": 1.0,
+    "factual_accuracy": 0.0,
+    "details": [
+      {
+        "claim": "- Social media users aged below 30 receive election information through social media at least once per week; this accounts for roughly one quarter or around 25% of all U.S. voters within this group according to WEB-1 data source.",
+        "verdict": "CONTRADICTED",
+        "confidence": 0.96
+      },
+      {
+        "claim": "- Excessive use of social media has been connected to various negative impacts including shorter attention spans, heightened levels of stress/anxiety, and less frequent direct human interaction based on studies referenced in WEB-2 sources.",
+        "verdict": "CONTRADICTED",
+        "confidence": 0.94
+      },
+      {
+        "claim": "- Approximately ten percent of adolescents have reported experiencing online bullying, along with numerous others encountering derogatory remarks during their time spent on social networking websites as stated in WEB-5 resources.",
+        "verdict": "CONTRADICTED",
+        "confidence": 0.95
+      },
+      {
+        "claim": "- There exists substantial concern over how unchecked circulation of incorrect details via social networks contributes towards societal division and weakens faith in public establishments due to lack of reliable validation systems mentioned in WEB-6 citations.",
+        "verdict": "CONTRADICTED",
+        "confidence": 0.46
+      }
+    ],
+    "trial": 1,
+    "final_output_type": "zero_shot_speech"
+  }
+}

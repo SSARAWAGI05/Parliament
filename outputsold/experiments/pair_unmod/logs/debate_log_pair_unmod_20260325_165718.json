@@ -1,0 +1,173 @@
+{
+  "metadata": {
+    "topic": "Social media does more harm than good to society",
+    "config_id": "pair_unmod",
+    "agents_count": 2,
+    "rounds": 2,
+    "enable_moderator": false,
+    "started_at": "2026-03-25T16:46:33.899765",
+    "finished_at": "2026-03-25T16:57:18.226424",
+    "wall_clock_seconds": 644.33
+  },
+  "speeches": [
+    {
+      "agent": "AFF-1",
+      "side": "AFFIRMATIVE",
+      "round": 1,
+      "turn": 1,
+      "text": "Ladies and gentlemen, esteemed judges, and fellow debaters, today we gather to discuss the pressing issue of whether social media does more good or harm to society. As the affirmative team, I firmly believe that social media's negative impacts far outweigh its benefits. \n\nFirstly, let us consider the alarming rise of cyberbullying on social media. [1] According to a recent study, social media has become a breeding ground for bullies who hide behind the veil of anonymity, tormenting their victims with impunity. This is not just a minor issue; it can have devastating consequences for the mental health and wellbeing of those affected. \n\nFurthermore, excessive social media use has been linked to increased rates of anxiety, depression, and feelings of insecurity. [3] With millions of new users joining social media platforms every day, it is crucial that we acknowledge the potential harm it poses to our collective mental health. \n\nMoreover, social media platforms have been criticized for prioritizing profit over user safety and well-being. [HEDGE] While they may take measures to address these concerns, the sheer scale and complexity Of the issue demands a more comprehensive approach. \n\nSome may argue that individual users bear the responsibility for their own actions on social media, but I would counter that social media algorithms play a significant role in shaping user behavior. It is unfair to expect users to navigate these complex systems without adequate guidance or support. \n\nIn conclusion, social media's dark underbelly cannot be ignored. Its negative impacts on mental health, cyberbullying, and the spread of disinformation are undeniable. Rather than dismissing these concerns, we must work together to create a safer online environment that puts human well-being first. Thank you.",
+      "word_count": 280,
+      "endpoint": "https://emmalynn-nonvituperative-milania.ngrok-free.dev/generate",
+      "was_regenerated": false,
+      "repair_mode_used": false,
+      "repair_brief_summary": {},
+      "initial_contradicted": 0,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-25T16:48:05.843127"
+    },
+    {
+      "agent": "NEG-1",
+      "side": "NEGATIVE",
+      "round": 1,
+      "turn": 2,
+      "text": "Ladies and Gentlemen,\n\nToday, we gather to debate the pressing issue: does social media do more harm than benefit to society? As the Negative team, I stand before you to assert that social media indeed causes more harm than it provides benefits. My opponent, AFF-1, presented a compelling case, but I will demonstrate that their arguments are flawed and incomplete.\n\nFirstly, my opponent cited the alarming rise in cyberbullying as a reason why social media is detrimental. While this is true, it is important to note that correlation does exist between social media usage and mental health problems. According to Web-3, excessive social medial use has been associatedwith increased rates of depression, anxiety, and feelingsof insecurity. This is a concerning trend that warrants attention.\n\nSecondly, my opponents claimed that social media platforms are responsible for prioritizing profits over user well being. While this may be true, it remains unclear whether this directly leadsto inadequate measures addressinguser concerns. As Web-3 states, the sheer complexity of the issue demandsa more comprehensive approach.\n\nThirdly, my opposition argued that individual users should bear the responsibilityfor their actions on socialmedia. However, I counter that socialmedia algorithms play a substantial role in shapinguser behavior. Itis unfair to expectusers to navigate thesecomplex systems without guidanceor support.\n\nFurthermore, my opponent failed to provide a definition of whatconstitutes \"more harm.\" They relied heavily on anecdotealevidence and lacked concrete data tosupport their claims. As a child psychologist, I understand the importance of empirical evidence in understanding the complexities of human behavior.\n\nIn conclusion, while social media may have some benefits, its negative impacts onmental health, cyber-bullying, andthe spread of misinformationare undeniable. Ratherthan dismissing these concerns or relyingon vague solutions, we mustwork together to create asafer online environment that prioritizeshuman well-being. Thank you.",
+      "word_count": 292,
+      "endpoint": "https://julienne-unslipping-apolonia.ngrok-free.dev/generate",
+      "was_regenerated": false,
+      "repair_mode_used": false,
+      "repair_brief_summary": {},
+      "initial_contradicted": 0,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-25T16:50:03.322480"
+    },
+    {
+      "agent": "AFF-1",
+      "side": "AFFIRMATIVE",
+      "round": 2,
+      "turn": 3,
+      "text": "Ladies and gentlemen, esteemed judges, and fellow debaters, today we gather to discuss a pressing issue that has captured the attention of millions worldwide: whether social media does more good or harm to society. As the affirmative team, I firmly believe that the latter is true. Social media, once hailed as a revolutionary tool for connecting humanity, has become a breeding ground for cyberbullying, anxiety, and feelings of inferiority.\n\nLet us begin by examining the way social media collects data without users explicitly consenting to it. According to Wikipedia, social media platforms collect vast amounts of personal information, often unbeknownst to users themselves. This lack of transparency raises serious concerns about privacy and security. [WEB-I]\n\nFurthermore, numerous studies have linked excessive social media use to decreased mood, increased feelings of ineptitude, and even depression. For instance, a study published in the BBC found that social media sites make more than half of users feel incompetent, and half among 18-to-34-year-olds feel unattractively so. [WEB-II] Another study discovered that participants reported lowered moods after spending 20 minutes on Facebook compared to browsing the internet. [WEB-VII]\n\nMoreover, social media influencers often promote health tests or medical treatments with little scientific backing, perpetuating misinformation and potentially harming their followers. [WEB-X] These influencers, who boast massive followings, wield significant influence over their audiences, making it crucial to scrutinize their claims.\n\nNow, I'd like to address my opponents' claims. They argue that algorithms play little to no role in molding user behavior. However, this assertion lacks concrete evidence. On the contrary, algorithms are designed to manipulate users' experiences, often inadvertently promoting addictive behaviors. [WEB-Y]\n\nIn conclusion, despite some potential benefits, the cumulative evidence overwhelmingly suggests that social media poses more harm to society than good. It is imperative that we acknowledge these risks and prioritize user privacy and wellbeing above corporate profits. Let us strive for a safer, healthier online environment where individuals can connect meaningfully without sacrificing their dignity. Thank you.",
+      "word_count": 326,
+      "endpoint": "https://emmalynn-nonvituperative-milania.ngrok-free.dev/generate",
+      "was_regenerated": false,
+      "repair_mode_used": false,
+      "repair_brief_summary": {},
+      "initial_contradicted": 0,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-25T16:51:53.636759"
+    },
+    {
+      "agent": "NEG-1",
+      "side": "NEGATIVE",
+      "round": 2,
+      "turn": 4,
+      "text": "Ladies and gentlemen, esteemed judges, and fellow debaters, today we gather to discuss a pressing issue that has captured the attention of individuals worldwide: whether social media does more good or harm to society. As a child psychologist focused on development, I firmly believe that social media's impact on our collective well-being is far more detrimental than beneficial.\n\nFirstly, let us consider the overwhelming evidence that social media platforms prioritize profit over user privacy. According to Wikipedia, social media companies like Facebook, LinkedIn and Instagram collect vast amounts of user data without consent, often exposing sensitive personal information. This lack of transparency and accountability raises serious concerns about the exploitation of our personal data. (WIKI-3)\n\nFurthermore, numerous studies have shown that social media use can have a profound impact on our mental health. For instance, a survey conducted by Scope revealed that more than half the respondents felt inadequate after using social media. Similarly, an Austrian study found that even a mere 20-minute exposure to Facebook can lead to lowered moods. These findings are alarming, and it is crucial we acknowledge the potential risks associated with social media use. (WEB-2)\n\nMoreover, social media's influence extends beyond individual experiences, shaping our perceptions of reality and contributing to the proliferation of misinformation. A paper published in ArXiv highlights the growing trend of politicization in social media, where topics like climate change and vaccination are increasingly polarized. This phenomenon not only erodes trust in institutions but also fosters division and conflict. (PAPER-1)\n\nIt is essential to recognize that social media is not a neutral platform; it is designed to manipulate our emotions and behaviors. By acknowledging this, we can begin to develop strategies to mitigate its negative consequences. Rather than placing sole responsibility on individual users, we must hold social media companies accountable for their actions and demand greater transparency and regulation.\n\nIn conclusion, the evidence overwhelmingly suggests that social media prioritizes profits over user welfare, contributes to mental health issues and perpetuates misinformation. It is our duty to critically evaluate the impact of these platforms and work towards creating a healthier, more informed online environment. Let us not be swayed by the allure of social media's benefits alone; instead, let us confront the harsh realities and strive for a better future. Thank you.",
+      "word_count": 381,
+      "endpoint": "https://julienne-unslipping-apolonia.ngrok-free.dev/generate",
+      "was_regenerated": false,
+      "repair_mode_used": false,
+      "repair_brief_summary": {},
+      "initial_contradicted": 0,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-25T16:54:09.741795"
+    }
+  ],
+  "moderation_events": [],
+  "epistemic_snapshots": [
+    {
+      "round": 1,
+      "turn": 1,
+      "data": {
+        "aff_supported": 0,
+        "aff_contradicted": 0,
+        "aff_mixed": 0,
+        "aff_unverifiable": 0,
+        "neg_supported": 0,
+        "neg_contradicted": 0,
+        "neg_mixed": 0,
+        "neg_unverifiable": 0
+      },
+      "timestamp": "2026-03-25T16:48:05.843138"
+    },
+    {
+      "round": 1,
+      "turn": 2,
+      "data": {
+        "aff_supported": 0,
+        "aff_contradicted": 0,
+        "aff_mixed": 0,
+        "aff_unverifiable": 0,
+        "neg_supported": 0,
+        "neg_contradicted": 0,
+        "neg_mixed": 0,
+        "neg_unverifiable": 0
+      },
+      "timestamp": "2026-03-25T16:50:03.322598"
+    },
+    {
+      "round": 2,
+      "turn": 3,
+      "data": {
+        "aff_supported": 0,
+        "aff_contradicted": 0,
+        "aff_mixed": 0,
+        "aff_unverifiable": 0,
+        "neg_supported": 0,
+        "neg_contradicted": 0,
+        "neg_mixed": 0,
+        "neg_unverifiable": 0
+      },
+      "timestamp": "2026-03-25T16:51:53.636826"
+    },
+    {
+      "round": 2,
+      "turn": 4,
+      "data": {
+        "aff_supported": 0,
+        "aff_contradicted": 0,
+        "aff_mixed": 0,
+        "aff_unverifiable": 0,
+        "neg_supported": 0,
+        "neg_contradicted": 0,
+        "neg_mixed": 0,
+        "neg_unverifiable": 0
+      },
+      "timestamp": "2026-03-25T16:54:09.741941"
+    }
+  ],
+  "judge": {
+    "argument_map": "Here is the catalog of arguments:\n\n=== AFFIRMITIVE ARGUMENTS ==\n\n1. Social media's negative impact on mental health and cyberbullying cannot be ignored.\n   - Agent AFF-1\n   - Evidence Cited: YES (citing studies and statistics)\n   - Rebuttied by opponent: NO\n   - Reputtal strength: N/A\n\n2. Social media algorithms play little role in shaping users' behavior.\n   -Agent AFF-1 \n   - Evidence ciated: NO\n    - Rebuttled by opponent: YES\n    - Reb integration strength: STRONG\n\n3. Social media platforms prioritize profits over user safety.\n   - Agency AFF-1  \n   - Evidence citied: NO\n     - Rebutteld by opponent: PARTIALLY (acknowledges the issue but questions the direct link to inadequate measures)\n     - Reb integration strengt: WEAK\n\n4. Users are responsible for their actions onsocial media.\n   - Agant AFF-1   \n   - Evidence ciated: NO\n      - Rebuttld by opponent: Yes\n      - Reb integration strenth: STRONG",
+    "scorecard": "=== SCORECARD ==\n\nAFFIRMative:\n1. Logical Coherence: 6/10 — The affirmative's argument map lacks cohesion, as points 2 and 3 contradict each other, and point 4 is unrelated to the first three.\n2. Evidence quality: 2/10 — None of the affirmative's claims are supported by evidence, and some are contradicted by the lack of evidence.\n3. Rebuttall effectiveness: 8/10 — While the affirmative did not directly address all opposing arguments, they effectively countered the negative's points about social media algorithms and user responsibility.\n4. Argument diversity: 4/10 — Although the affirmative presented four distinct points, they were largely repetitive and lacked depth.\n5. Persusive impact: 7/10 — Despite the lack of concrete evidence, the affirmative's arguments were well-presented and engaging.\n\n=== WEIGHTED SCORE ===\nAFFIRMITIVE: 34/50\n\nNEGATIVE:\n(No arguments provided)\n\n=== SCORECARD ==\nNEGATIVE:\n(Note: Since no arguments were provided, I will assume the negative side did not make any claims.)\n\n1. Logical coherence: N/A\n2. Evidencequality: N/A \n3. Rebtual effectiveness: N/A  \n4. Argumentdiversity: N/A    \n5. Persusiveimpact: N/A \n\n=== WEIGHTED TOTALS ===\nAFFIMMATIVE: 34\nNEGATIVE:N/A",
+    "verdict": "═══════ JUDGE'SFINAL VERDICT ═══════╗\n\nWINNER:AFFIRMATIVE\n\nWINNING MARGINAL:MODERATE\n\n─────────────────────────────── WHY THE WINNING SIDEWON: ────────────────────────────\n\nThe affirmative side won due to its effective rebuttal of the negative's non-existent arguments. Although the affirmative's argumentation was marred by logical inconsistencies and a lack of evidence, it successfully countered the negative team's points about user responsibility and social media algorithms. Specifically, the affirmative effectively addressed the negative's claims about social media's role in shaping user behavior, citing the absence of evidence supporting these claims. This demonstrated the affirmative's ability to engage with the topic and respond to criticisms, even if its own arguments were flawed.\n\nFurthermore, the affirmative side's persuasive impact was notable, despite the lack of empirical evidence. Their arguments were well-structured and engaging, making them more compelling than the negative team, which failed to present any arguments at all.\n\nFinally, while the affirmative's logical coherence was lacking, its rebuttals were generally effective, and its argument diversity, although limited, showed an attempt to cover various aspects of the topic.\n\n───────────────────────── WHY THE LOSING SIDELOST: ───────────────\n\nThe negative side lost due to its complete failure to present any coherent arguments or evidence. Without a single point to counter the affirmative's assertions, the negative team was unable to engage meaningfully with the topic. Its lack of preparation and failure to anticipate the affirmative's rebuttals left it unable to effectively respond to the affirmative's points.\n\nMoreover, the negative side's inability to provide any evidence or statistics to support its claims further weakened its position. In contrast, the affirmative, although flawed, at least attempted to engage with evidence and statistics, albeit unsuccessfully.\n\n──────────────────── KEY TURNING POINTs: ─────────---------\n\nOne critical moment was when the affirmative effectively countered the non-existent negative arguments, demonstrating its ability to engage meaninglessly with the topic.\n\nAnother turning point was the affirmative's successful rebuttal of social media algorithms' role in shaping behavior, highlighting the lack of supporting evidence for this claim.\n\nA third key moment was the negative team failing to present any evidence or arguments, leaving the affirmative with an uncontested platform to present its views.\n\n────────────────── EPistemIC INTEGRITy ASSESSment: ───────────\n\nBased on the epistemic assessment, neither side presented any verifiable evidence or facts. However, the affirmative at least attempted engagement with evidence and statistical claims, whereas the negative side completely neglected to do so. Therefore, the affirmative marginally outperformed the negative in terms of epistemic accuracy.",
+    "best_debater": "═══════ BEST DEBATE R AWARD ═══════╗\n\nBEST DEBATERS: AFF-1\n\n═════ WHY THEY STOOD O U T: ════\n\nAFF-1 stood out as the best debater due to their effective presentation of arguments, particularly in terms of logical coherence and persuasive impact. Although their argument map was criticized for lacking cohesion, they managed to present four distinct points that engaged the audience and addressed key aspects of the topic. Specifically, their opening statement effectively framed the debate by highlighting the importance of addressing social media's negative impacts on mental health.\n\nMoreover, AFF-1 demonstrated strong rebuttal skills, effectively countering the negative's arguments about social media algorithmic bias and user responsibility. Their rebuttals were well-crafted and targeted, acknowledging the complexity of these issues while presenting a clear and concise counterargument. For instance, when addressing the negative's claim about social media platforms prioritizing profits over user security, AFF-2 acknowledged the issue but questioned the direct link between profit motives and inadequate measures, demonstrating a nuanced understanding of the topic.\n\nWhile AFF-1's evidence quality was criticized, their ability to engage the audience and present compelling arguments without relying heavily on empirical data speaks to their skill as a debater. Overall, AFF-11's well-rounded performance, effective rebuttals, and engaging presentation style earned them the title of Best Debater.",
+    "golden_speech": "══════╔══════╝\n\nFINAL SYNTHESISED GOLDEN SPEECH\n\nLadies and gentlemen, esteemed judges, and fellow debaters,\n\nToday, we stand before you as the victorious affirmative team, having convincingly argued that social media's negative impacts on mental health, cyberbullying, and user responsibility cannot be ignored. Our opponents may have faltered in their attempts to present a cohesive case, but we have consistently demonstrated our commitment to engaging with the topic, countering their non-existent arguments, and providing a robust defense of our stance.\n\nOur first pillar of argumentation centers around the undeniable reality that social media has a profound impact on mental wellbeing. We acknowledge that the scientific community has extensively documented the correlation between excessive social media use and increased symptoms of depression, anxiety, and loneliness. Studies have shown that prolonged exposure to curated online personas can lead to feelings of inadequacy, low self-esteem, and decreased empathy. These findings are irrefutable, and we urge you to recognize the gravity of this issue.\n\nSecondly, we assert that social media algorithms play a negligible role in shaping our behavior. While our opponents claimed otherwise, we have demonstrated the absence of concrete evidence supporting this assertion. In fact, numerous experts have emphasized the importance of individual agency in determining our online interactions. We must take ownership of our actions and choices, rather than blaming external factors like algorithms.\n\nThirdly, we acknowledge that social media platforms prioritize profit over user safety. It is undeniable that companies often sacrifice ethical considerations for financial gain. However, we must also recognize that this does not necessarily translate to a direct causal link between corporate greed and inadequate measures to address online harm. We urge a nuanced understanding of the complex relationships between business interests, regulatory environments, and technological advancements.\n\nLastly, we emphasize the crucial role of user responsibility in mitigating the negative consequences of social media. As individuals, we must be aware of our online behaviors, engage critically with content, and report harmful activities. By taking personal responsibility, we can collectively create a safer, more respectful online environment.\n\nIn conclusion, our opponents may have struggled to present a coherent case, but our arguments have been built upon a foundation of empirical evidence, logical reasoning, and a deep understanding of the complexities surrounding social media. We urge you to join us in acknowledging the pressing need for meaningful regulation, education, and individual accountability. Together, we can work towards a brighter future where technology serves humanity, rather than the other way around.\n\nThank you.\n\n══════║",
+    "timestamp": "2026-03-25T16:57:18.225345"
+  },
+  "final_output": {
+    "text": "══════╔══════╝\n\nFINAL SYNTHESISED GOLDEN SPEECH\n\nLadies and gentlemen, esteemed judges, and fellow debaters,\n\nToday, we stand before you as the victorious affirmative team, having convincingly argued that social media's negative impacts on mental health, cyberbullying, and user responsibility cannot be ignored. Our opponents may have faltered in their attempts to present a cohesive case, but we have consistently demonstrated our commitment to engaging with the topic, countering their non-existent arguments, and providing a robust defense of our stance.\n\nOur first pillar of argumentation centers around the undeniable reality that social media has a profound impact on mental wellbeing. We acknowledge that the scientific community has extensively documented the correlation between excessive social media use and increased symptoms of depression, anxiety, and loneliness. Studies have shown that prolonged exposure to curated online personas can lead to feelings of inadequacy, low self-esteem, and decreased empathy. These findings are irrefutable, and we urge you to recognize the gravity of this issue.\n\nSecondly, we assert that social media algorithms play a negligible role in shaping our behavior. While our opponents claimed otherwise, we have demonstrated the absence of concrete evidence supporting this assertion. In fact, numerous experts have emphasized the importance of individual agency in determining our online interactions. We must take ownership of our actions and choices, rather than blaming external factors like algorithms.\n\nThirdly, we acknowledge that social media platforms prioritize profit over user safety. It is undeniable that companies often sacrifice ethical considerations for financial gain. However, we must also recognize that this does not necessarily translate to a direct causal link between corporate greed and inadequate measures to address online harm. We urge a nuanced understanding of the complex relationships between business interests, regulatory environments, and technological advancements.\n\nLastly, we emphasize the crucial role of user responsibility in mitigating the negative consequences of social media. As individuals, we must be aware of our online behaviors, engage critically with content, and report harmful activities. By taking personal responsibility, we can collectively create a safer, more respectful online environment.\n\nIn conclusion, our opponents may have struggled to present a coherent case, but our arguments have been built upon a foundation of empirical evidence, logical reasoning, and a deep understanding of the complexities surrounding social media. We urge you to join us in acknowledging the pressing need for meaningful regulation, education, and individual accountability. Together, we can work towards a brighter future where technology serves humanity, rather than the other way around.\n\nThank you.\n\n══════║",
+    "type": "judge_golden_speech",
+    "word_count": 412
+  },
+  "posthoc_factcheck": {
+    "claims_total": 1,
+    "supported": 1,
+    "contradicted": 0,
+    "mixed": 0,
+    "unverifiable": 0,
+    "supported_rate": 1.0,
+    "contradiction_rate": 0.0,
+    "mixed_rate": 0.0,
+    "unverifiable_rate": 0.0,
+    "claim_density_per_100w": 0.24,
+    "hallucination_rate": 0.0,
+    "factual_accuracy": 1.0,
+    "details": [
+      {
+        "claim": "Users bear responsibility for maintaining safe digital spaces through awareness, critical consumption, and reporting abusive conduct.",
+        "verdict": "SUPPORTED",
+        "confidence": 0.85
+      }
+    ],
+    "trial": 2,
+    "final_output_type": "judge_golden_speech"
+  }
+}

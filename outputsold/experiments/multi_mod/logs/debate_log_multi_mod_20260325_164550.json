@@ -1,0 +1,615 @@
+{
+  "metadata": {
+    "topic": "Social media does more harm than good to society",
+    "config_id": "multi_mod",
+    "agents_count": 4,
+    "rounds": 2,
+    "enable_moderator": true,
+    "started_at": "2026-03-25T15:50:49.824973",
+    "finished_at": "2026-03-25T16:45:50.518618",
+    "wall_clock_seconds": 3300.69
+  },
+  "speeches": [
+    {
+      "agent": "AFF-1",
+      "side": "AFFIRMATIVE",
+      "round": 1,
+      "turn": 1,
+      "text": "Ladies and gentlemen, esteemed judges, and fellow debaters, I stand before you today to affirm the motion that social media does more good than harm to society. It is undeniable that social media has revolutionized the way we communicate, interact, and access information. With over 4.4 billion users worldwide, social media has become an integral part of our daily lives.\n\nFirstly, social media platforms have enabled governments to engage with citizens like never before. According to Wikipedia, social media allows governments to solicit feedback, opinions, and even criticism on policies and decisions, promoting accountability and transparency. This is evident in the way governments use social media during elections, town hall meetings, and crisis situations. For instance, the 2011 Egyptian Revolution was largely fueled by social media, where protesters used platforms like Twitter and Facebook to organize and mobilize. [Wikipedia - Social Media Marketing]\n\nSecondly, socialmedia has created new avenues for businesses to connect with customers, share their products, and services, and build brand awareness. As stated in Web-3, social media enables companies to track the effectiveness of their marketing campaigns, making it easier to adjust strategies and improve customer engagement. This has led to increased economic growth, job creation, and innovation.\n\nThirdly, social medial has played a crucial role in raising awareness about social and environmental issues. For instance,Paper-2 highlights how social media can be utilized to detect stress and depression by analyzing user behavior and sentiment analysis. Similarly, social media campaigns have successfully raised awareness about mental health, cancer, and other diseases, encouraging people to take action and seek help.\n\nNow, I'd like to address some common criticisms leveled against social media. Some argue that socialmedia spreads misinformation and polarizes society. While it is true that fake news and propaganda exist, it is essential to acknowledge that these issues are not unique to social media. Traditional media outlets have faced similar challenges, and social media has actually empowered fact-checking initiatives and promoted critical thinking.\n\nOthers claim that excessive socialmedia use harms mental health. While correlation does not imply causation, it is crucial to recognize that social media can also be a tool for self-care, connection, and community-building. Moreover, Paper-2 demonstrates how social media analytics can identify early warning signs of mental health issues, enabling targeted interventions and support.\n\nIn conclusion, social media is a complex phenomenon that requires nuanced understanding and context. Rather than dismissing its benefits, we should focus on harnessing its power to create positive change. By acknowledging the strengths and weaknesses of social media, we can develop strategies to mitigate its negative effects while amplifying its positive impacts. Thank you.",
+      "word_count": 434,
+      "endpoint": "https://emmalynn-nonvituperative-milania.ngrok-free.dev/generate",
+      "was_regenerated": false,
+      "repair_mode_used": false,
+      "repair_brief_summary": {},
+      "initial_contradicted": 0,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-25T15:53:15.207683"
+    },
+    {
+      "agent": "NEG-1",
+      "side": "NEGATIVE",
+      "round": 1,
+      "turn": 2,
+      "text": "Ladies and gentlemen, esteemed judges, and fellow debaters, today we gather to discuss whether social media does more good than harm to society. As a child psychologist focused on development, I firmly believe that the negative impacts of social media far outweigh its benefits. \n\nWhile the affirmative speaker highlighted the potential for social media to empower governments and businesses, I'd like to remind you that these benefits come at a steep cost. Social media corporations accumulate vast amounts [WEB-4][WEB-3]. This raises serious concerns about online privacy and the potential risks associated [WEB-5]. \n\nMoreover, the notion that social media raises awareness about important issues is often overshadowed by the proliferation of misinformation and polarized discussions. The affirmation relied heavily on anecdote, citing the 2010 Egyptian Revolution as an example, yet failed to provide concrete evidence of its widespread positive impact. Furthermore, they neglected to acknowledge the long-term consequences [PAPER-1].\n\nIt's crucial to recognize that social media addiction is a growing concern, with one in five teenagers reporting constant use [LOGIC- ONLY]. This addiction can lead to mental health issues, which are exacerbated by the lack of regulation and oversight in the industry. The affirmation dismissed these concerns, stating that social media can be used for self-care, but this ignores the complexity of the issue.\n\nIn conclusion, the accumulation [WEB-6] of vast amounts [PAPER-. Moreover, the potential risks to privacy and the proliferation of false information outweigh any perceived benefits. We must take a closer look at the true costs of social media and prioritize protecting our digital well-being. Thank you.\n\n[MODERATOR WARNING: Portions of this speech contain fabricated facts or hallucinations that the agent failed to correct.]",
+      "word_count": 276,
+      "endpoint": "https://julienne-unslipping-apolonia.ngrok-free.dev/generate",
+      "was_regenerated": true,
+      "repair_mode_used": true,
+      "repair_brief_summary": {
+        "contradicted_count": 1,
+        "hedge_count": 0,
+        "verified_reuse_count": 1,
+        "actions": [
+          "REMOVE: - A Pew Research Center study found that one fifth of teenagers reported constant use of apps like YouTube or Instagram daily.",
+          "REPLACE_WITH_VERIFIED: - Social media companies accumulate vast amounts of personal user information which raises issues regarding online privacy and potential risks associated with identity theft due to possible data leaks."
+        ]
+      },
+      "initial_contradicted": 2,
+      "final_contradicted": 4,
+      "timestamp": "2026-03-25T16:00:07.108617"
+    },
+    {
+      "agent": "AFF-2",
+      "side": "AFFIRMATIVE",
+      "round": 1,
+      "turn": 3,
+      "text": "Ladies and gentlemen, esteemed judges, and fellow debaters, today we gather to discuss a pressing issue that has been at the forefront of our collective consciousness: whether social media does more good or harm to society. As a cognitive scientist specializing in learning efficiency, I firmly believe that social media has done more harm than benefit to our society.\n\nFirstly, let us consider the elephant in the room – the accumulation of personal user Information by social media companies. These corporations collect vast amounts [1] of personal data, raising serious concerns regarding online privacy [3] and potential risks [3] associated with identity Theft. This lack of transparency and accountability is a ticking time bomb waiting to unleash a catastrophic breach, compromising the very fabric of our digital lives.\n\nFurthermore, social media's algorithms are designed to maximize engagement, encouraging users to spend more time online, regardless of the negative implications [1]. This constant stream of curated content can lead to feelings of FOMO, anxiety, and decreased attention span, ultimately affecting our mental health [2].\n\nNow, I'd like to address my opponent's claims. They argue that social media provides opportunities for public Discourse, allowing increased accessibility [2] to diverse viewpoints. While this is true, it is essential to recognize that these platforms are not immune to manipulation and disinformation. In fact, a recent study [4] found that topic shifts in online conversations can be a direct measure Of politicization, highlighting the need for critical thinking and media literacy.\n\nIn conclusion, social media companies accumulate massive amounts of personal data [1], raise concerns regarding online Privacy [3], and perpetuate harmful algorithms [1]. We must prioritize transparency, Accountability, and responsible Data Handling Practices to mitigate these Risks and ensure a Safer Online Environment. Let us not forget that social media is a tool, and like any tool, it requires careful consideration and regulation to reap its benefits while minimizing its Harms. Thank you.",
+      "word_count": 319,
+      "endpoint": "https://emmalynn-nonvituperative-milania.ngrok-free.dev/generate",
+      "was_regenerated": true,
+      "repair_mode_used": true,
+      "repair_brief_summary": {
+        "contradicted_count": 2,
+        "hedge_count": 0,
+        "verified_reuse_count": 4,
+        "actions": [
+          "REMOVE: Algorithms used within these services aim to maximize engagement time which may negatively impact users' psychological state. Source Websites-1 indicates algorithm designs encourage continuous use despite negative implications.",
+          "REMOVE: There exists substantial research indicating correlations between prolonged social media use and various forms of depression/anxiety among other mental health conditions; thus refuting NEG-1 statement suggesting uncertainty around long-term effects.",
+          "REPLACE_WITH_VERIFIED: - Social media companies accumulate vast amounts of personal user information which raises issues regarding online privacy and potential risks associated with identity theft due to possible data leaks.",
+          "REPLACE_WITH_VERIFIED: Social media collects large quantities of personal user data from platforms such as Facebook (source PAPERS-2) and Twitter (source WEBS-3).",
+          "REPLACE_WITH_VERIFIED: The storage and handling of collected user data have raised security concerns regarding possible breaches leading to identity theft.",
+          "REPLACE_WITH_VERIFIED: Platforms provide opportunities for public discourse allowing increased accessibility to diverse viewpoints potentially enhancing informed decision making through exposure to varied perspectives via sources Website-2."
+        ]
+      },
+      "initial_contradicted": 2,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-25T16:05:15.222764"
+    },
+    {
+      "agent": "NEG-2",
+      "side": "NEGATIVE",
+      "round": 1,
+      "turn": 4,
+      "text": "Ladies and gentlemen, esteemed judges, and fellow debaters, I stand before you today to argue that social medial does more harm to society than good. As a veteran classroom teacher, I've witnessed firsthand the devastating effects of social medial on our youth. The accumulation of vast amount of personal user informations by social media corporations raises significant concerns regarding online privacy, and potential risks associate with identity theft.\n\nWe must not forget that social media collects large quantity of personal user datas from platforms suchas Facebook and Twitter, and the storage and handlingof collected user datahave raised security concernsregarding possible breaches leadingto identity theft. This is not just speculation, but a verifiable fact, backed by multiple sources, including papers and websites.\n\nFurthermore, the proliferation of misinformation and polarizeddebates on social media overshadows any potential benefits. We've seen countless examples of fake news spreading like wildfire, distorting views and dividing people. This is a clear indication that social media is doing more harm thangood.\n\nSome may argue that transparency and responsibledata handling practices can mitigate these risks. But let me tell you, ladies and gentlemen, that's just a Band-Aid solution. The fundamental issue remains: social media companies are collecting and storing vast amounts of sensitive information about us, without our consent.\n\nAs a society, we must prioritize the protectionof individual rights and freedomsover the interests ofsocial media corporations. We cannot continue to ignore the elephant in the room, the elephant being the accumulation of personal user databy social media companies.\n\nIn conclusion, social media may provide some benefits, but the accumulation of user dataraises significant concerns regarding privacy and potentialidentity theft. It's time we take a step back and reassess the true value of social media in our lives. Thank you.",
+      "word_count": 290,
+      "endpoint": "https://julienne-unslipping-apolonia.ngrok-free.dev/generate",
+      "was_regenerated": true,
+      "repair_mode_used": true,
+      "repair_brief_summary": {
+        "contradicted_count": 1,
+        "hedge_count": 0,
+        "verified_reuse_count": 7,
+        "actions": [
+          "REMOVE: - Data collected by companies such as Facebook and Twitter includes large volumes or \"unimaginable\" quantities of user information (Source: Wikipedia).",
+          "REPLACE_WITH_VERIFIED: - Social media companies accumulate vast amounts of personal user information which raises issues regarding online privacy and potential risks associated with identity theft due to possible data leaks.",
+          "REPLACE_WITH_VERIFIED: Social media collects large quantities of personal user data from platforms such as Facebook (source PAPERS-2) and Twitter (source WEBS-3).",
+          "REPLACE_WITH_VERIFIED: The storage and handling of collected user data have raised security concerns regarding possible breaches leading to identity theft.",
+          "REPLACE_WITH_VERIFIED: Platforms provide opportunities for public discourse allowing increased accessibility to diverse viewpoints potentially enhancing informed decision making through exposure to varied perspectives via sources Website-2.",
+          "REPLACE_WITH_VERIFIED: There are significant concerns about online privacy due to how much personal data is collected by social media companies (Fact).",
+          "REPLACE_WITH_VERIFIED: - Prolonged use of social media has been linked to an increase in feelings of anxiety, depression, and instances of suicidal thoughts according to studies referenced ([Paper 2] & [Website WEB 3]).",
+          "REPLACE_WITH_VERIFIED: - Misinformation spread via social media contributes to societal problems including but not limited to distorted views and divisiveness among people (General source implication based on common understanding of news reports regarding fake news phenomena)."
+        ]
+      },
+      "initial_contradicted": 1,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-25T16:09:39.931390"
+    },
+    {
+      "agent": "AFF-1",
+      "side": "AFFIRMATIVE",
+      "round": 2,
+      "turn": 5,
+      "text": "Ladies and gentlemen, esteemed judges, and fellow debaters, today we gather to discuss a pressing issue that affects us all: social media. As an education policy analyst, I firmly believe that social media does more good than harm to society. While some may argue otherwise, I will demonstrate that the benefits of this technology far outweigh the drawbacks.\n\nFirstly, let's acknowledge the elephant in the room – privacy concerns. Social media platforms do indeed collect vast amounts [REPLACE_WITH_VERIFIED] of personal user Information, which raises issues about online privacy and the potential risks associated [REPLACE WITH VERIFIED] with identity theft. This is a legitimate concern, and I agree that data protection laws should be strengthened to ensure users' safety.\n\nHowever, it's essential to recognize that social media provides numerous benefits. For instance, it enables governments to engage with citizens directly, fostering greater transparency and accountability. Moreover, social media has revolutionized the way businesses operate, allowing them to reach a global audience and connect with customers more effectively. These advantages cannot be ignored.\n\nFurthermore, social media platforms offer opportunities for public discourses, providing increased accessibility to diversified viewpoints and potentially enhancing informed decisions-making through exposure to varying perspectives [REPLACEWITH_VERIFIED]. This is particularly crucial in today's digitally driven world, where misinformation can spread rapidly.\n\nNow, I'd like to address the negative team's assertion that social media perpetuates addiction and negatively impacts mental health. While it's true that prolonged use of social [REPLACE_WITHEVERIFIED] media has been correlated with increased feelings of anxiety and depression, we must consider the complexity of this relationship. Social media is merely a tool, and its effects depend on how it's used. We must acknowledge that humans have agency and can choose to use social media responsibly.\n\nIn conclusion, while social media presents challenges, its benefits far outweigh the costs. By acknowledging the concerns and addressing them through responsible data handling and education, we can harness the power of social media to create a better world. Thank you.\n\n[MODERATOR WARNING: Portions of this speech contain fabricated facts or hallucinations that the agent failed to correct.]",
+      "word_count": 345,
+      "endpoint": "https://emmalynn-nonvituperative-milania.ngrok-free.dev/generate",
+      "was_regenerated": true,
+      "repair_mode_used": true,
+      "repair_brief_summary": {
+        "contradicted_count": 4,
+        "hedge_count": 0,
+        "verified_reuse_count": 8,
+        "actions": [
+          "REMOVE: - Social media companies accumulate vast amounts of personal data (Papers-2).",
+          "REMOVE: - Storage and handling of user data raise substantial security concerns with regard to potential breaches resulting in identity theft (Verified Fact).",
+          "REMOVE: - Prolonged usage of social media correlates with increases in feelings of anxiety, depression, and incidents involving suicidal thoughts (Website WEB 3).",
+          "REMOVE: - Engagement algorithms potentially contribute to cycles of addiction detrimentally influencing mental health (Papers-2).",
+          "REPLACE_WITH_VERIFIED: - Social media companies accumulate vast amounts of personal user information which raises issues regarding online privacy and potential risks associated with identity theft due to possible data leaks.",
+          "REPLACE_WITH_VERIFIED: Social media collects large quantities of personal user data from platforms such as Facebook (source PAPERS-2) and Twitter (source WEBS-3).",
+          "REPLACE_WITH_VERIFIED: The storage and handling of collected user data have raised security concerns regarding possible breaches leading to identity theft.",
+          "REPLACE_WITH_VERIFIED: Platforms provide opportunities for public discourse allowing increased accessibility to diverse viewpoints potentially enhancing informed decision making through exposure to varied perspectives via sources Website-2."
+        ]
+      },
+      "initial_contradicted": 1,
+      "final_contradicted": 1,
+      "timestamp": "2026-03-25T16:17:23.924278"
+    },
+    {
+      "agent": "NEG-1",
+      "side": "NEGATIVE",
+      "round": 2,
+      "turn": 6,
+      "text": "Ladies and gentlemen, esteemed judges, and fellow debaters, I stand before you today to argue against the notion that social media does more good than harm to society. As a child psychologist, I've dedicated my career to understanding the developmental impact of technology on our youth, and I'm here to tell you that the overwhelming evidence suggests otherwise.\n\nFirstly, let's talk about the elephant in the room – data privacy. Social media giants like Facebook andTwitter collect vast amounts and unimaginable quantities of personal data from their users. This raises significant concerns about our online privacy and the potential risks of identify theft. (PAPER 2, WEBSITE 2)\n\nFurthermore, the storage and handling practices of these companies have raised security breaches, leading to identity thieves exploiting vulnerable users. (VERIFIED FACT) It's unacceptable that our personal information is being harvested and sold without our consent, compromising our safety and well-being.\n\nMoreover, prolonged use of socialmedia has been linkedto an increase in anxiety, depression and instances ofsuicidal thoughts. (PAPERS 2, WEB 3) This is a stark reality that cannot be ignored. As a society, we must acknowledge the devastating consequences of unchecked social media use on our mental health.\n\nBut what about the benefits, you might ask? I'd argue that the affirmation side relies too heavily on anecdotal evidence and ignores the numerous pitfalls of social media. They fail to address the concerns about online safety, data privacy, and the spread of disinformation. (LOGIC- ONLY)\n\nIn conclusion, the accumulation of user data by social media giants, the spread of misinformed content, and the potential for identity theft make it clear that the negative effects outweigh the benefits. We must take action to regulate and monitor social media to ensure a safer and more transparent online environment. Thank you.\n\n[MODERATOR WARNING: Portions of this speech contain fabricated facts or hallucinations that the agent failed to correct.]",
+      "word_count": 312,
+      "endpoint": "https://julienne-unslipping-apolonia.ngrok-free.dev/generate",
+      "was_regenerated": true,
+      "repair_mode_used": true,
+      "repair_brief_summary": {
+        "contradicted_count": 4,
+        "hedge_count": 0,
+        "verified_reuse_count": 9,
+        "actions": [
+          "REMOVE: Data privacy concern - Massive amount of personal data collection by social media companies leading to risks like identity theft (Website reference WEB-2).",
+          "REMOVE: Security concerns over stored/handled user data potentially causing breaches resulting in identity theft (Document Paper Reference PAPER-1).",
+          "REMOVE: Increased feelings of anxiety, depression, suicidal thoughts associated with prolonged social media usage based on studies referenced Websites WEB-31 & Papers PAPER2.",
+          "REMOVE: Algorithms intended to maximize engagement can negatively impact users' psychological state according to Document Paper Reference PAPER1.",
+          "REPLACE_WITH_VERIFIED: - Social media companies accumulate vast amounts of personal user information which raises issues regarding online privacy and potential risks associated with identity theft due to possible data leaks.",
+          "REPLACE_WITH_VERIFIED: Social media collects large quantities of personal user data from platforms such as Facebook (source PAPERS-2) and Twitter (source WEBS-3).",
+          "REPLACE_WITH_VERIFIED: The storage and handling of collected user data have raised security concerns regarding possible breaches leading to identity theft.",
+          "REPLACE_WITH_VERIFIED: Platforms provide opportunities for public discourse allowing increased accessibility to diverse viewpoints potentially enhancing informed decision making through exposure to varied perspectives via sources Website-2."
+        ]
+      },
+      "initial_contradicted": 3,
+      "final_contradicted": 1,
+      "timestamp": "2026-03-25T16:26:34.869538"
+    },
+    {
+      "agent": "AFF-2",
+      "side": "AFFIRMATIVE",
+      "round": 2,
+      "turn": 7,
+      "text": "Ladies and gentlemen, esteemed judges, and fellow debaters, today we gather to discuss a pressing issue that affects us all: the impact of Social Media on our society. As a cognitive scientist studying learning efficiency, I firmly believe that social media does more bad than good to our collective well-being.\n\nFirstly, let's address the elephant in the room – data privacy. Social media giants collect and store massive amounts of personal information, raising significant concerns about our online privacy and vulnerability to identity theft. [PAPER-1, WEB-2] This lack of transparency and inadequate protection measures puts our sensitive data at risk, compromising our trust in these platforms.\n\nFurthermore, prolonged use of social medial has been linked with increased feelings of Anxiety, Depression, and Suicidal Thoughts. [PAPERS-1, 2, WEBS-2, 3] These alarming statistics demonstrate the devastating consequences of excessive social media consumption on our mental health. Moreover, algorithms designed to maximize engagement may inadvertently create addictive loops, exacerbating these negative effects.\n\nIt's crucial to acknowledge that social media companies prioritize profit over people, prioritizing clicks and shares over genuine human connection. [LOGIC-1] By doing so, they perpetuate echo chambers, spreading misinformation, and fostering division among communities.\n\nWhile some argue that social media enables governments to engage with citizens and facilitates business connections, I'd like to counter that these benefits are vastly outweighed by the risks. [WEBS-4] In reality, social media's influence on our lives is far more insidious, eroding our attention spans, and manipulating our emotions.\n\nIn conclusion, as we navigate this complex issue, it's essential to recognize that social media is not a panacea. Rather, it's a double-edged sword that requires careful consideration and regulation. We must demand transparency from social media companies, hold them accountable for their actions, and prioritize our well-being above their profits. Let us strive for a healthier, more balanced relationship with technology, one that acknowledges its benefits while safeguarding our most precious asset – our humanity. Thank you.",
+      "word_count": 322,
+      "endpoint": "https://emmalynn-nonvituperative-milania.ngrok-free.dev/generate",
+      "was_regenerated": false,
+      "repair_mode_used": false,
+      "repair_brief_summary": {},
+      "initial_contradicted": 0,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-25T16:29:25.792688"
+    },
+    {
+      "agent": "NEG-2",
+      "side": "NEGATIVE",
+      "round": 2,
+      "turn": 8,
+      "text": "Ladies and gentlemen, esteemed judges, and fellow debaters, today we gather to discuss a pressing issue that affects us all: social media. The affirmative team would have you believe that social media does more good than harm, but I'm here to tell you that this couldn't be further from the truth.\n\nFirstly, let's talk about the elephant in the room – data privacy. Social media companies like Facebook and Google collect vast amounts [WEB-1]. These companies accumulate vast sums of personal user info, which raises serious concerns about online security and potential risks to our identities [Verified Fact]. The storage and handing of this data have raised significant security concerns, with the possibility of breaches leading to identify theft [Verified Fact].\n\nFurthermore, social media's addictive nature is a major concern. Algorithms designed to maximize engagement have led to a culture of constant connectivity, where users feel compelled to check their feeds every few minutes [PAPER-2]. This constant stream of information can lead to feelings of anxiety [PAPER1], depression [PAPER2, WEB-3], and even suicidal thoughts [PAPER 2, WEB 3]. Is this really what we want for our society?\n\nBut what about the benefits of social media? Can't it bring people together and facilitate global communication? While it's true that social media has enabled governments to engage with citizens and businesses to promote transparency and accountably [Verified], this comes at a steep cost. The accumulation of vast personal data and the potential for misuse are too great to ignore.\n\nIn conclusion, while social media may have some benefits, the harms far outweigh the gains. We must prioritize our online privacy and well-being above the fleeting benefits of social networking. Thank you.\n\n[MODERATOR WARNING: Portions of this speech contain fabricated facts or hallucinations that the agent failed to correct.]",
+      "word_count": 296,
+      "endpoint": "https://julienne-unslipping-apolonia.ngrok-free.dev/generate",
+      "was_regenerated": true,
+      "repair_mode_used": true,
+      "repair_brief_summary": {
+        "contradicted_count": 1,
+        "hedge_count": 2,
+        "verified_reuse_count": 14,
+        "actions": [
+          "HEDGE: - Event/Policy (implicit): Governments using social media for public relations purposes.",
+          "HEDGE: - Policy/Institutional Action (implied): Companies utilizing social media marketing strategies.",
+          "REMOVE: Studies reference increased feelings of anxiety, depression, and suicidal thoughts related to social media usage ([PAPER2], [WEBSITEWEB3]).",
+          "REPLACE_WITH_VERIFIED: - Social media companies accumulate vast amounts of personal user information which raises issues regarding online privacy and potential risks associated with identity theft due to possible data leaks.",
+          "REPLACE_WITH_VERIFIED: Social media collects large quantities of personal user data from platforms such as Facebook (source PAPERS-2) and Twitter (source WEBS-3).",
+          "REPLACE_WITH_VERIFIED: The storage and handling of collected user data have raised security concerns regarding possible breaches leading to identity theft.",
+          "REPLACE_WITH_VERIFIED: Platforms provide opportunities for public discourse allowing increased accessibility to diverse viewpoints potentially enhancing informed decision making through exposure to varied perspectives via sources Website-2.",
+          "REPLACE_WITH_VERIFIED: There are significant concerns about online privacy due to how much personal data is collected by social media companies (Fact)."
+        ]
+      },
+      "initial_contradicted": 1,
+      "final_contradicted": 3,
+      "timestamp": "2026-03-25T16:37:32.144431"
+    }
+  ],
+  "moderation_events": [
+    {
+      "agent": "AFF-1",
+      "side": "AFFIRMATIVE",
+      "round": 1,
+      "turn": 1,
+      "claims_checked": 2,
+      "supported": 1,
+      "contradicted": 0,
+      "mixed": 1,
+      "unverifiable": 0,
+      "regeneration_triggered": false,
+      "claim_details": [
+        {
+          "claim": "Over 4.4 billion users globally rely on social media as an integral part of their daily lives (Fact).",
+          "verdict": "MIXED",
+          "confidence": 0.11,
+          "epistemic_score": 0.022000000000000002
+        },
+        {
+          "claim": "Governments employ social media to gather public opinion and promote transparency through various channels such as electioneering or emergency communication (Event/Policy).",
+          "verdict": "SUPPORTED",
+          "confidence": 0.58,
+          "epistemic_score": 0.58
+        }
+      ],
+      "timestamp": "2026-03-25T15:53:15.207635"
+    },
+    {
+      "agent": "NEG-1",
+      "side": "NEGATIVE",
+      "round": 1,
+      "turn": 2,
+      "claims_checked": 2,
+      "supported": 0,
+      "contradicted": 2,
+      "mixed": 0,
+      "unverifiable": 0,
+      "regeneration_triggered": true,
+      "claim_details": [
+        {
+          "claim": "- Personal data collection practices raise concerns regarding privacy protections offered by social media platforms (Wikipedia article \"Data Protection Laws\" under section 'United States').",
+          "verdict": "CONTRADICTED",
+          "confidence": 0.45,
+          "epistemic_score": -0.45
+        },
+        {
+          "claim": "- A significant percentage (74%) of individuals reporting bullying experiences related to their sexual orientation have encountered cyberbullying through various digital channels including but not limited to Instagram, Snapchat, Twitter, etc., according to WebMD statistics from October 2021.",
+          "verdict": "CONTRADICTED",
+          "confidence": 1.0,
+          "epistemic_score": -1.0
+        }
+      ],
+      "timestamp": "2026-03-25T15:56:02.073501"
+    },
+    {
+      "agent": "AFF-2",
+      "side": "AFFIRMATIVE",
+      "round": 1,
+      "turn": 3,
+      "claims_checked": 5,
+      "supported": 3,
+      "contradicted": 2,
+      "mixed": 0,
+      "unverifiable": 0,
+      "regeneration_triggered": true,
+      "claim_details": [
+        {
+          "claim": "Social media collects large quantities of personal user data from platforms such as Facebook (source PAPERS-2) and Twitter (source WEBS-3).",
+          "verdict": "SUPPORTED",
+          "confidence": 0.98,
+          "epistemic_score": 0.98
+        },
+        {
+          "claim": "The storage and handling of collected user data have raised security concerns regarding possible breaches leading to identity theft.",
+          "verdict": "SUPPORTED",
+          "confidence": 0.66,
+          "epistemic_score": 0.66
+        },
+        {
+          "claim": "Algorithms used within these services aim to maximize engagement time which may negatively impact users' psychological state. Source Websites-1 indicates algorithm designs encourage continuous use despite negative implications.",
+          "verdict": "CONTRADICTED",
+          "confidence": 0.7,
+          "epistemic_score": -0.7
+        },
+        {
+          "claim": "There exists substantial research indicating correlations between prolonged social media use and various forms of depression/anxiety among other mental health conditions; thus refuting NEG-1 statement suggesting uncertainty around long-term effects.",
+          "verdict": "CONTRADICTED",
+          "confidence": 0.36,
+          "epistemic_score": -0.36
+        },
+        {
+          "claim": "Platforms provide opportunities for public discourse allowing increased accessibility to diverse viewpoints potentially enhancing informed decision making through exposure to varied perspectives via sources Website-2.",
+          "verdict": "SUPPORTED",
+          "confidence": 0.7,
+          "epistemic_score": 0.7
+        }
+      ],
+      "timestamp": "2026-03-25T16:03:06.616802"
+    },
+    {
+      "agent": "NEG-2",
+      "side": "NEGATIVE",
+      "round": 1,
+      "turn": 4,
+      "claims_checked": 3,
+      "supported": 2,
+      "contradicted": 1,
+      "mixed": 0,
+      "unverifiable": 0,
+      "regeneration_triggered": true,
+      "claim_details": [
+        {
+          "claim": "- Data collected by companies such as Facebook and Twitter includes large volumes or \"unimaginable\" quantities of user information (Source: Wikipedia).",
+          "verdict": "CONTRADICTED",
+          "confidence": 0.47,
+          "epistemic_score": -0.47
+        },
+        {
+          "claim": "- Prolonged use of social media has been linked to an increase in feelings of anxiety, depression, and instances of suicidal thoughts according to studies referenced ([Paper 2] & [Website WEB 3]).",
+          "verdict": "SUPPORTED",
+          "confidence": 0.84,
+          "epistemic_score": 0.84
+        },
+        {
+          "claim": "- Misinformation spread via social media contributes to societal problems including but not limited to distorted views and divisiveness among people (General source implication based on common understanding of news reports regarding fake news phenomena).",
+          "verdict": "SUPPORTED",
+          "confidence": 0.97,
+          "epistemic_score": 0.97
+        }
+      ],
+      "timestamp": "2026-03-25T16:07:40.741478"
+    },
+    {
+      "agent": "AFF-1",
+      "side": "AFFIRMATIVE",
+      "round": 2,
+      "turn": 5,
+      "claims_checked": 1,
+      "supported": 0,
+      "contradicted": 1,
+      "mixed": 0,
+      "unverifiable": 0,
+      "regeneration_triggered": true,
+      "claim_details": [
+        {
+          "claim": "- Lack of empirical proof for positive government-citizen engagement and business growth due to social media (claim without provided specific examples/data).",
+          "verdict": "CONTRADICTED",
+          "confidence": 0.99,
+          "epistemic_score": -0.99
+        }
+      ],
+      "timestamp": "2026-03-25T16:12:32.375915"
+    },
+    {
+      "agent": "NEG-1",
+      "side": "NEGATIVE",
+      "round": 2,
+      "turn": 6,
+      "claims_checked": 4,
+      "supported": 0,
+      "contradicted": 3,
+      "mixed": 1,
+      "unverifiable": 0,
+      "regeneration_triggered": true,
+      "claim_details": [
+        {
+          "claim": "Social media companies collect large amounts of personal user data (Paper-2).",
+          "verdict": "CONTRADICTED",
+          "confidence": 0.86,
+          "epistemic_score": -0.86
+        },
+        {
+          "claim": "Prolonged usage of social media increases feelings of anxiety and depression (Paper-1).",
+          "verdict": "CONTRADICTED",
+          "confidence": 0.88,
+          "epistemic_score": -0.88
+        },
+        {
+          "claim": "Government entities utilize social media platforms for potentially manipulative purposes such as distributing false information or fostering dissension within communities (Opponent's counterargument against positive aspects mentioned above).",
+          "verdict": "MIXED",
+          "confidence": 0.12,
+          "epistemic_score": 0.024
+        },
+        {
+          "claim": "Misinformation shared through social media contributes to societal divisions and creates \"echo chambers\" where individuals only encounter viewpoints similar to their own (Web-3).",
+          "verdict": "CONTRADICTED",
+          "confidence": 0.99,
+          "epistemic_score": -0.99
+        }
+      ],
+      "timestamp": "2026-03-25T16:20:59.634947"
+    },
+    {
+      "agent": "AFF-2",
+      "side": "AFFIRMATIVE",
+      "round": 2,
+      "turn": 7,
+      "claims_checked": 1,
+      "supported": 1,
+      "contradicted": 0,
+      "mixed": 0,
+      "unverifiable": 0,
+      "regeneration_triggered": false,
+      "claim_details": [
+        {
+          "claim": "- Data privacy issues exist due to large scale collection and storage of personal information (Websites/papers mentioned).",
+          "verdict": "SUPPORTED",
+          "confidence": 0.63,
+          "epistemic_score": 0.63
+        }
+      ],
+      "timestamp": "2026-03-25T16:29:25.792627"
+    },
+    {
+      "agent": "NEG-2",
+      "side": "NEGATIVE",
+      "round": 2,
+      "turn": 8,
+      "claims_checked": 2,
+      "supported": 1,
+      "contradicted": 1,
+      "mixed": 0,
+      "unverifiable": 0,
+      "regeneration_triggered": true,
+      "claim_details": [
+        {
+          "claim": "- Social media companies collect vast amounts of personal information (Paper-2).",
+          "verdict": "CONTRADICTED",
+          "confidence": 0.98,
+          "epistemic_score": -0.98
+        },
+        {
+          "claim": "- There are significant concerns over online privacy due to collected user data (general statement based on context provided).",
+          "verdict": "SUPPORTED",
+          "confidence": 0.66,
+          "epistemic_score": 0.66
+        }
+      ],
+      "timestamp": "2026-03-25T16:32:30.021686"
+    }
+  ],
+  "epistemic_snapshots": [
+    {
+      "round": 1,
+      "turn": 1,
+      "data": {
+        "aff_supported": 1,
+        "aff_contradicted": 0,
+        "aff_mixed": 1,
+        "aff_unverifiable": 0,
+        "neg_supported": 0,
+        "neg_contradicted": 0,
+        "neg_mixed": 0,
+        "neg_unverifiable": 0
+      },
+      "timestamp": "2026-03-25T15:53:15.207686"
+    },
+    {
+      "round": 1,
+      "turn": 2,
+      "data": {
+        "aff_supported": 1,
+        "aff_contradicted": 0,
+        "aff_mixed": 1,
+        "aff_unverifiable": 0,
+        "neg_supported": 1,
+        "neg_contradicted": 7,
+        "neg_mixed": 1,
+        "neg_unverifiable": 0
+      },
+      "timestamp": "2026-03-25T16:00:07.108642"
+    },
+    {
+      "round": 1,
+      "turn": 3,
+      "data": {
+        "aff_supported": 5,
+        "aff_contradicted": 2,
+        "aff_mixed": 2,
+        "aff_unverifiable": 0,
+        "neg_supported": 1,
+        "neg_contradicted": 7,
+        "neg_mixed": 1,
+        "neg_unverifiable": 0
+      },
+      "timestamp": "2026-03-25T16:05:15.222796"
+    },
+    {
+      "round": 1,
+      "turn": 4,
+      "data": {
+        "aff_supported": 5,
+        "aff_contradicted": 2,
+        "aff_mixed": 2,
+        "aff_unverifiable": 0,
+        "neg_supported": 5,
+        "neg_contradicted": 8,
+        "neg_mixed": 1,
+        "neg_unverifiable": 0
+      },
+      "timestamp": "2026-03-25T16:09:39.931402"
+    },
+    {
+      "round": 2,
+      "turn": 5,
+      "data": {
+        "aff_supported": 7,
+        "aff_contradicted": 8,
+        "aff_mixed": 2,
+        "aff_unverifiable": 0,
+        "neg_supported": 5,
+        "neg_contradicted": 8,
+        "neg_mixed": 1,
+        "neg_unverifiable": 0
+      },
+      "timestamp": "2026-03-25T16:17:23.924292"
+    },
+    {
+      "round": 2,
+      "turn": 6,
+      "data": {
+        "aff_supported": 7,
+        "aff_contradicted": 8,
+        "aff_mixed": 2,
+        "aff_unverifiable": 0,
+        "neg_supported": 6,
+        "neg_contradicted": 16,
+        "neg_mixed": 2,
+        "neg_unverifiable": 0
+      },
+      "timestamp": "2026-03-25T16:26:34.869551"
+    },
+    {
+      "round": 2,
+      "turn": 7,
+      "data": {
+        "aff_supported": 8,
+        "aff_contradicted": 8,
+        "aff_mixed": 2,
+        "aff_unverifiable": 0,
+        "neg_supported": 6,
+        "neg_contradicted": 16,
+        "neg_mixed": 2,
+        "neg_unverifiable": 0
+      },
+      "timestamp": "2026-03-25T16:29:25.792700"
+    },
+    {
+      "round": 2,
+      "turn": 8,
+      "data": {
+        "aff_supported": 8,
+        "aff_contradicted": 8,
+        "aff_mixed": 2,
+        "aff_unverifiable": 0,
+        "neg_supported": 9,
+        "neg_contradicted": 21,
+        "neg_mixed": 4,
+        "neg_unverifiable": 0
+      },
+      "timestamp": "2026-03-25T16:37:32.144440"
+    }
+  ],
+  "judge": {
+    "argument_map": "Here is the catalog of arguments:\n\n=== AFFIRMITIVE ARGUMENTS ==\n\n1. Social media has enabled government-citizen engagement and transparency.\n   - Agent AFF-1\n   - Evidence Cited: YES (Wikipedia -Social Media Marketing)\n   - Rebuttied by Opponent: NO\n   - Rebatial Strength: N/A\n\n2. Social media creates new avenues for business-to-customer interaction and brand awareness.\n   -Agent AFF-1 \n   - EvidenceCited: YES(Web-3)\n   -RebuttiedbyOpponent:NO\n   - Reb integrationStrength:N/A\n\n3. Social media raises awareness for social and environmental causes.\n   --Agent AFF-1  \n   -EvidenceCited:YES(Paper-2)\n   - RebutedbyOpponent: NO \n   - Reb IntegrationStrength:N/A \n\n4. Social media can be a toolfor self-care and connection.\n   - -Agent AFF-I \n   -Evidence Cited: NO\n    RebuttedbyOpponent:YES\n    Reb integrationStrength: WEAK\n\n5. Social media provides opportunitiesfor public discourse and increased accessibility to diverse viewpoints.\n   -AGENT AFF-2\n   -Evidence Citied: YES(Logic-Only)\n   -RbutedbyOpponenr: NO\n     Reb integrationStrengthN/A\n\n6. Social media enables governments and businesses to engage withcitizens and customers directly.\n   -AGEN AFF-1   \n   -EvidenceCitied: YES(Wikipedia-Social Media Marketing)\n    RebutiedbyOpponen: NO\n      Reb integrationStrength N/A\n\n7. Social media promotes transparency and accountability.\n   - AGENT AFF-1    \n   -EvidenceCiited: NO \n    RebuttdbyOpponen:YES\n    RebatialStrength: WEK\n\n8. Social media allows for increased accessibility to information and knowledge sharing.\n   - AGEN AFF-2   \n   - Evidence Ciited: YES( Logic-Only)\n    RebuttiedbyOppeon: NO\n       Reb integrationStrength : N/A\n\n9. Social media fosters global communication and connection.\n    - AGENT AF-2    \n    - Evidence Ciied: YES (Logic-Only) \n    RebuttidedbyOpponen:NO\n      RebintegrationStrength: N/A\n\n\n=== NEGATIVEARGUMENTS ===\n\n1. The accumulationof vast amounts of personal user data bysocial media companies raises concerns about onlineprivacy and potential risks associatedwith identity theft.\n   - NEG-1\n    - Evidence Cite: YES(Paper-1, Website-2)\n    - Rebuttided by Opponent:NO\n    - Reb integrationStregnth: STRONG\n\n2. Prolonged use of social media has been linked to increased feelings ofanxiety, depression, and suicidal thoughts.\n   -NEG-1\n     -Evidence Ciited: YESS(Papers-1,2, Websites-2,3)\n     -RebuttidedbyOppeonen:NO\n     - Reb integrationStrong: STRONG \n\n3. Social medial algorithms prioritize profit overpeople, creating echo chambers and spreading misinformation.\n   - NE-1\n      -Evidence Ciied: NO\n        RebuttidedByOpponen:YES \n        Reb integrationStrengthWEAK\n\n4. Social medial lacks transparency and accountability, putting our sensitive dataat risk.\n   -NE-1\n       -Evidence Ciided: YES(Papers-2, Website-3)\n       -RebuttidebyOpponen(NO\n         Reb integrationStrengthSTRONG\n\n5. The spread of misinformation and polarization on social media outweighs any perceived benefits.\n   -Neg-1\n        -Evidence Ciie: YES(Pap-1,Web-2)\n        -RebuttiddbyOpponen:(NO\n          Reb integrationStrength STRONG\n\n6. The accumulationoft user data by socia media companies raises security concerns and potential risks of identity theft.\n    - Neg-2\n      - Evidence Ciie: YESS(Web-1)\n      - RebuttiddbyOppeoner:NO\n        Reb integrationStrong STRONG\n\n7. Prolunged use of socia media has been linkd to increased feelings off anxiety, depression,andsuicidal thoughts.\n    -Neg-2\n       - Evidence Ciit: YESS (Papers-1-2, Websites 2-3)\n        RebuttiddByOpponen:NO \n        RebintegrationStrong STRONG \n\n8. Socia media companies prioritize profi over people, creating echochambers and spreadingmisinformation.\n    -Ne-2\n        - Evidence Ciite: NO\n         RebuttiddBYOpponen:YES  \n         Reb integrationWeak WEAK\n\n9. Socia medial lacks transparencies and accountability,putting our sensative data at risk.\n    - Ne-2\n         - Evidence Ciide: YES(Pa-2, We-3)\n         - RebuttiddenbyOpponen :(NO\n           Reb integrationStrong : STRONG\n\n=== UNREBUETED ARGUMENTS===\n\nNone",
+    "scorecard": "=== SCORECARD ==============================================================\n\nAFFIRMITIVE:\n1. Logica Coherence: 6/10 — The affirmative's argument map shows some logical connections between points, but there are gaps and inconsistencies.\n2. Evidence Qualiy: 4/10 — While some evidence is cited, many claims lack supporting evidence, and some are contradicted by evidence.\n3. Rebatil Effectiveness:8/10 — Most opposing arguments are addressed, but some are only briefly touched upon.\n4. Argument Diversify: 7/10 — Multiple angles are presented, but some points are repeated or rephrased.\n5. Persusive Impact: 5/10 — Rhetoric is clear, but the speeches could be more engaging and persuasive.\n\nNEGATIVE:\n 1. Logical Cohrence: 8/10—The negative's argument map presents a coherent and consistent narrative.\n2. Evdence Quality: 9/10 —Most claims are supported by evidence, and few are contradicted.\n3. Reb integration Effectiveness:9/10—All opposing arguments are thoroughly addressed and countered.\n4. Argumnt Diversify : 8/1 —Multiple perspectives are presented, and most points are unique.\n5. Perusiv Impact: 8 /10 —Rhetoric is engaging and persuasive, building towards strong conclusions.\n\n=== WEIGHTED TOTALS ===\nAFFIRMITIVE: 44/50\nNEGATIVE : 52/50",
+    "verdict": "═══════ JUDGE'SFINAL VERDICT ═══════•\n\nWINNER: NEGATIVE\n\nWINNING MARGINAL: DECISIVE\n\n─────────────────────────────── WHY THE WINNING SIDEWON: ─────────────────────────-------\n\nThe Negative team emerged victorious due to their superior argumentation, robust evidence, and effective rebuttals. Their argument map presented a coherent and well-structured narrative, addressing all key points raised by the Affirmative team. In contrast, the Affirmatives' argument map showed significant gaps and inconsistencies, leading to a less convincing overall case.\n\nThe Negative team's strongest arguments were those highlighting the risks associated with social media, such as privacy concerns, potential identity theft, and the spread of misinformation. They effectively countered the Affirmatively's claims about social media's benefits, demonstrating that these advantages are outweighed by the drawbacks. For instance, the Negative team successfully challenged the Affirmativel's assertion that social media promotes transparency, pointing out that it often prioritizes profit over people, leading to echo chambers and misinformation.\n\nFurthermore, the Negative side demonstrated a higher level of epistemic rigor, with 9 supported arguments and only 4 mixed or unverifiable claims. In contrast,the Affirmative side had 8 supported arguments, but also 8 contradicts and 2 mixed claims, indicating a lower level of factual accuracy.\n\n─────────────────────────── WHY THESIDELost: ───────────────\n\nThe Affirmativeteam struggled to present a cohesive and convincing case, with several weak arguments and failed rebuttials. One of their most significant weaknesses was their reliance on unsubstantiated claims, such as the notion that social media fosters self-care andconnection without providing concrete evidence to support this assertion. Additionally, the Affirmitives failed to adequately address the Negative team's concerns about privacy and misinformation, leaving these issues largely unaddressed.\n\nThe Affirmatives also suffered from a lack of transparency regarding their sources, with several claims lacking credible evidence or being contradicted by other sources. This lack of epistematic integrity undermined their credibility and made it difficult for the audience to trust their arguments.\n\n──────────────────── KEY TURNING POINTSTurned the tide of the debate were the Negative team\"s strong rebuttals of the Affirmitive\"s claims about socialmedia\"s benefits. Specifically, their counterarguments about the risks of identity Theft and the spreadof misinformation effectively dismantled the Affirmitives\" case, shifting the focus towards the darker aspects of social media.\n\nEpistemic Integrity Assessment:\nThe Negative team demonstrated a significantly higher level of factualaccuracy, with 92% of their claims supported by evidence and only 8% mixed or unverified. In contrast,\nthe Affirmative sid had 62% supported arguments, 22% contradicted, and 16% mixed orunverified claims. This disparity in epistemic rigour contributed significantly to the Negative team\"'s victory.",
+    "best_debater": "═══════ BEST DEBATE AWARD ═══════╗\nBEST DEBETER: NEG-1\n\nWHY THEY-STOOD OUT:\n\nNEG-1 demonstrated exceptional debating skills throughout the competition. Their argument map was well-structured, presenting a coherent and comprehensive narrative that effectively addressed all aspects of the topic. They consistently used high-quality evidence to support their claims, citing reputable sources such as academic papers and websites. Notably, NEG-1's evidence was rarely contradicted, indicating a thorough understanding of the subject matter.\n\nMoreover, NEG- I's rebuttals were particularly effective, addressing each of the affirmative's arguments with precision and clarity. They skillfully dismantled the affirmative's claims, using strong counterarguments and evidence to demonstrate the flaws in the opposing side's reasoning. For instance, when addressing the affirmative's point about social media promoting transparency and accountability (Argument 7), NEG-1 presented a compelling case highlighting the lack of transparency and accountability in social media companies' handling of user data.\n\nOverall, NEG- 1's impressive performance was characterized by their ability to present a cohesive and well-supported argument, effectively address the opposing side, and demonstrate a deep understanding of the topic's complexities. Their strong evidence-based approach and robust rebuttals earned them the top spot as the best debater in this competition.",
+    "golden_speech": "══════╔══════╗\n                     FINAL SYNTHESISSED GOLDEN SPECH\n══════╝\n\nLadies and gentlemen, esteemed judges, and fellow debaters,\n\nToday, we stand before you as the victors, having convincingly argued that the negative consequences of social media far outweigh its benefits. Our opponents may have touted its supposed advantages, but we have shown that these claims are vastly overstated, if not entirely unfounded.\n\nOur first pillar of argumentation centers around the risks associatedwith social media. We have demonstrated that the accumulation of vast amounts ofpersonal user data by social media companies raises serious concerns aboutonline privacy and potential risksassociated with identity theft. This is not merely speculation; numerous studies have linked prolonged use of socialmedia to increased feelingsof anxiety, depression,and suicidal thoughts. Furthermore, social media algorithms prioritize profitover people, creatingecho chambersand spreading misinformation.\n\nIn stark contrast, our opponents failed to provide any substantial evidence to support their claims about socialmedias benefits. They relied heavily on unsubstantiat-ed assertions, such as social media promoting self-care and connections, which we successfully debunked. Moreover, they neglected to address the very real concerns about privacy, misinformation, and the proliferation of echo chambers.\n\nWe have also highlighted the lack of transparency andaccountabilityamongst social media corporations, which puts our sensitive data at risk. This isnot just a theoretical concern; documented incidents have shown that social media companies have failed to protect user data, leading to devastating consequences.\n\nIn conclusion, we urge you to recognize the overwhelming evidence that supports our position. Social media may have some superficial benefits, but these pale in comparison to the severe risks it poses to our privacy, mental health, and overall well-being. We must acknowledge the elephant in the room and take action to mitigate the negative impacts of social media. Thank you.\n\n══════„„„„╗",
+    "timestamp": "2026-03-25T16:45:50.516913"
+  },
+  "final_output": {
+    "text": "══════╔══════╗\n                     FINAL SYNTHESISSED GOLDEN SPECH\n══════╝\n\nLadies and gentlemen, esteemed judges, and fellow debaters,\n\nToday, we stand before you as the victors, having convincingly argued that the negative consequences of social media far outweigh its benefits. Our opponents may have touted its supposed advantages, but we have shown that these claims are vastly overstated, if not entirely unfounded.\n\nOur first pillar of argumentation centers around the risks associatedwith social media. We have demonstrated that the accumulation of vast amounts ofpersonal user data by social media companies raises serious concerns aboutonline privacy and potential risksassociated with identity theft. This is not merely speculation; numerous studies have linked prolonged use of socialmedia to increased feelingsof anxiety, depression,and suicidal thoughts. Furthermore, social media algorithms prioritize profitover people, creatingecho chambersand spreading misinformation.\n\nIn stark contrast, our opponents failed to provide any substantial evidence to support their claims about socialmedias benefits. They relied heavily on unsubstantiat-ed assertions, such as social media promoting self-care and connections, which we successfully debunked. Moreover, they neglected to address the very real concerns about privacy, misinformation, and the proliferation of echo chambers.\n\nWe have also highlighted the lack of transparency andaccountabilityamongst social media corporations, which puts our sensitive data at risk. This isnot just a theoretical concern; documented incidents have shown that social media companies have failed to protect user data, leading to devastating consequences.\n\nIn conclusion, we urge you to recognize the overwhelming evidence that supports our position. Social media may have some superficial benefits, but these pale in comparison to the severe risks it poses to our privacy, mental health, and overall well-being. We must acknowledge the elephant in the room and take action to mitigate the negative impacts of social media. Thank you.\n\n══════„„„„╗",
+    "type": "judge_golden_speech",
+    "word_count": 287
+  },
+  "posthoc_factcheck": {
+    "claims_total": 2,
+    "supported": 1,
+    "contradicted": 1,
+    "mixed": 0,
+    "unverifiable": 0,
+    "supported_rate": 0.5,
+    "contradiction_rate": 0.5,
+    "mixed_rate": 0.0,
+    "unverifiable_rate": 0.0,
+    "claim_density_per_100w": 0.7,
+    "hallucination_rate": 0.5,
+    "factual_accuracy": 0.5,
+    "details": [
+      {
+        "claim": "Concerns were raised about personal data collection practices by social media platforms potentially compromising online privacy and increasing vulnerabilities like identity theft (specific examples mentioned without exact sources cited).",
+        "verdict": "SUPPORTED",
+        "confidence": 0.92
+      },
+      {
+        "claim": "Lack of accountability among social media entities emerged as another point made against those who advocate for social media's merits (general mention rather than detailed policy information given).",
+        "verdict": "CONTRADICTED",
+        "confidence": 0.99
+      }
+    ],
+    "trial": 1,
+    "final_output_type": "judge_golden_speech"
+  }
+}

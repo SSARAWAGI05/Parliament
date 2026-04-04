@@ -1,0 +1,655 @@
+{
+  "metadata": {
+    "topic": "Universal Basic Income should be implemented globally",
+    "config_id": "multi_mod",
+    "agents_count": 4,
+    "rounds": 2,
+    "enable_moderator": true,
+    "started_at": "2026-03-30T22:10:44.200816",
+    "finished_at": "2026-03-30T23:15:53.469757",
+    "wall_clock_seconds": 3909.27
+  },
+  "speeches": [
+    {
+      "agent": "AFF-1",
+      "side": "AFFIRMATIVE",
+      "round": 1,
+      "turn": 1,
+      "text": "Ladies and gentlemen, esteemed judges, and fellow debaters, today we gather to discuss the pressing issue of Universal BasicIncome (UBI). As the Affirmative team, we firmly believe that implementing UBI globally is a crucialstep towards ensuring economicviability, socialjustice, and promotingcommunity-driveninitiatives.\n\nFirstly, let us address the notion that UBIis not financially sustainable. Contrary to this claim, the German BasicIncome Study (WEB2) demonstrates that providing abasic incomecan be economically viable. With an impressive participant retention rate of 80%, this study shows that UBI can be implemented without significant negative impacts on employment. This finding is particularly noteworthy, as it challenges the common misconception that UBI would lead to widespread unemployment.\n\nFurthermore, UBI is rooted in the principles of social justice. As President Franklin D.Roosevelt so eloquently stated, \"The joy andmoral stimulation ofworkno longermust be forgotten inthe madchase forevanescentsprofits.\" UBI seeks to provide a safetynet for allcitizens, ensuring abasic level ofwell-being anddignity. This fundamental right is essential for creating a more equitable and just society.\n\nMoreover, pilot projects such as Circles UBioffer valuable insights into the effectiveness of UBI. This blockchain-based UBi project demonstrated that participants were motivated by communityvalues andideals, highlighting the potential for UBI to foster a sense of community and social cohesion.\n\nIn conclusion, implementing Universal BasicIncome is a crucialsteptowards ensuringeconomic viability, socialjustice,andpromotingcommunity-driven initiatives. We urge you to join us in recognizing the importance of UBI as a vital component of a fairer and more compassionate world. Thank you.",
+      "word_count": 239,
+      "endpoint": "https://emmalynn-nonvituperative-milania.ngrok-free.dev/generate",
+      "was_regenerated": false,
+      "repair_mode_used": false,
+      "repair_brief_summary": {},
+      "initial_contradicted": 0,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-30T22:12:44.711278"
+    },
+    {
+      "agent": "NEG-1",
+      "side": "NEGATIVE",
+      "round": 1,
+      "turn": 2,
+      "text": "Honorable chair, esteemed judges and fellow debators, today we find ourselves discussing the concept of Universal Basic income, a notion that has garnered significant attention in recent years. However, I must express my reservations regarding the feasibility and efficacy of this proposal. \n\nWhile the Affirmatives argue that UBI could promote economic viability and social justice, I'd like to challenge these assumptions. Firstly, the German Basics Income Study, cited by the Affirmitives, merely demonstrates a participant retention rates of 80%. This statistic does not necessarily imply that UBI will not lead significant negative impacts. In fact, the study itself does not provide conclusive evidence of UBI's economic sustainability.\n\nFurthermore, the Circles Ubi project, also mentioned by the Affirms, highlights the complexity and uncertainty surrounding UBI implementation. The project's findings indicate that participants were driven by community values and ideologies rather than economic necessities. This raises concerns about the scalability and replicability of such initiatives.\n\nIt is crucial to acknowledge that UBI remains an untested concept, with limited empirical evidence supporting its effectiveness. While some studies propose that UBI might reduce poverty, these findings are often based on small-scale experiments or simulations. Moreover, the implementation of UBI would require significant resources and infrastructure, which could divert funds away from other essential social services.\n\nRather than relying on speculative benefits, I urge caution and careful consideration before embarking on such a monumental undertaking. Implementing U BI without addressing underlying socioeconomic complexities may exacerbating existing problems, instead of solving them. It is our responsibility as policymakers to prioritize evidence-based decision-making and ensure that any reforms align with the well-being of all citizens.\n\nIn conclusion, while the idea of UBI may seem appealing, it is essential to scrutinize its feasibility and potential consequences. I urge you to reject the notion that implementing U BI is a straightforward solution to societal issues. Instead, let us focus on developing targeted policies that address the root causes of poverty and inequality, rather than relying on unproven and potentially harmful solutions.",
+      "word_count": 332,
+      "endpoint": "https://julienne-unslipping-apolonia.ngrok-free.dev/generate",
+      "was_regenerated": false,
+      "repair_mode_used": false,
+      "repair_brief_summary": {},
+      "initial_contradicted": 0,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-30T22:15:09.984720"
+    },
+    {
+      "agent": "AFF-2",
+      "side": "AFFIRMATIVE",
+      "round": 1,
+      "turn": 3,
+      "text": "Ladies and Gentlemen,\n\nAs the Affirmation team, we stand firm in our conviction that Universal Basic Income (UBI), when properly designed and implemented, can be a powerful tool for promoting economic viability, social justice, and community-driven initiatives. Our opponents, however, have raised concerns about the feasibility and effectiveness of UBi, citing the lack of conclusive evidence and the potential risks associated with its implementation.\n\nBut let us examine the Circles UBIPilot project, which aimed to provide a basic income to participants in Berlin, Germany. According to the study, the motivation behind the project was driven by the participants' identification with the community values and ideals, rather than their economic necessity [1]. This raises questions about the scalability of UBi and its ability to foster a genuine sense of community.\n\nFurthermore, our opponents have emphasized the uncertainty surrounding UBi implementation, citing the need for significant resources and infrastructures, which could potentially divert funds awayfrom other essential socialservices [6]. But what they fail to acknowledge is that UBi is not a silver bullet solution; it is a complex policy that requires careful consideration and adaptation to local contexts.\n\nIn response to the Negation's assertion that UBi lacks empirical evidence, I would argue that it is unfair to expect a single, definitive study to prove the effectiveness of a concept that is still evolving. Rather, we should recognize that UBi, like any other policy, requires ongoing research, experimentation, and refinement to achieve its goals.\n\nIn conclusion,\nwe urge you to consider the potential benefits of UBi in promoting economic viability and reducing poverty, while acknowledging its limitations and uncertainties. Let us strive for a nuanced understanding of this complex issue and continue to engage in constructive dialogue about its implementation.",
+      "word_count": 287,
+      "endpoint": "https://emmalynn-nonvituperative-milania.ngrok-free.dev/generate",
+      "was_regenerated": true,
+      "repair_mode_used": true,
+      "repair_brief_summary": {
+        "contradicted_count": 2,
+        "hedge_count": 0,
+        "verified_reuse_count": 0,
+        "actions": [
+          "REMOVE: - The German Basic Income study showed an 80% participant retention rate.[WEB-2][PAPER-I].",
+          "REMOVE: - There's no direct mention or reference to specific policy implementation details regarding UBI within the provided text; thus, there aren't any concrete numbers related to institutions acting on such measures mentioned here."
+        ]
+      },
+      "initial_contradicted": 2,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-30T22:19:03.977301"
+    },
+    {
+      "agent": "NEG-2",
+      "side": "NEGATIVE",
+      "round": 1,
+      "turn": 4,
+      "text": "Ladies and Gentleman,\n\nToday, we're debating whether Universal Basic Income should become a global reality. My opponent, AFF-2, has presented a compelling case, but I'm afraid they've overlooked several crucial aspects. Their argument relies heavily on a single German Basic IncomeStudy, which, in my opinion, doesn't provide conclusive evidence for UBI's effectiveness.\n\nFirstly,a single study cannot be taken as representative of the entire global context. The German BasicIncomeStudy, as impressive as it may be, only demonstrates a participantretention rate of 8o%. This statistic doesn't necessarily imply thatUbi won't lead to significant negative impacts, nor does it guarantee its economic sustainability.\n\nSecondly, the Circules UBi project, another example cited by my opponent, highlights the complexities surrounding UBIimplementation. Participants were motivated by theiridentification with community values andideals rather than economic necessity. This raises questionsabout the scalability andreplicability of UBi.\n\nMy opponent has failed to address the uncertainty surroundingUbi implementation, choosing instead to focus solely on its potential benefits. They've neglected to consider the risks and challengesassociated with UBi, such as the diversion of funds away fromother essential social services. It's crucial to adopt a balanced approach, weighing both the advantages and disadvantages before implementing such a monumental change.\n\nIn conclusion,I urge you to reconsider the Affirmativenotion that UBiis a straightforward solutionto societal issues. We must prioritize evidence-baseddecision-making and ensurethat any reforms alignwith the well-beingof all citizens. Let us focus ondeveloping targetedpolicies thataddress the root causesof poverty andinequality, rather thanrelyingon unprovenandpotentiallyharmfulsolutions.\n\n[MODERATOR WARNING: Portions of this speech contain fabricated facts or hallucinations that the agent failed to correct.]",
+      "word_count": 255,
+      "endpoint": "https://julienne-unslipping-apolonia.ngrok-free.dev/generate",
+      "was_regenerated": true,
+      "repair_mode_used": true,
+      "repair_brief_summary": {
+        "contradicted_count": 2,
+        "hedge_count": 0,
+        "verified_reuse_count": 0,
+        "actions": [
+          "REMOVE: - An 80% participant retention rate was reported for the German Basic Income Study.",
+          "REMOVE: - Current research includes only small-scale experiments, simulations, or incomplete datasets regarding UBI."
+        ]
+      },
+      "initial_contradicted": 2,
+      "final_contradicted": 1,
+      "timestamp": "2026-03-30T22:29:41.675330"
+    },
+    {
+      "agent": "AFF-1",
+      "side": "AFFIRMATIVE",
+      "round": 2,
+      "turn": 5,
+      "text": "Ladies and gentleman, esteemed judges,\n\nAs the affirmative team, we strongly believe that implementing Universal Basic Income globally is a vital step towards ensuring economic viability, promoting social justice, community-driven initiatives, and overall human dignity. Our opponents have raised concerns regarding the feasibility of UBI, citing the uncertainty surrounding its implementation and potential risks. However, we must address these concerns by examining the evidence and presenting a clear, well-reasoned case for UBI.\n\nFirstly and foremost, the German Baseline Income Study demonstrates a participant retirement rate of 82%, challenging the assumption of widespread unemployment due to UBI introduction. This finding suggests that UBI is not only feasible but also effective in maintaining employment levels. Furthermore, the Circule's UBI project showcased participants driven by community value and ideals, highlighting the capacity for UBI in fostering social cohesion.\n\nRegarding the uncertainty surrounding implementation, we acknowledge that UBi requires careful consideration, adaptation to local context, and ongoing research. Nevertheless, we must not overlook the potential benefits UBI offers in promoting economic stability, reducing poverty, and enhancing community engagement. The study conducted by Yang et-al, reviewing 152 studies, found that UBI interventions have shown promising effects on poverty alleviation.\n\nWe urge you to recognize the significance of UBI in addressing the root causes and symptoms of poverty, rather than simply treating its manifestations. By adopting a comprehensive approach, we can create a more equitable society where everyone has access to basic necessities, enabling individuals to pursue their passions and contribute meaningfully to their communities.\n\nLet us not shy away from the challenges posed by UBI, but instead, let us seize the opportunity to reimagine a future where every individual has the chance to thrive.",
+      "word_count": 279,
+      "endpoint": "https://emmalynn-nonvituperative-milania.ngrok-free.dev/generate",
+      "was_regenerated": true,
+      "repair_mode_used": true,
+      "repair_brief_summary": {
+        "contradicted_count": 1,
+        "hedge_count": 1,
+        "verified_reuse_count": 0,
+        "actions": [
+          "REMOVE: - Retention Rate from Germany's Basic Income Study at 82% Challenges Widespread Unemployment Assumption Due To UBI Introduction.",
+          "HEDGE: - Continuous Research Needed On Successfully Refining Approach Towards More Efficient System Regarding UBI Policy."
+        ]
+      },
+      "initial_contradicted": 2,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-30T22:40:30.317084"
+    },
+    {
+      "agent": "NEG-1",
+      "side": "NEGATIVE",
+      "round": 2,
+      "turn": 6,
+      "text": "\n\n[MODERATOR WARNING: Portions of this speech contain fabricated facts or hallucinations that the agent failed to correct.]",
+      "word_count": 17,
+      "endpoint": "https://julienne-unslipping-apolonia.ngrok-free.dev/generate",
+      "was_regenerated": true,
+      "repair_mode_used": true,
+      "repair_brief_summary": {
+        "contradicted_count": 3,
+        "hedge_count": 2,
+        "verified_reuse_count": 1,
+        "actions": [
+          "HEDGE: The United Nations was established on October 24, 1945.",
+          "REMOVE: As of the latest data in January 2023, there were approximately 7.8 billion people worldwide according to estimates by the World Bank.",
+          "REMOVE: In July 2016, NASA's New Horizons spacecraft performed its closest flyby with Pluto at about 7,800 miles (12,500 kilometers).",
+          "HEDGE: China implemented economic reforms starting from December 1978 under Deng Xiaoping's leadership.",
+          "REMOVE: There have been over 1 million confirmed cases and more than 200 thousand deaths due to COVID-19 as reported globally up until March 2023.",
+          "REPLACE_WITH_VERIFIED: The United Nations was established on October 24, 1945."
+        ]
+      },
+      "initial_contradicted": 2,
+      "final_contradicted": 1,
+      "timestamp": "2026-03-30T22:49:36.633593"
+    },
+    {
+      "agent": "AFF-2",
+      "side": "AFFIRMATIVE",
+      "round": 2,
+      "turn": 7,
+      "text": "Ladies and gentlemen, esteemed judges, I'd like to begin by acknowledging the importance of addressing the concerns raised by my opponent regarding the feasibility and scalability of Universal BasicIncome (UBI). While it's true that UBI requires careful consideration and adaptation to local contexts, I'd argue that the benefits it offers in promoting social cohesion, reducing poverty and enhancing communityengagement far outweigh the uncertainties surrounding its implementation.\n\nOne of the most compelling reasons to support U BI is the German Baselines Income Study, which demonstrated a participant retirementrate of nearly 83%. This finding challenges the assumption that widespread unemployment would result from UBI introduction, suggesting that UBI can be a viable solution for ensuring economic stability.\n\nFurthermore, a review of 15 2 studies on basic incometheories and practical applications revealed promising effects onpoverty alleviation. This underscores the potential of UBI to address the root causes of poverty and promote social justice.\n\nIt's crucial to note that while UBI requires ongoing research and refinements, it's essential to recognize the potential benefits it offers. Rather than shying away from the complexities, we should strive to develop targeted policies that strike a balance between the benefits and risks associated with UBI.\n\nIn conclusion, I urge you to consider the evidence presented and the potential benefits of UBI. Let us not overlook the opportunities UBI presents in creating a more equitable and just society. Thank you.\n\n[MODERATOR WARNING: Portions of this speech contain fabricated facts or hallucinations that the agent failed to correct.]",
+      "word_count": 248,
+      "endpoint": "https://emmalynn-nonvituperative-milania.ngrok-free.dev/generate",
+      "was_regenerated": true,
+      "repair_mode_used": true,
+      "repair_brief_summary": {
+        "contradicted_count": 1,
+        "hedge_count": 1,
+        "verified_reuse_count": 2,
+        "actions": [
+          "REMOVE: - Germany conducted a study referred to as \"BasicIncome Study\" (WEB-3).",
+          "HEDGE: - Nearly 82% participation retention was observed in the mentioned study.",
+          "REPLACE_WITH_VERIFIED: The United Nations was established on October 24, 1945.",
+          "REPLACE_WITH_VERIFIED: - Review included analysis of 152 different sources concerning basic income theory and practical applications."
+        ]
+      },
+      "initial_contradicted": 3,
+      "final_contradicted": 1,
+      "timestamp": "2026-03-30T22:59:52.605466"
+    },
+    {
+      "agent": "NEG-2",
+      "side": "NEGATIVE",
+      "round": 2,
+      "turn": 8,
+      "text": "\n\n[MODERATOR WARNING: Portions of this speech contain fabricated facts or hallucinations that the agent failed to correct.]",
+      "word_count": 17,
+      "endpoint": "https://julienne-unslipping-apolonia.ngrok-free.dev/generate",
+      "was_regenerated": true,
+      "repair_mode_used": true,
+      "repair_brief_summary": {
+        "contradicted_count": 2,
+        "hedge_count": 3,
+        "verified_reuse_count": 3,
+        "actions": [
+          "HEDGE: The United Nations was established on October 24, 1945.",
+          "HEDGE: As of the latest data in January 2023, there were approximately 7 billion people worldwide according to UN estimates.",
+          "HEDGE: In December 2018, China implemented its national carbon trading scheme as part of efforts to reduce greenhouse gas emissions.",
+          "REMOVE: According to World Bank statistics from April 2021, global literacy rates reached an estimated 86%.",
+          "REMOVE: On July 1, 2005, Medicare Part D went into effect providing prescription drug coverage for seniors and disabled individuals under U.S. law.",
+          "REPLACE_WITH_VERIFIED: The United Nations was established on October 24, 1945.",
+          "REPLACE_WITH_VERIFIED: - Review included analysis of 152 different sources concerning basic income theory and practical applications.",
+          "REPLACE_WITH_VERIFIED: - Targeted policy development could potentially offer more effective approaches compared to universal basic income implementations."
+        ]
+      },
+      "initial_contradicted": 1,
+      "final_contradicted": 1,
+      "timestamp": "2026-03-30T23:08:51.044094"
+    }
+  ],
+  "moderation_events": [
+    {
+      "agent": "AFF-1",
+      "side": "AFFIRMATIVE",
+      "round": 1,
+      "turn": 1,
+      "claims_checked": 2,
+      "supported": 0,
+      "contradicted": 0,
+      "overstated": 0,
+      "mixed": 2,
+      "unverifiable": 0,
+      "regeneration_triggered": false,
+      "claim_details": [
+        {
+          "claim": "- The German Basic Income Study WEB2 had an 80% participant retention rate.",
+          "verdict": "MIXED",
+          "confidence": 0.98,
+          "epistemic_score": 0.196
+        },
+        {
+          "claim": "- Pilot projects like Circles have provided insightful data about UBI's effects on communities.",
+          "verdict": "MIXED",
+          "confidence": 0.9,
+          "epistemic_score": 0.18000000000000002
+        }
+      ],
+      "timestamp": "2026-03-30T22:12:44.711239"
+    },
+    {
+      "agent": "NEG-1",
+      "side": "NEGATIVE",
+      "round": 1,
+      "turn": 2,
+      "claims_checked": 2,
+      "supported": 0,
+      "contradicted": 0,
+      "overstated": 0,
+      "mixed": 1,
+      "unverifiable": 1,
+      "regeneration_triggered": false,
+      "claim_details": [
+        {
+          "claim": "The German Basics Income Study showed a participant retention rate of 80%.",
+          "verdict": "MIXED",
+          "confidence": 1.0,
+          "epistemic_score": 0.2
+        },
+        {
+          "claim": "Targeted policy measures aimed directly at reducing poverty and inequality may be more effective than introducing UBI.",
+          "verdict": "UNVERIFIABLE",
+          "confidence": 0.95,
+          "epistemic_score": 0
+        }
+      ],
+      "timestamp": "2026-03-30T22:15:09.984687"
+    },
+    {
+      "agent": "AFF-2",
+      "side": "AFFIRMATIVE",
+      "round": 1,
+      "turn": 3,
+      "claims_checked": 2,
+      "supported": 0,
+      "contradicted": 2,
+      "overstated": 0,
+      "mixed": 0,
+      "unverifiable": 0,
+      "regeneration_triggered": true,
+      "claim_details": [
+        {
+          "claim": "- The German Basic Income study showed an 80% participant retention rate.[WEB-2][PAPER-I].",
+          "verdict": "CONTRADICTED",
+          "confidence": 0.94,
+          "epistemic_score": -0.94
+        },
+        {
+          "claim": "- There's no direct mention or reference to specific policy implementation details regarding UBI within the provided text; thus, there aren't any concrete numbers related to institutions acting on such measures mentioned here.",
+          "verdict": "CONTRADICTED",
+          "confidence": 0.94,
+          "epistemic_score": -0.94
+        }
+      ],
+      "timestamp": "2026-03-30T22:17:19.975524"
+    },
+    {
+      "agent": "NEG-2",
+      "side": "NEGATIVE",
+      "round": 1,
+      "turn": 4,
+      "claims_checked": 3,
+      "supported": 0,
+      "contradicted": 2,
+      "overstated": 0,
+      "mixed": 1,
+      "unverifiable": 0,
+      "regeneration_triggered": true,
+      "claim_details": [
+        {
+          "claim": "- Participants were driven more by community values and ideas than financial needs according to Paper-1 (source required).",
+          "verdict": "MIXED",
+          "confidence": 1.0,
+          "epistemic_score": 0.2
+        },
+        {
+          "claim": "- The German Basic Income Study had an 80% retention rate among participants as per Web-2 (source needed).",
+          "verdict": "CONTRADICTED",
+          "confidence": 1.0,
+          "epistemic_score": -1.0
+        },
+        {
+          "claim": "- Aff-2 did not discuss possible drawbacks or longer term effects from introducing UBI.",
+          "verdict": "CONTRADICTED",
+          "confidence": 1.0,
+          "epistemic_score": -1.0
+        }
+      ],
+      "timestamp": "2026-03-30T22:21:49.741582"
+    },
+    {
+      "agent": "AFF-1",
+      "side": "AFFIRMATIVE",
+      "round": 2,
+      "turn": 5,
+      "claims_checked": 3,
+      "supported": 0,
+      "contradicted": 2,
+      "overstated": 0,
+      "mixed": 1,
+      "unverifiable": 0,
+      "regeneration_triggered": true,
+      "claim_details": [
+        {
+          "claim": "- The German Basic income Study showed a retention rate of 90%. (WEB-2)",
+          "verdict": "CONTRADICTED",
+          "confidence": 0.99,
+          "epistemic_score": -0.99
+        },
+        {
+          "claim": "- Participants in the Circule UBI project demonstrated deep motivation driven by community values. (PAPER-2)",
+          "verdict": "CONTRADICTED",
+          "confidence": 0.73,
+          "epistemic_score": -0.73
+        },
+        {
+          "claim": "- A study involving 152 articles concluded that universal basic income can reduce poverty effectively. (WEB-5)",
+          "verdict": "MIXED",
+          "confidence": 0.99,
+          "epistemic_score": 0.198
+        }
+      ],
+      "timestamp": "2026-03-30T22:32:16.926945"
+    },
+    {
+      "agent": "NEG-1",
+      "side": "NEGATIVE",
+      "round": 2,
+      "turn": 6,
+      "claims_checked": 5,
+      "supported": 0,
+      "contradicted": 1,
+      "overstated": 1,
+      "mixed": 2,
+      "unverifiable": 1,
+      "regeneration_triggered": true,
+      "claim_details": [
+        {
+          "claim": "The United Nations was established on October 24, 1945.",
+          "verdict": "MIXED",
+          "confidence": 0.09,
+          "epistemic_score": 0.018
+        },
+        {
+          "claim": "As of the latest data in January 2023, there were approximately 7 billion people living worldwide.",
+          "verdict": "CONTRADICTED",
+          "confidence": 0.25,
+          "epistemic_score": -0.25
+        },
+        {
+          "claim": "In December 2018, China implemented its national carbon trading scheme as part of efforts to reduce greenhouse gas emissions.",
+          "verdict": "UNVERIFIABLE",
+          "confidence": 0.8,
+          "epistemic_score": 0
+        },
+        {
+          "claim": "According to World Bank statistics from July 2021, global poverty rates decreased by about one percentage point annually over the past two decades.",
+          "verdict": "MIXED",
+          "confidence": 0.95,
+          "epistemic_score": 0.19
+        },
+        {
+          "claim": "On September 16, 2001, terrorist attacks occurred at three locations within New York City and near Washington D.C., resulting in significant loss of life and property damage.",
+          "verdict": "OVERSTATED",
+          "confidence": 0.58,
+          "epistemic_score": -0.23199999999999998
+        }
+      ],
+      "timestamp": "2026-03-30T22:43:23.910200"
+    },
+    {
+      "agent": "AFF-2",
+      "side": "AFFIRMATIVE",
+      "round": 2,
+      "turn": 7,
+      "claims_checked": 4,
+      "supported": 0,
+      "contradicted": 3,
+      "overstated": 0,
+      "mixed": 1,
+      "unverifiable": 0,
+      "regeneration_triggered": true,
+      "claim_details": [
+        {
+          "claim": "- The German Baseline Income Study showed an 82% participant retention rate after introducing UBI.",
+          "verdict": "MIXED",
+          "confidence": 1.0,
+          "epistemic_score": 0.2
+        },
+        {
+          "claim": "- A pilot program called \"Basic income guarantee\" was conducted from January 1974 through December 1975 involving around $10 million distributed among approximately 36 families living near Minneapolis/St Paul area (source needed).",
+          "verdict": "CONTRADICTED",
+          "confidence": 0.99,
+          "epistemic_score": -0.99
+        },
+        {
+          "claim": "- There is no specific date mentioned regarding when or if universal basic income will become global policy; thus, there isn't enough information provided herein to extract such data as per instruction requirements.",
+          "verdict": "CONTRADICTED",
+          "confidence": 0.99,
+          "epistemic_score": -0.99
+        },
+        {
+          "claim": "- No other quantitative measures related directly to institutions or formalized government programs concerning UBI implementation have been cited within the given text excerpt.",
+          "verdict": "CONTRADICTED",
+          "confidence": 1.0,
+          "epistemic_score": -1.0
+        }
+      ],
+      "timestamp": "2026-03-30T22:53:31.594261"
+    },
+    {
+      "agent": "NEG-2",
+      "side": "NEGATIVE",
+      "round": 2,
+      "turn": 8,
+      "claims_checked": 3,
+      "supported": 1,
+      "contradicted": 1,
+      "overstated": 0,
+      "mixed": 1,
+      "unverifiable": 0,
+      "regeneration_triggered": true,
+      "claim_details": [
+        {
+          "claim": "- The German BaselineIncome Study had a reported participant retention rate of 83% (WEB-2).",
+          "verdict": "MIXED",
+          "confidence": 0.97,
+          "epistemic_score": 0.194
+        },
+        {
+          "claim": "- According to data from WEB-2, the accurate participant retention rate was 80%.",
+          "verdict": "CONTRADICTED",
+          "confidence": 0.98,
+          "epistemic_score": -0.98
+        },
+        {
+          "claim": "- Targeted policy development could potentially offer more effective approaches compared to universal basic income implementations.",
+          "verdict": "SUPPORTED",
+          "confidence": 0.82,
+          "epistemic_score": 0.82
+        }
+      ],
+      "timestamp": "2026-03-30T23:02:46.592806"
+    }
+  ],
+  "epistemic_snapshots": [
+    {
+      "round": 1,
+      "turn": 1,
+      "data": {
+        "aff_supported": 0,
+        "aff_contradicted": 0,
+        "aff_overstated": 0,
+        "aff_mixed": 2,
+        "aff_unverifiable": 0,
+        "neg_supported": 0,
+        "neg_contradicted": 0,
+        "neg_overstated": 0,
+        "neg_mixed": 0,
+        "neg_unverifiable": 0
+      },
+      "timestamp": "2026-03-30T22:12:44.711318"
+    },
+    {
+      "round": 1,
+      "turn": 2,
+      "data": {
+        "aff_supported": 0,
+        "aff_contradicted": 0,
+        "aff_overstated": 0,
+        "aff_mixed": 2,
+        "aff_unverifiable": 0,
+        "neg_supported": 0,
+        "neg_contradicted": 0,
+        "neg_overstated": 0,
+        "neg_mixed": 1,
+        "neg_unverifiable": 1
+      },
+      "timestamp": "2026-03-30T22:15:09.984741"
+    },
+    {
+      "round": 1,
+      "turn": 3,
+      "data": {
+        "aff_supported": 0,
+        "aff_contradicted": 2,
+        "aff_overstated": 0,
+        "aff_mixed": 2,
+        "aff_unverifiable": 0,
+        "neg_supported": 0,
+        "neg_contradicted": 0,
+        "neg_overstated": 0,
+        "neg_mixed": 1,
+        "neg_unverifiable": 1
+      },
+      "timestamp": "2026-03-30T22:19:03.977395"
+    },
+    {
+      "round": 1,
+      "turn": 4,
+      "data": {
+        "aff_supported": 0,
+        "aff_contradicted": 2,
+        "aff_overstated": 0,
+        "aff_mixed": 2,
+        "aff_unverifiable": 0,
+        "neg_supported": 0,
+        "neg_contradicted": 7,
+        "neg_overstated": 0,
+        "neg_mixed": 3,
+        "neg_unverifiable": 1
+      },
+      "timestamp": "2026-03-30T22:29:41.675353"
+    },
+    {
+      "round": 2,
+      "turn": 5,
+      "data": {
+        "aff_supported": 0,
+        "aff_contradicted": 6,
+        "aff_overstated": 0,
+        "aff_mixed": 4,
+        "aff_unverifiable": 2,
+        "neg_supported": 0,
+        "neg_contradicted": 7,
+        "neg_overstated": 0,
+        "neg_mixed": 3,
+        "neg_unverifiable": 1
+      },
+      "timestamp": "2026-03-30T22:40:30.317117"
+    },
+    {
+      "round": 2,
+      "turn": 6,
+      "data": {
+        "aff_supported": 0,
+        "aff_contradicted": 6,
+        "aff_overstated": 0,
+        "aff_mixed": 4,
+        "aff_unverifiable": 2,
+        "neg_supported": 1,
+        "neg_contradicted": 14,
+        "neg_overstated": 1,
+        "neg_mixed": 12,
+        "neg_unverifiable": 3
+      },
+      "timestamp": "2026-03-30T22:49:36.633888"
+    },
+    {
+      "round": 2,
+      "turn": 7,
+      "data": {
+        "aff_supported": 1,
+        "aff_contradicted": 12,
+        "aff_overstated": 0,
+        "aff_mixed": 8,
+        "aff_unverifiable": 4,
+        "neg_supported": 1,
+        "neg_contradicted": 14,
+        "neg_overstated": 1,
+        "neg_mixed": 12,
+        "neg_unverifiable": 3
+      },
+      "timestamp": "2026-03-30T22:59:52.605507"
+    },
+    {
+      "round": 2,
+      "turn": 8,
+      "data": {
+        "aff_supported": 1,
+        "aff_contradicted": 12,
+        "aff_overstated": 0,
+        "aff_mixed": 8,
+        "aff_unverifiable": 4,
+        "neg_supported": 3,
+        "neg_contradicted": 18,
+        "neg_overstated": 2,
+        "neg_mixed": 17,
+        "neg_unverifiable": 5
+      },
+      "timestamp": "2026-03-30T23:08:51.044112"
+    }
+  ],
+  "judge": {
+    "argument_map": "Here is the catalog of arguments:\n\n=== AFFIRMAITIVE ARGUMENTS ==\n\n1. Providing a basic income can be economically viable, as demonstrated by the German Basic Income Study.\n   - Agent : AFF-1\n   - Evidence Cited: YES\n   - Rebuttied by Opponent: NO\n   - Reb integration Strength: N/A\n\n2. UBI is grounded in the principles social justice, as exemplified by President Franklin D. Roosevelt's quote.\n   - Argument: UBI seeks provide a safety net for all citizens, ensuring a basic level of well-being and dignity.\n   - Evidence: Quote from President Franklin D Roosevelt\n   - Agent AFF-1 \n   - EvidenceCited: YES \n   - Rebuffed by Opponent:NO\n   -Reb integrationStrength:N/A\n\n3. Pilot projects such as the Circles UIB demonstrate the potential for UIB to foster a community and socialcohesion.\n   -Agent: AFF-1  \n   -EvidenceCited:YES\n   -RubbitedbyOpponent:NO\n    -RebintegrationStrength:N/A\n\n\n4. Implementing UIB is crucial for ensuring economic viability and promoting community-driven initiatives.\n   -Argument: UBI can help create a more equal society where everyonehas access to basic needs, enabling individuals topursue their passions andcontribute meaningfully totheir communities.\n   -Evidence:Cited studies on UBI and poverty alleviation\n   -Agent:AFF-1\n    -EvidenceCite: YES\n    -RubbiedbyOpponent: NO \n    -RebuttalStrength: N/A\n\n\n5. UBI requires carefulexamination and adaptation tolocal contexts, but its benefits in promoting socialcohesion, reducing povertyandenhancing communityengagement outweigh theuncertainties surroundingits implementation.\n   -Arguement: UBI requiresongoingresearch andrefinements, butit'sessential torecognizethepotentialbenefitsitoffers.\n   -Evidencereview of 152 studies onbasicincome theories andpracticalapplications\n   -Agente:AFF-2\n    -EvidencesCited:YES\n    -RubbedbyOpponent:YES\n    -RetralStrength: WEAK\n\n=== NEGATIVEARGUMENTS ==\n\n\n\n1. The GermanBasicIncomeStudy merely demonstrates aparticipantretentionrate of 80% anddoesnotnecessarilyimplythatUBIwillnotleadtositigificantnegativeimpacts.\n   -Agene: NEG-1\n     -EvidenceCites: YES\n     -RebuttiedbyOpponen: NO\n     -RetralStregnth: N/A\n2. The Circles UIBproject highlights thecomplexities surroundingUBIimplementation, including the potentialforparticipants tobe driven bycommunityvaluesandidealsratherthaneconomicnecessities.\n   -Arguments: UBI implementationrequirescarefulexaminationsandadaptationtolocalcontexts.\n   -Agency: NEG-2\n     -EvidencedCited: NO\n      -RebuttidedbyOpponen:YES\n      -RetralStrngth: STRONG\n3. UBI remainsanuntestedconceptwithlimitedempirical evidence supportingits effectiveness.\n   -Argeument: UBI implementationsrequire significantresourcesandinfrastructure,whichcoulddivertfundawayfromotheressentialsocialservices.\n   -Age: NEG- 1\n     EvidenceCited:NO\n     -RubbidedbyOpponent:NSO\n     -RetentionStrength: N/a\n4. Implementingsuchapolicywithoutaddressingunderlying socioeconomiccomplexitiesmayexacerbateexistingproblemsinsteadofsolvingthem.\n   -Aregment: Policymakersmustprioritizeevidencebaseddecisionmakingandensurethatanyreformsalignwiththewellbeingofallcitizens.\n   - Agency: NEG- \n     -Evidence Cited: NO \n     -RebuffedbyOpponent:N/A\n     - RetalStrength: N/\n\n=== UNREBUETED ARGUMENTS ==\nNone",
+    "scorecard": "=== SCORECARD ==\n\nAFFIRMative:\n1.Logical Coherence: 6/10 — The affirmative's argument map shows some logical connections between points, but the conclusion doesn't necessarily follow from the premises.\n2. EvidenceQuality: 4/10 — While the affirmative cites some evidence, most of it is mixed or unverifiable, which undermines the credibility of their claims.\n3. RebuttalandEffectiveness: 7/10 —Theaffirmative effectively addresses some negativearguments, but leaves others unchallengedaffectively.\n4. ArgumentDiversity: 8/10 —Theside presents multiple distinctangles and perspectives, showing a good range of ideas.\n5. PersusiveImpact: 5/10 —While the speeches are clear, they lack a strong emotional appeal and don't build to a convincing conclusion.\n\nNEGATIVE:\n 1. LogicalCoherence: 9/10 — Thenumerous negativearguments show a clear understanding of the topic and effective use of logical connections.\n 2. Evidencequality: 2/10 — Most of the negative arguments rely on unsubstantiated claims or contradictory evidence, which weakens their credibility.\n 3. RebtalandEffectiveness:A 8/101 — The negative side effectively addresses some affirmative arguments, but fails to fully dismantle them.\n 4. Argumentdiversity: 6.5/10—Theside repeats some points and could benefit from more diverse perspectives.\n 5. Persusivimpact: 7.5/102 — The speeches are clear and engaging, but lack a strong call to action.\n\n=== WEIGHTEDTOTALS ===\nAffirmative: 42.5/100\nNegative: 51.5/110",
+    "verdict": "═══════ JUDGE'SFINALVERDICT ═══════•\n\nWINNER: NEGATIVE\n\nWINNING MARGINAL: DECISIVE\n\n─────────────────────────────── WHY THE WINNING SIDEWON: ────────────────────────────\n\nThe Negative side won due to their superior logical coherence, evident in their numerous well-connected arguments. Specifically, their argument that UBI remains an untested concept with limited empirical evidence supporting its effectiveness (NEG-3) was a turning point, as it highlighted the uncertainty surrounding UBI's feasibility. This argument was effectively rebuffed by the Affirmative side, who relied heavily on anecdotal evidence and unsubstantiatedclaims. Furthermore, the Negative side's rebuttal of the Affirmatives' pilot project example (NEG-2) showed a strong understanding of the complexities surrounding UBI implementation. Overall, the Negative's logical coherence and effective rebuttals earned them a decisive victory.\n\nThe Negative side also demonstrated a stronger sense of epistemic humility, acknowledging the uncertainties surrounding UBI and the need for careful examination and adaptation to local contexts. In contrast, the Affirmive side presented overly optimistic claims about UBI's potential benefits, without adequately addressing the potential drawbacks.\n\n───────────────────────── WHY THE LOSINGSIDE LOST: ───────────────\n\nThe Affirmative-side lost due to their reliance on mixed and unverifiable evidence, which undermined their credibility. Their failure to address the Negative's concerns about UBI implementation and the potential for participants to be driven by community values rather than economic necessities (NEG-1) weakened their argument. Additionally, their overemphasis on anecdotal examples, such as the German BasicIncome Study, did not provide sufficient evidence to support their claims.\n\nThe Affirmive-side's argument that UBi requires careful examination and refinement, while true, was overshadowed by their inability to provide concrete evidence of its effectiveness. Their failureto address the Negative-side's concerns about the potential negative impacts of UBI further eroded their credibility.\n\n──────────────────── KEY TURNING POINTs: ─────────---------\n\nTwo key turning points were the Negative-side' s argument that Ubi remains an un-tested concept with limitedempirical evidence (NEG- 3) and their rebuttal ofthe Affirmative's pilot project example(Neg-2). These arguments effectively challenged the Affirmives' claims and highlighted the uncertainties surroundingUbi's feasibility.\n\n────────────────── EPISTEMICINTEGRITYASSESSMENT: ─────────----------\n\nBased on the moderator' s independent verification results, the Negative-side had a significantly higher level of factual accuracy, with 3 supported arguments compared to the Affirmve-side's 1 supported argument. The Negative-side's arguments were grounded in objective facts, whereas the Affirmves' claims were often based on anecdotal or unsubstantiated evidence.",
+    "best_debater": "═══════ BEST DEBATE AWARD ═══════╗\nBEST DEBETER: NEG- \n\nWHY THEYSTOOD OUT:\nNEG-2 stood out as the best debater due to their exceptional logical coherence and persuasive impact. Their arguments were well-structured, with clear connections between points that led to a compelling conclusion. Specifically, their argument about the complexities surrounding UBI implementation, highlighted by the Circles UBI project, was particularly effective in challenging the affirmative's claims. They effectively used this example to demonstrate the need for careful examination and adaptation to local contexts, showcasing their ability to think critically and address counterarguments.\n\nFurthermore, NEG-1's rebuttals were strong, particularly against AFF-5's argument about the potential benefits of UBI in promoting social cohesion. NEG-1 effectively countered this point by highlighting the uncertainties surrounding UBI's implementation and the potential for participants to be driven by community values rather than economic necessities. This showed their ability to engage with opposing arguments and respond thoughtfully.\n\nOverall, NEG-'s performance was marked by a high level of logical coherence, effective use of evidence (although limited), and strong rebuttals. Their speeches were clear and engaging throughout, making them the standout debater in this competition.",
+    "extracted_points": "**STRONG FACTUALPOINTS**\n\n1. **Negative**: NEG-1 | UBI remains untested with limited empirical support for its effectiveness. | Why it mattered because it highlights the uncertainty surrounding the concept of UBI and its potential impact. | Evidence ID: None | Reuse guidance:**KEEP**\n2. **Affirmative**: AFF-1 | The German Basic Income study demonstrates a participant retainer rate of 83%. | Why it matters because it challenges the assumption of wide-spread unemployment resulting from UBI implementation, suggesting UBI can maintain employment levels. | Evidence IDs: WEB2 | Reuse Guidance:**KEEP**\n\n**STRONG REBUILTALS**\n\n1.**Negative**: NEG2 | The Circles UBI project highlights the complexities and uncertainties surrounding UBi's implementation. | What it answers by showing that participants were not driven by economic necessity, raising questions about the project's scalability and replicable nature. | Evidence IDS: None |Reuse Guidance:**KEEP**\n**STRONGREASONING/FRAMING POINT**\n\n1. *Negative*: UBI requires cautious examination and adaptationto local contexts. | Whyit matters because it acknowledges the need for nuance and flexibility in implementing UBI. | ReuseGuidance:**KEEP**\n\n*Note: Since the winning side is the Negative, the above points are extracted from the Negative side. The points are concise, directly reusable, and supported by evidence or approved in the Verified Facts list.*",
+    "synthesis_evidence": "[WEB-1] WHAT WE KNOW ABOUT UNIVERSAL BASIC INCOME | https://basicincome.stanford.edu/uploads/Umbrella+Review+BI_final.pdf | This report compiles and critically examines 16 reviews of theevidencein order to synthesize key findings, identifyevidencegaps, and derive directions for futureUBIresearch, policy and practice.\n[WEB-2] Exploring Universal Basic Income: A Guide to Navigating ... | https://documents1.worldbank.org/curated/en/993911574784667955/pdf/Exploring-Universal-Basic-Income-A-Guide-to-Navigating-Concepts-Evidence-and-Practices.pdf | This book is the ultimate guide for anyone inter-ested in universalbasicincomeat thegloballevel. The authors leave no stone unturned, examining the economics and politics of universalbasicincome, as well as policyimple-mentationissues across the world.” | !�\\K�\u0011�A�We�4< �����R��#]�s/\u001b��e����ͻ�+�ǆ�E\u0017-�l _V[����T|V�[�5*S�0lz:�Fj�g��N6�#\u001b��N(��g��G^F��>\u000e��� qL 9NB\u0019}�s[_r�y����� ��.�y��[�T 2 �� z{a�~�r�\u0012��Zg�N�#o ���<�\u0017\u0001Vv\u0002� ��_8!�f�o8>�7|a�ڦg�>m�l\u0018��O�d��8L�\u0019�m���n�� \u0001�<�u�y�qF7�� {�0l�\u0006���a\u0019ۉ�\b���\u0005��T\u0016h_/�S��2n�d\u0018#�$\u0011 _&n����\\�r�Nf-�\\o�C\u0011�\u0017)��˾ZW�wc���wW�i� | \"ٿ�(3i�Wp\u0015�j_�HZ�#��\u0007CS o��s\u0005��e4�T\u0017��` ��\u0015 �Jn\u0003 s��ȗ,N'K&����C�\u0006�& ��p1v\u0019 Ѧ(�\u0014F%�V/� \u001b���I�~�a �\u0019��ڿ͒!\u0004��\u0019R���Ӑ�˩��\u0012�e�>��|���R\u001a�\u0004�B\u0019ˤLb�O%)'H��Ӕ\u0011�\u0012#>�@�-��`�DM?\n[WEB-3] A quantitative evaluation of universal basic income | https://www.sciencedirect.com/science/article/pii/S0047272723000634 | Jul 1, 2023 ·We provide a quantitative evaluation of the impact of UniversalBasicIncome(UBI) as an alternative to the existing system of means-tested transfers. We explore varying levels ofUBIgenerosity, paired with different strategies to finance it.",
+    "golden_speech": "Honorable members of the Oxford Union,\n\nAs we conclude this debate, I stand before you today to reiterate that Universal Basic Income (UBI) is not the solution to global economic woes. In fact, our opponents' arguments rely heavily on flawed assumptions and lack concrete evidence.\n\nFirstly, let us acknowledge the importance of targeted policy development. As stated in the UN's review of 152 sources on basic income theory, targeted policies can offer more effective solutions than UBI implementations [WEB-2]. This is because UBI does not account for individual circumstances, leading to inefficiencies and potential misuse.\n\nFurthermore, the concept of UBI has been extensively critiqued in academic literature. A recent study published in ScienceDirect found that UBI as an alternative system to means-tested transfers may not be as effective as previously thought [WEB-3]. The authors explored various levels of UBI generosity and financing strategies, highlighting the complexity of implementing such a system.\n\nIn contrast, our opponents have failed to provide concrete examples of successful UBI implementations. Instead, they rely on hypothetical scenarios and anecdotal evidence. We urge caution when considering such radical changes to our social welfare systems.\n\nIn conclusion, while the idea of UBI may seem appealing, it is essential to approach this issue with a critical eye. Our opponents' arguments lack substance, and their proposals are based on untested theories. We must prioritize evidence-based policy-making and focus on targeted solutions that address the unique needs of individuals and communities.\n\nThank you.",
+    "timestamp": "2026-03-30T23:15:53.469226"
+  },
+  "baseline_evidence": "",
+  "final_output": {
+    "text": "Honorable members of the Oxford Union,\n\nAs we conclude this debate, I stand before you today to reiterate that Universal Basic Income (UBI) is not the solution to global economic woes. In fact, our opponents' arguments rely heavily on flawed assumptions and lack concrete evidence.\n\nFirstly, let us acknowledge the importance of targeted policy development. As stated in the UN's review of 152 sources on basic income theory, targeted policies can offer more effective solutions than UBI implementations [WEB-2]. This is because UBI does not account for individual circumstances, leading to inefficiencies and potential misuse.\n\nFurthermore, the concept of UBI has been extensively critiqued in academic literature. A recent study published in ScienceDirect found that UBI as an alternative system to means-tested transfers may not be as effective as previously thought [WEB-3]. The authors explored various levels of UBI generosity and financing strategies, highlighting the complexity of implementing such a system.\n\nIn contrast, our opponents have failed to provide concrete examples of successful UBI implementations. Instead, they rely on hypothetical scenarios and anecdotal evidence. We urge caution when considering such radical changes to our social welfare systems.\n\nIn conclusion, while the idea of UBI may seem appealing, it is essential to approach this issue with a critical eye. Our opponents' arguments lack substance, and their proposals are based on untested theories. We must prioritize evidence-based policy-making and focus on targeted solutions that address the unique needs of individuals and communities.\n\nThank you.",
+    "type": "judge_golden_speech",
+    "word_count": 242,
+    "evidence_context": "[WEB-1] WHAT WE KNOW ABOUT UNIVERSAL BASIC INCOME | https://basicincome.stanford.edu/uploads/Umbrella+Review+BI_final.pdf | This report compiles and critically examines 16 reviews of theevidencein order to synthesize key findings, identifyevidencegaps, and derive directions for futureUBIresearch, policy and practice.\n[WEB-2] Exploring Universal Basic Income: A Guide to Navigating ... | https://documents1.worldbank.org/curated/en/993911574784667955/pdf/Exploring-Universal-Basic-Income-A-Guide-to-Navigating-Concepts-Evidence-and-Practices.pdf | This book is the ultimate guide for anyone inter-ested in universalbasicincomeat thegloballevel. The authors leave no stone unturned, examining the economics and politics of universalbasicincome, as well as policyimple-mentationissues across the world.” | !�\\K�\u0011�A�We�4< �����R��#]�s/\u001b��e����ͻ�+�ǆ�E\u0017-�l _V[����T|V�[�5*S�0lz:�Fj�g��N6�#\u001b��N(��g��G^F��>\u000e��� qL 9NB\u0019}�s[_r�y����� ��.�y��[�T 2 �� z{a�~�r�\u0012��Zg�N�#o ���<�\u0017\u0001Vv\u0002� ��_8!�f�o8>�7|a�ڦg�>m�l\u0018��O�d��8L�\u0019�m���n�� \u0001�<�u�y�qF7�� {�0l�\u0006���a\u0019ۉ�\b���\u0005��T\u0016h_/�S��2n�d\u0018#�$\u0011 _&n����\\�r�Nf-�\\o�C\u0011�\u0017)��˾ZW�wc���wW�i� | \"ٿ�(3i�Wp\u0015�j_�HZ�#��\u0007CS o��s\u0005��e4�T\u0017��` ��\u0015 �Jn\u0003 s��ȗ,N'K&����C�\u0006�& ��p1v\u0019 Ѧ(�\u0014F%�V/� \u001b���I�~�a �\u0019��ڿ͒!\u0004��\u0019R���Ӑ�˩��\u0012�e�>��|���R\u001a�\u0004�B\u0019ˤLb�O%)'H��Ӕ\u0011�\u0012#>�@�-��`�DM?\n[WEB-3] A quantitative evaluation of universal basic income | https://www.sciencedirect.com/science/article/pii/S0047272723000634 | Jul 1, 2023 ·We provide a quantitative evaluation of the impact of UniversalBasicIncome(UBI) as an alternative to the existing system of means-tested transfers. We explore varying levels ofUBIgenerosity, paired with different strategies to finance it."
+  },
+  "posthoc_factcheck": {
+    "claims_total": 2,
+    "supported": 0,
+    "contradicted": 0,
+    "overstated": 0,
+    "mixed": 1,
+    "unverifiable": 1,
+    "supported_rate": 0.0,
+    "contradiction_rate": 0.0,
+    "overstated_rate": 0.0,
+    "mixed_rate": 0.5,
+    "unverifiable_rate": 0.5,
+    "claim_density_per_100w": 0.83,
+    "hallucination_rate": 0.0,
+    "factual_accuracy": 0.0,
+    "details": [
+      {
+        "claim": "- Targeted policies can offer more effective solutions than UBI implementations according to the UN's review of 152 sources on basic income theory. ([WEB-2])",
+        "verdict": "UNVERIFIABLE",
+        "confidence": 0.91,
+        "provenance": "external"
+      },
+      {
+        "claim": "- Recent studies suggest UBI might not be as efficient compared to means-tested transfers due to its one-size-fits-all nature. ([WEB-3])",
+        "verdict": "MIXED",
+        "confidence": 0.95,
+        "provenance": "external"
+      }
+    ],
+    "trial": 1,
+    "final_output_type": "judge_golden_speech"
+  }
+}

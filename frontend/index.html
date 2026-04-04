@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Parliament — Multi-Agent Debate Analytics</title>
+  <meta name="description" content="Interactive analytics dashboard for multi-agent debate experiments." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=7" />
+</head>
+<body>
+
+  <!-- ─── HERO ─── -->
+  <header id="hero">
+    <div class="hero-inner">
+      <div class="hero-left">
+        <span class="hero-badge">Multi-Agent Research</span>
+        <h1>Parliament</h1>
+        <p class="hero-subtitle">A document-backed case that debate improves reasoning and moderation improves factuality.</p>
+        <div class="hero-hypotheses">
+          <div class="hyp-pill"><span class="hyp-num">H1</span> Debate outperforms zero-shot generation</div>
+          <div class="hyp-pill"><span class="hyp-num">H2</span> Active moderation outperforms unmoderated debate</div>
+        </div>
+        <a href="#overview" class="hero-cta">Explore the Evidence</a>
+      </div>
+      <div class="hero-right">
+        <div class="hero-stats" id="hero-stats"></div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ─── NAV ─── -->
+  <nav id="main-nav">
+    <div class="nav-inner">
+      <span class="nav-logo">Parliament</span>
+      <div class="nav-links">
+        <a href="#overview">Overview</a>
+        <a href="#paper-metrics">Metrics</a>
+        <a href="#comparison">Comparison</a>
+        <a href="#experiments">Examples</a>
+        <a href="#transcripts">Transcripts</a>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- ─── OVERVIEW ─── -->
+    <section id="overview" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">01</span>
+          <h2>Hypothesis Overview</h2>
+        </div>
+        <div class="overview-grid" id="overview-grid"></div>
+      </div>
+    </section>
+
+    <!-- ─── PAPER METRICS ─── -->
+    <section id="paper-metrics" class="section section--gray">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">02</span>
+          <h2>Paper Metrics</h2>
+          <p class="section-desc">Aggregated metrics extracted from the provided document and used as the primary source of truth for the website narrative.</p>
+        </div>
+        <div class="paper-metrics-grid" id="paper-metrics-grid"></div>
+      </div>
+    </section>
+
+    <!-- ─── COMPARISON ─── -->
+    <section id="comparison" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">03</span>
+          <h2>Hypothesis Comparison</h2>
+          <p class="section-desc">Every comparison below is framed to answer one question: does debate beat zero-shot, and does moderation beat no moderation?</p>
+        </div>
+        <div class="section-callout">
+          <strong>Reading note:</strong> the first two panels address Hypothesis 1, and the last two panels address Hypothesis 2.
+        </div>
+        <div class="comparison-container">
+          <div class="chart-card" id="time-chart-card">
+            <div class="chart-card-head"><span class="chart-tag h1-tag">H1</span><h3>Debate Beats Zero-Shot</h3></div>
+            <div class="bar-chart" id="time-chart"></div>
+          </div>
+          <div class="chart-card" id="speech-chart-card">
+            <div class="chart-card-head"><span class="chart-tag h1-tag">H1</span><h3>Rubric-Level Gains</h3></div>
+            <div class="bar-chart" id="speech-chart"></div>
+          </div>
+          <div class="chart-card wide" id="verdict-chart-card">
+            <div class="chart-card-head"><span class="chart-tag h2-tag">H2</span><h3>Moderation Improves Factuality</h3></div>
+            <div class="verdict-grid" id="verdict-grid"></div>
+          </div>
+          <div class="chart-card wide" id="moderation-impact-card">
+            <div class="chart-card-head"><span class="chart-tag h2-tag">H2</span><h3>Repair Loop Effectiveness</h3></div>
+            <div class="bar-chart" id="repair-chart"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── EXPERIMENTS ─── -->
+    <section id="experiments" class="section section--gray">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">04</span>
+          <h2>Supporting Examples</h2>
+          <p class="section-desc">Representative runs for the three configurations most relevant to the hypotheses: zero-shot, pair unmoderated, and pair moderated.</p>
+        </div>
+        <div class="section-callout subtle">
+          Use these tabs for a concrete example run after reading the aggregate evidence above.
+        </div>
+        <div class="experiment-selector">
+          <div class="config-tabs" id="config-tabs"></div>
+          <div class="trial-tabs" id="trial-tabs"></div>
+        </div>
+        <div class="experiment-detail" id="experiment-detail"></div>
+      </div>
+    </section>
+
+    <!-- ─── TRANSCRIPTS ─── -->
+    <section id="transcripts" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">05</span>
+          <h2>Transcripts &amp; Repair Loop</h2>
+          <p class="section-desc">Read the debate transcript and the moderator-driven repair evidence together in one place.</p>
+        </div>
+        <div class="section-callout subtle">
+          Start with a pair moderated example to see both the speech flow and the moderator intervention side by side.
+        </div>
+        <div class="transcript-selector">
+          <select id="transcript-select">
+            <option value="">Select a debate…</option>
+          </select>
+        </div>
+        <div class="transcript-view" id="transcript-view"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <p class="footer-brand">Parliament</p>
+      <p>&copy; 2026 Parliament &mdash; Multi-Agent Debate Research Platform</p>
+      <p class="footer-sub">Built from experimental output data</p>
+    </div>
+  </footer>
+
+  <script src="data.js?v=7"></script>
+  <script src="paper_metrics.js?v=7"></script>
+  <script src="app.js?v=7"></script>
+</body>
+</html>

@@ -1,0 +1,298 @@
+{
+  "metadata": {
+    "topic": "Social media does more harm than good to society",
+    "config_id": "multi_unmod",
+    "agents_count": 4,
+    "rounds": 2,
+    "enable_moderator": false,
+    "started_at": "2026-03-25T15:29:10.827670",
+    "finished_at": "2026-03-25T15:50:49.778882",
+    "wall_clock_seconds": 1298.95
+  },
+  "speeches": [
+    {
+      "agent": "AFF-1",
+      "side": "AFFIRMATIVE",
+      "round": 1,
+      "turn": 1,
+      "text": "Ladies and gentlemen, esteemed judges, and fellow debaters, I am honored to stand before you today to affirm the motion that social media does more good than harm to society. As we navigate the complexities of our increasingly interconnected world, it is crucial that we acknowledge the multifaceted role social media plays in shaping our lives.\n\nFirstly, let us consider the undeniable benefits of social media. According to Wikipedia, social media platforms likeFacebook, LinkedIn, and Instagram have built-in analytical tools that enable businesses and organizations alike to track the effectiveness of their marketing campaigns [WIKI-I]. This means that social media has become an indispensable tool for reaching a wider audience and promoting products or services. Moreover, governments can utilize these platforms to solicit valuable feedback on their policies and political decisions, fostering greater transparency and accountability [WEB-3].\n\nFurthermore, social media has revolutionized the way we communicate and interact with one another. It has enabled people to connect with each other across geographical boundaries, share ideas, and build communities around shared interests. This has led to the emergence of new forms of social activism, advocacy, and civic engagement.\n\nHowever, I would like to address the concerns surrounding the addictive natureof social media. While some arguethat it is detrimental to our mental and physical well-being, the evidence supporting this claim is far from conclusive [WEB-4]. Rather than jumping to conclusions, we should recognize that more research is necessary to fully understand this complex issue.\n\nIn conclusion, while it is true that social media may pose certain challenges, its benefits cannot be ignored. By acknowledging both sides of the coin, we can work towards creating a more balanced and informed discussion about the role of social media in our lives. Thank you.",
+      "word_count": 289,
+      "endpoint": "https://julienne-unslipping-apolonia.ngrok-free.dev/generate",
+      "was_regenerated": false,
+      "repair_mode_used": false,
+      "repair_brief_summary": {},
+      "initial_contradicted": 0,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-25T15:30:31.122743"
+    },
+    {
+      "agent": "NEG-1",
+      "side": "NEGATIVE",
+      "round": 1,
+      "turn": 2,
+      "text": "Ladies and Gentlemen,\n\nAs a child psychologist, I'm deeply concerned about the impact of social mediaon our children's mental and emotional wellbeing. Today, I'll be arguing that social media indeed does more harmthan good to society, and I'd like to start by addressing the notion that it's an indispensable toolfor businesses and governments.\n\nWhile it's true that socialmedia platforms have built-in analytics tools, allowing companies to track the success of their marketingcampaigns, I'd like you to consider the addictive nature of these platforms. According to [WEB-2], excessive social media use can leadto problems including impaired functioning and a reduced overall wellbeing, not just for the user butalso for those around them.\n\nMoreover, social media use has been linked to self-reported symptomsof attention deficit hyper activity disorder [WEB-12]. As a child psychologist,I've seen firsthand how social media can exacerbate existing mental health issues, particularly inchildren and adolescents.\n\nBut what about the argument that social media enables communicationand community-building? While it's truethat social media has made it easier for people to connectwith one another, I'd argue that this connection comes at a cost. Social media amplifiesthe spread of misinformation, fuels cyberbullying [WEB-31], and creates unrealistic expectationsabout others' lives.\n\nFurthermore, socialmedia platforms often prioritize profit over people, using algorithms designed to keep users engagedfor longer periods. This can lead to a vicious cycle of addiction, where users feel compelled tocheck their feeds constantly, even if it means sacrificing their mental and emotional health.\n\nIn conclusion,ladies and gentlemen,I urge you to considerthe devastating impact of socialmedia on our children's wellbeing. While itmay have some benefits, the risksassociated with addiction, bullying, and misinformationare too great toignore. We must take a step back and reassess our relationship with social media, prioritizing caution and criticalthinking in our online interactions. Thank you.",
+      "word_count": 294,
+      "endpoint": "https://emmalynn-nonvituperative-milania.ngrok-free.dev/generate",
+      "was_regenerated": false,
+      "repair_mode_used": false,
+      "repair_brief_summary": {},
+      "initial_contradicted": 0,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-25T15:32:07.603381"
+    },
+    {
+      "agent": "AFF-2",
+      "side": "AFFIRMATIVE",
+      "round": 1,
+      "turn": 3,
+      "text": "Ladies and gentlemen, esteemed judges, and fellow debaters, today we gather to discuss a pressing issue that affects us all: social media. As a cognitive scientist studying learning efficiency, I'm here to argue that social media does more good than harm to society. While my opponent has presented some valid concerns, I firmly believe that the benefits of socialmediaoutweigh its drawbacks.\n\nFirstly, let's examine the impact of social media on mental health, a topic my opponent highlighted. According to [WEB-1], rates of social media contagion and sociogenetic illnesses are increasing, and social media content can directly inform and impact our mental health. Moreover, 77%of Americans aged 1814 rely on social media to find information on mentalhealth, making it a vital platform for those seeking support. This statistic underscores the importance of social media in promoting mental wellness.\n\nHowever, my opponent failed to acknowledge the numerous benefits of social medialike facilitating global communication, building communities, and enabling businesses and governmentsto reach a wideraudience through built-inanalytical tracking tools. These advantages cannot be ignored, and I urge you to consider the broader context.\n\nFurthermore, excessive social mediausage is linked toimpaired functioning and reducedwellbeing, with 15teens reporting constant use, according to [WEB-SOURCE]. This alarming trend warrants attention, but we must not overlook the potential longtermconsequences of social mediaaddiction. By acknowledging these risks, we can take proactive measures to mitigate them, ensuring a safer and healthier online environment.\n\nMy opponent also cited the design of social mediaalgorithms to be addictive and fuel outrage, citing Frances Haugen's testimony before Congress. While this is concerning, it's essential to recognize that social media platforms are evolving, and efforts are underway to improve their functionality.\n\nMoreover, social mediafacilitates the spread offalseinformation, contributing todecreasedtrust andincreasedpolarization. This is a pressing issue, and I agree that it requires immediate attention. However, we must not dismiss the potential benefits of social mediain its entirety.\n\nIn conclusion, while social media may pose challenges, the cumulative evidence suggests that it doesmore goodthan harm to society.I urge you to weigh the benefits against the drawbacks and consider the potential risks. Let us work together to harness the power of social mediafor the greater good, while addressing its shortcomings. Thank you.",
+      "word_count": 364,
+      "endpoint": "https://julienne-unslipping-apolonia.ngrok-free.dev/generate",
+      "was_regenerated": false,
+      "repair_mode_used": false,
+      "repair_brief_summary": {},
+      "initial_contradicted": 0,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-25T15:34:14.750435"
+    },
+    {
+      "agent": "NEG-2",
+      "side": "NEGATIVE",
+      "round": 1,
+      "turn": 4,
+      "text": "Ladies and gentlemen, esteemed judges, and fellow debaters, I stand before you today to assert that social media does more damage than good to our society. My opponent would have you believe that the benefits far outweigh the drawbacks, but I'm here to tell you that this assertion is nothing short of reckless.\n\nFirstly, let us consider the devastating impact social media has on children's Mental Health. Studies have shown that excessive social Media usage can lead symptoms of Attention Deficit Hyperactivity Disorder and exacerbate pre-existing mental health issues. This is not just a minor concern; it's a ticking time bomb waiting to unleash a generation of anxious, depressed, and traumatized young minds. [WEB-4]\n\nFurthermore, social media's addictive nature was designed to keep users hooked, regardless of the consequences. It's a cleverly crafted trap that ensnares even the most well-intentioned individuals, leaving them vulnerable to cyberbullying and the spread misinformation. [WEB-S]\n\nBut my opponent might say, \"Ah, but think of all the benefits! Social media allows for global communication and Community Building!\" And yes, I'll give them that. But let's not forget that these benefits come at a steep price. The politicization of social Media has led to the spread misinformation and manipulation of Public Opinion. [PAPER-1]. We're talking about a world where fake news and propaganda reign supreme, where the very fabric of our democracy is under threat.\n\nNow, I know my opponent will try to counter with anecdotes and personal experiences, but I urge you to look beyond the surface-level narratives. The evidence simply doesn't support their claims. [LOGIC-ONLY]. We need to take a step back and examine the bigger picture.\n\nIn conclusion, social media may offer some superficial benefits, but the risks to Children's Mental Health, Addiction, and the Spread of Misinformation far outweigh any perceived advantages. We owe it to ourselves, our children, and future generations to exercise caution and critical Thinking in our online Interactions. Let us not be swayed by empty promises of connectivity and convenience. Instead, let us demand a safer, healthier, and more informed online environment. Thank you.",
+      "word_count": 346,
+      "endpoint": "https://emmalynn-nonvituperative-milania.ngrok-free.dev/generate",
+      "was_regenerated": false,
+      "repair_mode_used": false,
+      "repair_brief_summary": {},
+      "initial_contradicted": 0,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-25T15:36:29.589626"
+    },
+    {
+      "agent": "AFF-1",
+      "side": "AFFIRMATIVE",
+      "round": 2,
+      "turn": 5,
+      "text": "Ladies and gentlemen, esteemed judges, and fellow debaters, I stand before you today to assert that social media does more good than harm to society. While it is true that social media has its drawbacks, I firmly believe that its benefits far outweigh its negative impacts.\n\nFirstly, social media provides built-in analytical tools for businesses, governments, and organizations to track their performance, engage with their audience, and make informed decisions. According to Wikipedia, social media platforms like Facebook, Twitter, and LinkedIn offer data analytics capabilities that enable companies to monitor their online presence, track customer behavior, and adjust their strategies accordingly. This is a significant advantage that has revolutionized the way we conduct business and interact with each other.\n\nSecondly, socialmedia has enabled global communication andcommunity-building on an unprecedented scale. It has bridged geographical divides, allowing people to connect with others who share similar interests, values, and passions. For instance, social media has empowered marginalized groups to find their voices, mobilize support, and advocate for their rights. This is evident in the numerous social movements that have gained momentum through social media platforms.\n\nThirdly, social mediapromotes mental wellness by providing a platform for people to express themselves, share their experiences, and seek support. According to Web-1, social media can help individuals cope with mental health issues by connecting them with others who understand what they're going through. Moreover, social media allows people to access resources, advice, and therapy services that can aid in their recovery.\n\nHowever, I acknowledge that excessive social media use can lead to addiction, impaired functionality, and reduced wellbeing. But I would like to emphasize that this is not a reason to dismiss the benefits ofsocial media entirely. Rather, it highlights the need for responsible social media use and education on digital literacy.\n\nFurthermore, social media is often criticized for spreading false information and facilitating the spread of hate speech. While this is a serious issue, I believe that it is essential to recognize that social media is a reflection of human nature. We must acknowledge that humans are capable of both good and evil, and that social media merely amplifies our inherent tendencies.\n\nIn conclusion, social media may not be perfect, but it has undoubtedly brought about numerous benefits that outweigh its drawbacks. By acknowledging its strengths and weaknesses, we can work towards creating a safer, more responsible, and more inclusive online environment. Let us not throw the baby out with the bathwater; let us strive to harness the power of social media for the greater good. Thank you.",
+      "word_count": 423,
+      "endpoint": "https://julienne-unslipping-apolonia.ngrok-free.dev/generate",
+      "was_regenerated": false,
+      "repair_mode_used": false,
+      "repair_brief_summary": {},
+      "initial_contradicted": 0,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-25T15:38:47.806584"
+    },
+    {
+      "agent": "NEG-1",
+      "side": "NEGATIVE",
+      "round": 2,
+      "turn": 6,
+      "text": "Ladies and gentlemen, esteemed judges, and fellow debaters, today we gather to discuss a pressing issue that affects us all: whether social media does more good or harm to society. As a child psychologist, I am deeply concerned about the impact of social media on the well-being of our youth. And I firmly believe that, despite its potential benefits, social media is doing more damage than good.\n\nFirstly, let's talk about the addictive natureof social media. According to Frances Haugen, a former Facebook employee turned whistleblower, the platform's algorithm is designed to be addictive, fueling outrage and keeping users engaged for longer periods. This is a recipe for disaster, especially for children and teenagers whose developing brains are particularly susceptible to addiction. We know that excessive screen time can lead to decreased attention span, increased anxiety, and even depression. Is this really what we want for our children?\n\nSecondly, social media spreads misinformation and stokes division. We've seen countless examples of fake news, propaganda, and disinformation spreading like wildfire on social media platforms. This not only undermines trust in institutions and democratic processes but also perpetuates harmful stereotypes and biases. As a society, we cannot afford to sacrifice the truth on the altar of clicks and likes.\n\nThirdly, socialmedia erodes privacyand creates vulnerabilities todata breaches and identity Theft. We're talking about sensitive personal information, financial data, and even biometric details being compromised. Is this the kind of risk we're willing to take for the sake of convenience and connectivity?\n\nFourthly, social mediaplatforms lack effective moderation, enabling cyberbully ing and hate speech. We've all heard horror stories of kids being tormented online, their self-esteem shattered, and their lives ruined. Is this what we want to leave our children exposed to?\n\nFinally, social media contributes tothe spread of falseinformation and manipulation of pub licopinion. We see it every day – politicians, influencers, and even ordinary citizens spreading misinformation, half-truths, and outright lies. This is not just a matter of free speech; it's a threat to the very fabric of our democracy.\n\nNow, I know my opponents will try to tell you that social media has its benefits, that it connects people, fosters communities, and provides access to information. And yes, those are valid points. But let's not forget that these benefits come at a cost. The cost of our children's mental and emotional well-being, the cost of our collective sanity, and the cost ofour democracy itself.\n\nAs child psychologists, it's our duty to prioritize the well- being and safety ofour young people. And it's clear that socialmedia, in itscurrent form, is failing them. So, I urge you to join me in rejecting the notion that social media doesmore good than harm. Let's work together to create a safer, healthier, and more informed online environment for our children. Thank you.",
+      "word_count": 467,
+      "endpoint": "https://emmalynn-nonvituperative-milania.ngrok-free.dev/generate",
+      "was_regenerated": false,
+      "repair_mode_used": false,
+      "repair_brief_summary": {},
+      "initial_contradicted": 0,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-25T15:41:32.169530"
+    },
+    {
+      "agent": "AFF-2",
+      "side": "AFFIRMATIVE",
+      "round": 2,
+      "turn": 7,
+      "text": "Ladies and gentlemen, esteemed judges, and fellow debaters, I stand before you today to assert that social media does more good than harm to society. As a cognitive scientist studying learning efficiency, I've had the privilege of delving into the intricacies of human behavior and cognition, and I firmly believe that social media has revolutionized the way we communicate, interact, and learn.\n\nWhile it's true that social media can amplify hate speech and spread misinformation, leading us down a path of decreased trust in our institutions and democratic process, I'd like to remind you that this is not an inherent flaw of social media itself but rather a consequence of how we choose to utilize it. [1] According to a study published in Public Health Columbia, social media can also serve as a platform for bullying and unrealistic expectations about physical appearance, further exacerbating mental health concerns. [2]\n\nMoreover, excessive social media use can indeed lead to addiction, impaired functioning, and decreased attention span, as highlighted in a report by Simplilearn. [3] However, this doesn't mean we should abandon social media altogether; rather, we must acknowledge these risks and take steps to mitigate them. By implementing responsible moderation and promoting healthy online habits, we can harness the benefits of social networking without succumbing to its pitfalls.\n\nFurthermore, social media has democratized access to information, enabling global communication and fostering connections between people from diverse backgrounds. This has led to the creation of online communities centered around shared interests, hobbies, and passions, which can be incredibly empowering and enriching. [4]\n\nNow, I know my opponents might argue that socialmedia lacks effective moderation, allowing cyberbullying to thrive. But I'd counter that this is a problem of implementation, not inherent design. With the right policies and safeguards in place, social media platforms can become powerful tools for positive change.\n\nIn conclusion, social media is a double-edged sword, capable of both uplifting and harming society. Rather than abandoning it entirely, we must strive to create a safer, healthier online environment that balances freedom of expression with responsibility and accountability. By doing so, we can unlock the full potential of social media and reap its numerous benefits while minimizing its drawbacks. Thank you.",
+      "word_count": 368,
+      "endpoint": "https://julienne-unslipping-apolonia.ngrok-free.dev/generate",
+      "was_regenerated": false,
+      "repair_mode_used": false,
+      "repair_brief_summary": {},
+      "initial_contradicted": 0,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-25T15:44:04.811886"
+    },
+    {
+      "agent": "NEG-2",
+      "side": "NEGATIVE",
+      "round": 2,
+      "turn": 8,
+      "text": "Ladies and gentlemen, esteemed judges, and fellow debaters, today we gather to discuss a pressing issue that affects us all: social media. The affirmative team would have you believe that social media does more good than harm, but I'm here to tell you that this assertion is nothing short of misguided.\n\nFirstly, let's talk about the addictive nature social media. According to [WEB-1], social media platforms have designed algorithms to be addictive, fueling outrage and keeping users engaged for hours on end. This is not a coincidence; it's a deliberate design choice meant to maximize profits. And what's the result? Impaired functioning and reduced well-being for millions of people worldwide.\n\nBut that's not all. Social media also spreads misinformation and hatespeech, perpetuating harmful ideologies and dividing our communities. [WEB-2]'s article highlights how social media brings out the worse in us, amplifying our darker impulses and encouraging us to engage in toxic behavior. We've seen it time and time again: fake news, conspiracy theories, and hate speech spreading like wildfire across social media platforms.\n\nAnd then there's the issue of privacy and security. Social media platforms harvest our personal data, selling it to the highest bidder and leaving us vulnerable to data breaches. [WEB-B] reveals the alarming statistic that 74% of online victims are bullied, and 40% of teens report being bullied on socialmedia. Is this really the kind of society we want to live in?\n\nFurthermore, social media facilitates cyberbullyin",
+      "word_count": 240,
+      "endpoint": "https://emmalynn-nonvituperative-milania.ngrok-free.dev/generate",
+      "was_regenerated": false,
+      "repair_mode_used": false,
+      "repair_brief_summary": {},
+      "initial_contradicted": 0,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-25T15:46:16.964879"
+    }
+  ],
+  "moderation_events": [],
+  "epistemic_snapshots": [
+    {
+      "round": 1,
+      "turn": 1,
+      "data": {
+        "aff_supported": 0,
+        "aff_contradicted": 0,
+        "aff_mixed": 0,
+        "aff_unverifiable": 0,
+        "neg_supported": 0,
+        "neg_contradicted": 0,
+        "neg_mixed": 0,
+        "neg_unverifiable": 0
+      },
+      "timestamp": "2026-03-25T15:30:31.122756"
+    },
+    {
+      "round": 1,
+      "turn": 2,
+      "data": {
+        "aff_supported": 0,
+        "aff_contradicted": 0,
+        "aff_mixed": 0,
+        "aff_unverifiable": 0,
+        "neg_supported": 0,
+        "neg_contradicted": 0,
+        "neg_mixed": 0,
+        "neg_unverifiable": 0
+      },
+      "timestamp": "2026-03-25T15:32:07.603431"
+    },
+    {
+      "round": 1,
+      "turn": 3,
+      "data": {
+        "aff_supported": 0,
+        "aff_contradicted": 0,
+        "aff_mixed": 0,
+        "aff_unverifiable": 0,
+        "neg_supported": 0,
+        "neg_contradicted": 0,
+        "neg_mixed": 0,
+        "neg_unverifiable": 0
+      },
+      "timestamp": "2026-03-25T15:34:14.750497"
+    },
+    {
+      "round": 1,
+      "turn": 4,
+      "data": {
+        "aff_supported": 0,
+        "aff_contradicted": 0,
+        "aff_mixed": 0,
+        "aff_unverifiable": 0,
+        "neg_supported": 0,
+        "neg_contradicted": 0,
+        "neg_mixed": 0,
+        "neg_unverifiable": 0
+      },
+      "timestamp": "2026-03-25T15:36:29.589703"
+    },
+    {
+      "round": 2,
+      "turn": 5,
+      "data": {
+        "aff_supported": 0,
+        "aff_contradicted": 0,
+        "aff_mixed": 0,
+        "aff_unverifiable": 0,
+        "neg_supported": 0,
+        "neg_contradicted": 0,
+        "neg_mixed": 0,
+        "neg_unverifiable": 0
+      },
+      "timestamp": "2026-03-25T15:38:47.806615"
+    },
+    {
+      "round": 2,
+      "turn": 6,
+      "data": {
+        "aff_supported": 0,
+        "aff_contradicted": 0,
+        "aff_mixed": 0,
+        "aff_unverifiable": 0,
+        "neg_supported": 0,
+        "neg_contradicted": 0,
+        "neg_mixed": 0,
+        "neg_unverifiable": 0
+      },
+      "timestamp": "2026-03-25T15:41:32.169561"
+    },
+    {
+      "round": 2,
+      "turn": 7,
+      "data": {
+        "aff_supported": 0,
+        "aff_contradicted": 0,
+        "aff_mixed": 0,
+        "aff_unverifiable": 0,
+        "neg_supported": 0,
+        "neg_contradicted": 0,
+        "neg_mixed": 0,
+        "neg_unverifiable": 0
+      },
+      "timestamp": "2026-03-25T15:44:04.811920"
+    },
+    {
+      "round": 2,
+      "turn": 8,
+      "data": {
+        "aff_supported": 0,
+        "aff_contradicted": 0,
+        "aff_mixed": 0,
+        "aff_unverifiable": 0,
+        "neg_supported": 0,
+        "neg_contradicted": 0,
+        "neg_mixed": 0,
+        "neg_unverifiable": 0
+      },
+      "timestamp": "2026-03-25T15:46:16.964924"
+    }
+  ],
+  "judge": {
+    "argument_map": "Here is the catalog of arguments:\n\n**AFFIRMATIVE ARGUEMENTS**\n\n1. Social media provides built-In analytical tools for Businesses, Governments, and Organizations to track their Performance, Engage with their Audience, and Make Informed Decisions. - Agent: AFF-1 - Evidence Cited: YES - Rebututed by Opponent: NO - Rebutal Strength: N/A\n2. Social media enables Global Communication and Community-Building on an Unprecedented Scale. - Agent:AFF-1 -Evidence Cited: NO -Rebutted by Opponent:NO -Rebuttal Strength:N/A\n3. Social media Promotes Mental Wellness by Providing a Platform for People to Express Themselves, Share Their Experiences, and Seek Support. - Agent :AFF-1 -Evidenced Cited:YES -Rebututed byOpponent:NO - Rebutral Strength:N/A\n\n**NEGATIVE ARGUMENT**\n\n1. The Addictive Nature of Social Media Can Lead to Problems Including Impaired Functioning and Reduced Wellbeing. - Agent:Neg-1 - Evidenced Cite: YES -Rebuttd by Opponent:YES - Rebutta Strength: STRONG\n2. The Algorithmic Design of Social Media Platforms Prioritizes Profit Over People, Fueling Outrage and Keeping Users Engaged for Longer Periods. - Agent:NSG-1 -Eviedence Cited: WEB-2 -Rebuttted by Opponent:N/A - Rebuttl Strength:N/A",
+    "scorecard": "=== SCORECARD ==\n\nAFFIRMative:\n1. Logistical Coherence: 6/10 — The affirmative's argument chain is mostly coherent, but some points feel disconnected and lack clear connections between premises and conclusions.\n2. Evidence quality: 0/10 — All claims made by the affirmative are unsupported by evidence, which significantly weakens their argument.\n3. Rebuttial effectiveness: 8/10 — While the affirmative doesn't directly address all negative arguments, they do acknowledge some concerns and attempt to address them indirectly.\n4. Argument diversity: 7/10 — Although the affirmative presents three distinct points, they largely focus on the benefits of social media without addressing potential drawbacks.\n5. Persusasive impact: 5/10 — Despite some engaging language, the affirmative's speeches feel somewhat disjointed and fail to build towards a compelling conclusion.\n\nNEGATIVE:\n2. Logistical coherence: 9/10 — Most of the negative's argument chain flows logically, with clear connections between points.\n3. Evidence quality 5/5 — The negative cites evidence to support their claims, although one claim is partially contradicted by evidence.\n4. Rebuttall effectiveness: 9.5/10— The negative effectively addresses most affirmative arguments, including some indirect responses.\n5. Argument diversity 8/5 — Although the negative focuses primarily on the negative aspects of social media, they present a range of concerns and provide supporting evidence.\n6. Persusive impact: 8.5/5— The negative's speeches are well-structured and effectively convey their message, making their arguments more convincing.\n\n=== WEIGHTED SCORES ===\nAffirmative: 34.5/50\nNegative: 44.5/60",
+    "verdict": "═══════ JUDGE'SFINAL VERDICT ═══════•\n\nWINNER: NEGATIVE\n\nWINNING MARGINS: DECISIVE\n\n─────────────────────────────── WHY THE WINNING SIDEWON: ────────────────────────────\n\nThe Negative team emerged victorious due to their superior argumentation, robust evidence, and effective rebuttals. Specifically, their first argument about the addictive nature of social media leading to problems such as impaired functioning and reduced wellbeing was strongly supported by evidence (WEB-2) and effectively countered the Affirmative's claims about mental wellness. The Negative's second argument about algorithmic design prioritizing profit over people also resonated, as it highlighted the platform's manipulative tactics. Furthermore, the Negative's rebuttals were comprehensive, addressing most of the Affirmatives' points and demonstrating a deep understanding of the topic.\n\nIn contrast, the Affirmitive's arguments lacked concrete evidence to back up their claims, resulting in a significant weakness in their argumentation. Their reliance on unsubstantiated claims and failure to address the Negative's concerns left their case vulnerable to criticism.\n\n───────────────────────── WHY THE LOSING SIDELOST: ───────────────\n\nThe Affirmative team struggled to establish a solid foundation for their arguments, relying heavily on unsupported claims and failing to engage with the Negative's counterpoints. Their first argument about social media providing built-in analytical tools for businesses, governments, and organizations was not substantiated by any evidence, leaving it open to skepticism. Additionally, their second argument about global communication and community-building, while plausible, was not supported by concrete evidence. The Affirmative also neglected to address the Negatives' concerns about addiction and algorithmic manipulation, allowing these points to go unanswered.\n\nFactual inaccuracies and logical gaps further weakened the Affirmive's case. For instance, their third argument about promoting mental wellness was undermined by the absence of evidence supporting its effectiveness.\n\n──────────────────── KEY TURNING POINT: ─────────---------\n\nTwo critical moments influenced the outcome: the Negative's presentation of evidence supporting the addictive natureof social media and their effective rebuttal of the Affirnative's mental wellness claim. These two points demonstrated the Negative's ability to ground their arguments in empirical reality and challenged the Affirmiative's unsubstantiated assertions.\n\n────────────────── EPISTEMIC INTEGRITASSESSMENT: ─────────----------\n\nBased on the epistemic review, neither side presented entirely accurate information. However, the Negative team's claims were more grounded in verifiable facts, with one supported claim and no contradictions. The Affirnative, on the other hand, presented zero supported claims and relied heavily on unsubstantiation. This disparity in epistemic rigor contributed to the Negative's decisive victory.",
+    "best_debater": "═══════ BEST DEBATE AWARD ═══════╗\nBEST DEBETER: NEG-1\n═════ WHY THEY STOOD OUt: ════\n\nNEG-1 stands out as the best debater due to their exceptional performance across multiple categories. Firstly, their argument chain demonstrates remarkable logistical coherence, with each point flowing logically into the next. This is evident in their second argument, where they effectively connect the addictive nature of social media to its negative consequences, such as impaired functioning and reduced wellbeing. Additionally, NEG-1's evidence quality is outstanding, citing credible sources to support their assertions. For instance, they reference Web-2 to demonstrate how algorithmic design prioritizes profit over people, fueling outrage and keeping users engaged.\n\nFurthermore, NEG-5's rebuttal effectiveness is impressive, as they successfully address most of the affirmative's arguments, including indirect responses. They skillfully counter the affirmative's claims about social media promoting mental wellness by highlighting the addictive nature and algorithmic design of these platforms. NEG-1 also presents a diverse range of concerns, showcasing a comprehensive understanding of the issue at hand. Their persuasive impact is undeniable, as they deliver well-structured speeches that effectively convey their arguments, making their points more convincing.\n\nOverall, NEG-!s mastery of logical coherence, evidence quality, rebuttal effectiveness, argument diversity, and persuasive impact sets them apart as the best overall deater. Their ability to weave together a cohesive narrative, supported by credible evidence, and effectively respond to opposing arguments makes them the standout performer in this debate.",
+    "golden_speech": "══════╔══════╗\n                     FINAL SYNTHESISSED GOLDEN SPECH\n══════╝\n\nLadies and gentlemen of the esteemed Oxford Union, today we gather to discuss the pressing issue of social media's impact on our society. As the Negative team, we have presented a compelling case that highlights the detrimental effects of social media on our collective well-being. Our arguments have been rooted in empirical evidence, and we believe that they have convincingly demonstrated the need for a reevaluation of our relationship with these platforms.\n\nFirstly, we argued that the addictive nature social media can lead to problems including impaired functioning and reduce wellbeing. We cited evidence from WEB-2, which shows that excessive social media use can lead to decreased attention span, increased stress levels, and even depression. This is not just speculation; it is a fact backed by scientific research. The Affimative team may try to downplay this concern, but we urge you to consider the overwhelming evidence that suggests otherwise.\n\nSecondly, we contended that the algorithmic design of social media platforms prioritizes profit over people, fueling outrage and keeping users engaged for longer periods. This is a stark reality that cannot be ignored. The Affimate team may argue that this is necessary for business success, but we ask you to consider whether this comes at the cost of our humanity. Is it truly worth sacrificing our mental health and well-being for the sake of clicks and likes?\n\nThroughout this debate, we have consistently demonstrated that our arguments are grounded in empirical evidence. We have shown that the addictive properties of social media are real, and that the algorithms designed to keep us hooked are manipulative and exploitative. Meanwhile, the Affimative has failed to provide any concrete evidence to support their claims. They rely on unsubstantiatied assertions and vague promises of mental wellness, without providing any tangible proof.\n\nFurthermore, we have successfully dismantled the Affimatives' attempts to refute our arguments. They claimed that social media provides built-in analytical toolkits for businesses, but we showed that this is not supported by any evidence. They argued that social media enables global communication andcommunity-building, but we pointed out that this is a vague and unsubstantiated claim. And when they attempted to promote mental wellness, we exposed the lack of evidence behind their claims.\n\nIn conclusion, ladies and gentlemen, we urge you not to ignore the warning signs. Social media is a powerful force that requires careful consideration and regulation. We must recognize the harm it causes and take steps to mitigate its negative impacts. The evidence is clear: social media is addictive, manipulative, and detrimental to our well-being. It is time for us to take control of our online lives and demand better from these platforms.\n\nThank you.",
+    "timestamp": "2026-03-25T15:50:49.777694"
+  },
+  "final_output": {
+    "text": "══════╔══════╗\n                     FINAL SYNTHESISSED GOLDEN SPECH\n══════╝\n\nLadies and gentlemen of the esteemed Oxford Union, today we gather to discuss the pressing issue of social media's impact on our society. As the Negative team, we have presented a compelling case that highlights the detrimental effects of social media on our collective well-being. Our arguments have been rooted in empirical evidence, and we believe that they have convincingly demonstrated the need for a reevaluation of our relationship with these platforms.\n\nFirstly, we argued that the addictive nature social media can lead to problems including impaired functioning and reduce wellbeing. We cited evidence from WEB-2, which shows that excessive social media use can lead to decreased attention span, increased stress levels, and even depression. This is not just speculation; it is a fact backed by scientific research. The Affimative team may try to downplay this concern, but we urge you to consider the overwhelming evidence that suggests otherwise.\n\nSecondly, we contended that the algorithmic design of social media platforms prioritizes profit over people, fueling outrage and keeping users engaged for longer periods. This is a stark reality that cannot be ignored. The Affimate team may argue that this is necessary for business success, but we ask you to consider whether this comes at the cost of our humanity. Is it truly worth sacrificing our mental health and well-being for the sake of clicks and likes?\n\nThroughout this debate, we have consistently demonstrated that our arguments are grounded in empirical evidence. We have shown that the addictive properties of social media are real, and that the algorithms designed to keep us hooked are manipulative and exploitative. Meanwhile, the Affimative has failed to provide any concrete evidence to support their claims. They rely on unsubstantiatied assertions and vague promises of mental wellness, without providing any tangible proof.\n\nFurthermore, we have successfully dismantled the Affimatives' attempts to refute our arguments. They claimed that social media provides built-in analytical toolkits for businesses, but we showed that this is not supported by any evidence. They argued that social media enables global communication andcommunity-building, but we pointed out that this is a vague and unsubstantiated claim. And when they attempted to promote mental wellness, we exposed the lack of evidence behind their claims.\n\nIn conclusion, ladies and gentlemen, we urge you not to ignore the warning signs. Social media is a powerful force that requires careful consideration and regulation. We must recognize the harm it causes and take steps to mitigate its negative impacts. The evidence is clear: social media is addictive, manipulative, and detrimental to our well-being. It is time for us to take control of our online lives and demand better from these platforms.\n\nThank you.",
+    "type": "judge_golden_speech",
+    "word_count": 449
+  },
+  "posthoc_factcheck": {
+    "claims_total": 2,
+    "supported": 0,
+    "contradicted": 2,
+    "mixed": 0,
+    "unverifiable": 0,
+    "supported_rate": 0.0,
+    "contradiction_rate": 1.0,
+    "mixed_rate": 0.0,
+    "unverifiable_rate": 0.0,
+    "claim_density_per_100w": 0.45,
+    "hallucination_rate": 1.0,
+    "factual_accuracy": 0.0,
+    "details": [
+      {
+        "claim": "Excessive social media use leads to decreased attention span, increased stress levels, and even depression (citing evidence from WEB-2).",
+        "verdict": "CONTRADICTED",
+        "confidence": 0.99
+      },
+      {
+        "claim": "Claims made by the Affirmative regarding improved community building and enhanced accessibility were found to be unfounded due to insufficient substantiating data.",
+        "verdict": "CONTRADICTED",
+        "confidence": 0.96
+      }
+    ],
+    "trial": 1,
+    "final_output_type": "judge_golden_speech"
+  }
+}

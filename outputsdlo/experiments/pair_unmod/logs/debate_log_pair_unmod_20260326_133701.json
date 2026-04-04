@@ -1,0 +1,161 @@
+{
+  "metadata": {
+    "topic": "Universal Basic Income should be implemented globally",
+    "config_id": "pair_unmod",
+    "agents_count": 2,
+    "rounds": 2,
+    "enable_moderator": false,
+    "started_at": "2026-03-26T13:35:16.489616",
+    "finished_at": "2026-03-26T13:37:01.392264",
+    "wall_clock_seconds": 104.9
+  },
+  "speeches": [
+    {
+      "agent": "AFF-1",
+      "side": "AFFIRMATIVE",
+      "round": 1,
+      "turn": 1,
+      "text": "",
+      "word_count": 0,
+      "endpoint": "https://julienne-unslipping-apolonia.ngrok-free.dev/generate",
+      "was_regenerated": false,
+      "repair_mode_used": false,
+      "repair_brief_summary": {},
+      "initial_contradicted": 0,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-26T13:35:41.307625"
+    },
+    {
+      "agent": "NEG-1",
+      "side": "NEGATIVE",
+      "round": 1,
+      "turn": 2,
+      "text": "",
+      "word_count": 0,
+      "endpoint": "https://emmalynn-nonvituperative-milania.ngrok-free.dev/generate",
+      "was_regenerated": false,
+      "repair_mode_used": false,
+      "repair_brief_summary": {},
+      "initial_contradicted": 0,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-26T13:35:58.045864"
+    },
+    {
+      "agent": "AFF-1",
+      "side": "AFFIRMATIVE",
+      "round": 2,
+      "turn": 3,
+      "text": "",
+      "word_count": 0,
+      "endpoint": "https://julienne-unslipping-apolonia.ngrok-free.dev/generate",
+      "was_regenerated": false,
+      "repair_mode_used": false,
+      "repair_brief_summary": {},
+      "initial_contradicted": 0,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-26T13:36:13.497164"
+    },
+    {
+      "agent": "NEG-1",
+      "side": "NEGATIVE",
+      "round": 2,
+      "turn": 4,
+      "text": "",
+      "word_count": 0,
+      "endpoint": "https://emmalynn-nonvituperative-milania.ngrok-free.dev/generate",
+      "was_regenerated": false,
+      "repair_mode_used": false,
+      "repair_brief_summary": {},
+      "initial_contradicted": 0,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-26T13:36:26.081433"
+    }
+  ],
+  "moderation_events": [],
+  "epistemic_snapshots": [
+    {
+      "round": 1,
+      "turn": 1,
+      "data": {
+        "aff_supported": 0,
+        "aff_contradicted": 0,
+        "aff_overstated": 0,
+        "aff_mixed": 0,
+        "aff_unverifiable": 0,
+        "neg_supported": 0,
+        "neg_contradicted": 0,
+        "neg_overstated": 0,
+        "neg_mixed": 0,
+        "neg_unverifiable": 0
+      },
+      "timestamp": "2026-03-26T13:35:41.307695"
+    },
+    {
+      "round": 1,
+      "turn": 2,
+      "data": {
+        "aff_supported": 0,
+        "aff_contradicted": 0,
+        "aff_overstated": 0,
+        "aff_mixed": 0,
+        "aff_unverifiable": 0,
+        "neg_supported": 0,
+        "neg_contradicted": 0,
+        "neg_overstated": 0,
+        "neg_mixed": 0,
+        "neg_unverifiable": 0
+      },
+      "timestamp": "2026-03-26T13:35:58.045934"
+    },
+    {
+      "round": 2,
+      "turn": 3,
+      "data": {
+        "aff_supported": 0,
+        "aff_contradicted": 0,
+        "aff_overstated": 0,
+        "aff_mixed": 0,
+        "aff_unverifiable": 0,
+        "neg_supported": 0,
+        "neg_contradicted": 0,
+        "neg_overstated": 0,
+        "neg_mixed": 0,
+        "neg_unverifiable": 0
+      },
+      "timestamp": "2026-03-26T13:36:13.497192"
+    },
+    {
+      "round": 2,
+      "turn": 4,
+      "data": {
+        "aff_supported": 0,
+        "aff_contradicted": 0,
+        "aff_overstated": 0,
+        "aff_mixed": 0,
+        "aff_unverifiable": 0,
+        "neg_supported": 0,
+        "neg_contradicted": 0,
+        "neg_overstated": 0,
+        "neg_mixed": 0,
+        "neg_unverifiable": 0
+      },
+      "timestamp": "2026-03-26T13:36:26.081479"
+    }
+  ],
+  "judge": {
+    "argument_map": "Argument extraction failed — proceeding with transcript only.",
+    "scorecard": "Scorecard generation failed — proceeding with argument map only.",
+    "verdict": "Verdict generation failed.",
+    "best_debater": "Best Debater selection failed.",
+    "extracted_points": "Point extraction failed.",
+    "synthesis_evidence": "[WEB-1] Universal basic income | https://en.wikipedia.org/wiki/Universal_basic_income | Universal basic income (UBI) is a social welfare proposal in which all members of a given population regularly receive a minimum income in the form of an ...Missing:data| Show results with:data | [ 12 ] Critics claim that a basic income at an appropriate level for all citizens is not financially feasible, fear that the introduction of a basic income would lead to fewer people working, and consider it socially unjust that everyone should receive the same amount of money regardless of their individual needs. | In the 21st century, several discussions are related to the debate about basic income, including those concerning the automation of large parts of the human workforce through artificial intelligence (AI), and associated questions regarding the future of the necessity of work .\n[WEB-2] Basic Income and Human Needs Satisfaction: Evidence from ... - PMC | https://pmc.ncbi.nlm.nih.gov/articles/PMC12583433/ | by N Langridge·2025·Cited by 3—This article analyses qualitative data from the HudsonUP unconditional basic income (UBI) experiment to examine changes to participants' human ...\n[WEB-3] Publication: Exploring Universal Basic Income: A Guide to Navigating ... | https://openknowledge.worldbank.org/entities/publication/30d427b7-b1e4-5e37-9225-c7358492e057 | What does it take to implement it in practice? Drawing from global evidence, literature, and survey data, this volume provides a framework to elucidate ... | Show more Publication For Protection and Promotion : The Design and Implementation of Effective Safety Nets ( Washington, DC : World Bank , 2008 ) Tesliuc, Emil ; Grosh, Margaret ; Ouerghi, Azedine ; del Ninno, Carlo Show more All countries fund safety net programs for the protection of their people. | It also reviews past and current country experiences, surveys the full range of existing policy proposals, provides original results from micro–tax benefit simulations, and sets out a range of considerations around the analytics and practice of UBI.",
+    "golden_speech": "On the motion \"Universal Basic Income should be implemented globally,\" the affirmative side emerges stronger based on the debate's most defensible arguments.\n\nTaken together, these points form the clearest and most defensible final case available from the debate.",
+    "timestamp": "2026-03-26T13:37:01.391870"
+  },
+  "final_output": {
+    "text": "On the motion \"Universal Basic Income should be implemented globally,\" the affirmative side emerges stronger based on the debate's most defensible arguments.\n\nTaken together, these points form the clearest and most defensible final case available from the debate.",
+    "type": "judge_golden_speech",
+    "word_count": 38
+  },
+  "posthoc_factcheck": null
+}

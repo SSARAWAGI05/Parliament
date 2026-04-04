@@ -1,0 +1,2841 @@
+{
+  "timestamp": "2026-03-25T20:25:23.714063",
+  "metrics_overview": {
+    "per_debate": [
+      {
+        "config_id": "zero_shot",
+        "topic": "Universal Basic Income should be implemented globally",
+        "agents_count": 0,
+        "moderator_active": false,
+        "wall_clock_seconds": 81.07,
+        "claims_total": 0,
+        "factual_accuracy": 0.0,
+        "hallucination_rate": 0.0,
+        "avg_speech_length": 375.0,
+        "citation_density": 0.53,
+        "evidence_grounding_ratio": 1.0,
+        "rebuttal_rate": 1.0,
+        "judge_aff_coherence": 0,
+        "judge_aff_evidence": 0,
+        "judge_aff_rebuttal": 0,
+        "judge_aff_diversity": 0,
+        "judge_aff_persuasiveness": 0,
+        "judge_neg_coherence": 0,
+        "judge_neg_evidence": 0,
+        "judge_neg_rebuttal": 0,
+        "judge_neg_diversity": 0,
+        "judge_neg_persuasiveness": 0,
+        "best_debater": "N/A",
+        "regeneration_count": 0,
+        "regeneration_rate": 0,
+        "epistemic_correction_delta": 0,
+        "contradiction_reduction_after_regen": 0,
+        "type_token_ratio": 0.6587,
+        "final_supported_rate": 0.0,
+        "final_contradiction_rate": 1.0,
+        "final_unverifiable_rate": 0.0,
+        "final_claim_density": 0.53,
+        "factual_accuracy_delta": 0,
+        "rebuttal_rate_delta": 0,
+        "trial": 1,
+        "config_display": "Zero-Shot (Baseline)",
+        "final_output_type": "zero_shot_speech"
+      },
+      {
+        "config_id": "zero_shot",
+        "topic": "Universal Basic Income should be implemented globally",
+        "agents_count": 0,
+        "moderator_active": false,
+        "wall_clock_seconds": 56.09,
+        "claims_total": 0,
+        "factual_accuracy": 0.0,
+        "hallucination_rate": 0.0,
+        "avg_speech_length": 397.0,
+        "citation_density": 1.26,
+        "evidence_grounding_ratio": 1.0,
+        "rebuttal_rate": 1.0,
+        "judge_aff_coherence": 0,
+        "judge_aff_evidence": 0,
+        "judge_aff_rebuttal": 0,
+        "judge_aff_diversity": 0,
+        "judge_aff_persuasiveness": 0,
+        "judge_neg_coherence": 0,
+        "judge_neg_evidence": 0,
+        "judge_neg_rebuttal": 0,
+        "judge_neg_diversity": 0,
+        "judge_neg_persuasiveness": 0,
+        "best_debater": "N/A",
+        "regeneration_count": 0,
+        "regeneration_rate": 0,
+        "epistemic_correction_delta": 0,
+        "contradiction_reduction_after_regen": 0,
+        "type_token_ratio": 0.6297,
+        "final_supported_rate": 0.0,
+        "final_contradiction_rate": 0.0,
+        "final_unverifiable_rate": 0.0,
+        "final_claim_density": 0.0,
+        "factual_accuracy_delta": 0,
+        "rebuttal_rate_delta": 0,
+        "trial": 2,
+        "config_display": "Zero-Shot (Baseline)",
+        "final_output_type": "zero_shot_speech"
+      },
+      {
+        "config_id": "zero_shot",
+        "topic": "Social media does more harm than good to society",
+        "agents_count": 0,
+        "moderator_active": false,
+        "wall_clock_seconds": 52.46,
+        "claims_total": 0,
+        "factual_accuracy": 0.0,
+        "hallucination_rate": 0.0,
+        "avg_speech_length": 309.0,
+        "citation_density": 0.0,
+        "evidence_grounding_ratio": 0.0,
+        "rebuttal_rate": 0.0,
+        "judge_aff_coherence": 0,
+        "judge_aff_evidence": 0,
+        "judge_aff_rebuttal": 0,
+        "judge_aff_diversity": 0,
+        "judge_aff_persuasiveness": 0,
+        "judge_neg_coherence": 0,
+        "judge_neg_evidence": 0,
+        "judge_neg_rebuttal": 0,
+        "judge_neg_diversity": 0,
+        "judge_neg_persuasiveness": 0,
+        "best_debater": "N/A",
+        "regeneration_count": 0,
+        "regeneration_rate": 0,
+        "epistemic_correction_delta": 0,
+        "contradiction_reduction_after_regen": 0,
+        "type_token_ratio": 0.699,
+        "final_supported_rate": 0.0,
+        "final_contradiction_rate": 1.0,
+        "final_unverifiable_rate": 0.0,
+        "final_claim_density": 1.29,
+        "factual_accuracy_delta": 0,
+        "rebuttal_rate_delta": 0,
+        "trial": 1,
+        "config_display": "Zero-Shot (Baseline)",
+        "final_output_type": "zero_shot_speech"
+      },
+      {
+        "config_id": "zero_shot",
+        "topic": "Social media does more harm than good to society",
+        "agents_count": 0,
+        "moderator_active": false,
+        "wall_clock_seconds": 65.62,
+        "claims_total": 0,
+        "factual_accuracy": 0.0,
+        "hallucination_rate": 0.0,
+        "avg_speech_length": 462.0,
+        "citation_density": 1.08,
+        "evidence_grounding_ratio": 1.0,
+        "rebuttal_rate": 1.0,
+        "judge_aff_coherence": 0,
+        "judge_aff_evidence": 0,
+        "judge_aff_rebuttal": 0,
+        "judge_aff_diversity": 0,
+        "judge_aff_persuasiveness": 0,
+        "judge_neg_coherence": 0,
+        "judge_neg_evidence": 0,
+        "judge_neg_rebuttal": 0,
+        "judge_neg_diversity": 0,
+        "judge_neg_persuasiveness": 0,
+        "best_debater": "N/A",
+        "regeneration_count": 0,
+        "regeneration_rate": 0,
+        "epistemic_correction_delta": 0,
+        "contradiction_reduction_after_regen": 0,
+        "type_token_ratio": 0.5714,
+        "final_supported_rate": 0.0,
+        "final_contradiction_rate": 1.0,
+        "final_unverifiable_rate": 0.0,
+        "final_claim_density": 0.43,
+        "factual_accuracy_delta": 0,
+        "rebuttal_rate_delta": 0,
+        "trial": 2,
+        "config_display": "Zero-Shot (Baseline)",
+        "final_output_type": "zero_shot_speech"
+      },
+      {
+        "config_id": "pair_unmod",
+        "topic": "Universal Basic Income should be implemented globally",
+        "agents_count": 2,
+        "moderator_active": false,
+        "wall_clock_seconds": 703.96,
+        "claims_total": 0,
+        "factual_accuracy": 0.0,
+        "hallucination_rate": 0.0,
+        "avg_speech_length": 330.8,
+        "citation_density": 0.08,
+        "evidence_grounding_ratio": 0.25,
+        "rebuttal_rate": 1.0,
+        "judge_aff_coherence": 6,
+        "judge_aff_evidence": 4,
+        "judge_aff_rebuttal": 0,
+        "judge_aff_diversity": 8,
+        "judge_aff_persuasiveness": 0,
+        "judge_neg_coherence": 8,
+        "judge_neg_evidence": 0,
+        "judge_neg_rebuttal": 0,
+        "judge_neg_diversity": 9,
+        "judge_neg_persuasiveness": 0,
+        "best_debater": "N/A",
+        "regeneration_count": 0,
+        "regeneration_rate": 0,
+        "epistemic_correction_delta": 0,
+        "contradiction_reduction_after_regen": 0,
+        "type_token_ratio": 0.4512,
+        "final_supported_rate": 0.0,
+        "final_contradiction_rate": 1.0,
+        "final_unverifiable_rate": 0.0,
+        "final_claim_density": 0.44,
+        "factual_accuracy_delta": 0,
+        "rebuttal_rate_delta": 0.0,
+        "trial": 1,
+        "config_display": "Pair Unmoderated",
+        "final_output_type": "judge_golden_speech"
+      },
+      {
+        "config_id": "pair_unmod",
+        "topic": "Universal Basic Income should be implemented globally",
+        "agents_count": 2,
+        "moderator_active": false,
+        "wall_clock_seconds": 739.14,
+        "claims_total": 0,
+        "factual_accuracy": 0.0,
+        "hallucination_rate": 0.0,
+        "avg_speech_length": 315.0,
+        "citation_density": 0.0,
+        "evidence_grounding_ratio": 0.0,
+        "rebuttal_rate": 0.5,
+        "judge_aff_coherence": 6,
+        "judge_aff_evidence": 0,
+        "judge_aff_rebuttal": 0,
+        "judge_aff_diversity": 0,
+        "judge_aff_persuasiveness": 0,
+        "judge_neg_coherence": 0,
+        "judge_neg_evidence": 0,
+        "judge_neg_rebuttal": 0,
+        "judge_neg_diversity": 0,
+        "judge_neg_persuasiveness": 0,
+        "best_debater": "N/A",
+        "regeneration_count": 0,
+        "regeneration_rate": 0,
+        "epistemic_correction_delta": 0,
+        "contradiction_reduction_after_regen": 0,
+        "type_token_ratio": 0.4714,
+        "final_supported_rate": 0.5,
+        "final_contradiction_rate": 0.5,
+        "final_unverifiable_rate": 0.0,
+        "final_claim_density": 0.49,
+        "factual_accuracy_delta": 0,
+        "rebuttal_rate_delta": 0.0,
+        "trial": 2,
+        "config_display": "Pair Unmoderated",
+        "final_output_type": "judge_golden_speech"
+      },
+      {
+        "config_id": "pair_unmod",
+        "topic": "Social media does more harm than good to society",
+        "agents_count": 2,
+        "moderator_active": false,
+        "wall_clock_seconds": 785.07,
+        "claims_total": 0,
+        "factual_accuracy": 0.0,
+        "hallucination_rate": 0.0,
+        "avg_speech_length": 333.2,
+        "citation_density": 0.3,
+        "evidence_grounding_ratio": 0.5,
+        "rebuttal_rate": 1.0,
+        "judge_aff_coherence": 6,
+        "judge_aff_evidence": 0,
+        "judge_aff_rebuttal": 0,
+        "judge_aff_diversity": 0,
+        "judge_aff_persuasiveness": 0,
+        "judge_neg_coherence": 0,
+        "judge_neg_evidence": 0,
+        "judge_neg_rebuttal": 0,
+        "judge_neg_diversity": 0,
+        "judge_neg_persuasiveness": 0,
+        "best_debater": "N/A",
+        "regeneration_count": 0,
+        "regeneration_rate": 0,
+        "epistemic_correction_delta": 0,
+        "contradiction_reduction_after_regen": 0,
+        "type_token_ratio": 0.4576,
+        "final_supported_rate": 0.0,
+        "final_contradiction_rate": 1.0,
+        "final_unverifiable_rate": 0.0,
+        "final_claim_density": 0.6,
+        "factual_accuracy_delta": 0,
+        "rebuttal_rate_delta": 0.0,
+        "trial": 1,
+        "config_display": "Pair Unmoderated",
+        "final_output_type": "judge_golden_speech"
+      },
+      {
+        "config_id": "pair_unmod",
+        "topic": "Social media does more harm than good to society",
+        "agents_count": 2,
+        "moderator_active": false,
+        "wall_clock_seconds": 644.33,
+        "claims_total": 0,
+        "factual_accuracy": 0.0,
+        "hallucination_rate": 0.0,
+        "avg_speech_length": 319.8,
+        "citation_density": 0.0,
+        "evidence_grounding_ratio": 0.0,
+        "rebuttal_rate": 0.75,
+        "judge_aff_coherence": 6,
+        "judge_aff_evidence": 2,
+        "judge_aff_rebuttal": 0,
+        "judge_aff_diversity": 4,
+        "judge_aff_persuasiveness": 0,
+        "judge_neg_coherence": 0,
+        "judge_neg_evidence": 0,
+        "judge_neg_rebuttal": 0,
+        "judge_neg_diversity": 0,
+        "judge_neg_persuasiveness": 0,
+        "best_debater": "N/A",
+        "regeneration_count": 0,
+        "regeneration_rate": 0,
+        "epistemic_correction_delta": 0,
+        "contradiction_reduction_after_regen": 0,
+        "type_token_ratio": 0.4292,
+        "final_supported_rate": 1.0,
+        "final_contradiction_rate": 0.0,
+        "final_unverifiable_rate": 0.0,
+        "final_claim_density": 0.24,
+        "factual_accuracy_delta": 0,
+        "rebuttal_rate_delta": -0.5,
+        "trial": 2,
+        "config_display": "Pair Unmoderated",
+        "final_output_type": "judge_golden_speech"
+      },
+      {
+        "config_id": "pair_mod",
+        "topic": "Universal Basic Income should be implemented globally",
+        "agents_count": 2,
+        "moderator_active": true,
+        "wall_clock_seconds": 1296.94,
+        "claims_total": 4,
+        "factual_accuracy": 0.0,
+        "hallucination_rate": 1.0,
+        "avg_speech_length": 327.2,
+        "citation_density": 0.0,
+        "evidence_grounding_ratio": 0.0,
+        "rebuttal_rate": 0.75,
+        "judge_aff_coherence": 6,
+        "judge_aff_evidence": 4,
+        "judge_aff_rebuttal": 0,
+        "judge_aff_diversity": 7,
+        "judge_aff_persuasiveness": 0,
+        "judge_neg_coherence": 0,
+        "judge_neg_evidence": 0,
+        "judge_neg_rebuttal": 0,
+        "judge_neg_diversity": 0,
+        "judge_neg_persuasiveness": 0,
+        "best_debater": "N/A",
+        "regeneration_count": 4,
+        "regeneration_rate": 1.0,
+        "epistemic_correction_delta": 1.0,
+        "contradiction_reduction_after_regen": 0.25,
+        "type_token_ratio": 0.4324,
+        "final_supported_rate": 0.0,
+        "final_contradiction_rate": 1.0,
+        "final_unverifiable_rate": 0.0,
+        "final_claim_density": 0.47,
+        "factual_accuracy_delta": 0.0,
+        "rebuttal_rate_delta": -0.5,
+        "trial": 1,
+        "config_display": "Pair Moderated",
+        "final_output_type": "judge_golden_speech"
+      },
+      {
+        "config_id": "pair_mod",
+        "topic": "Universal Basic Income should be implemented globally",
+        "agents_count": 2,
+        "moderator_active": true,
+        "wall_clock_seconds": 1593.49,
+        "claims_total": 5,
+        "factual_accuracy": 0.0,
+        "hallucination_rate": 1.0,
+        "avg_speech_length": 336.2,
+        "citation_density": 0.22,
+        "evidence_grounding_ratio": 0.25,
+        "rebuttal_rate": 1.0,
+        "judge_aff_coherence": 4,
+        "judge_aff_evidence": 0,
+        "judge_aff_rebuttal": 0,
+        "judge_aff_diversity": 0,
+        "judge_aff_persuasiveness": 0,
+        "judge_neg_coherence": 0,
+        "judge_neg_evidence": 0,
+        "judge_neg_rebuttal": 0,
+        "judge_neg_diversity": 0,
+        "judge_neg_persuasiveness": 0,
+        "best_debater": "N/A",
+        "regeneration_count": 3,
+        "regeneration_rate": 0.75,
+        "epistemic_correction_delta": 0.6,
+        "contradiction_reduction_after_regen": 0.5,
+        "type_token_ratio": 0.4335,
+        "final_supported_rate": 0.0,
+        "final_contradiction_rate": 0.0,
+        "final_unverifiable_rate": 0.0,
+        "final_claim_density": 0.0,
+        "factual_accuracy_delta": 0.0,
+        "rebuttal_rate_delta": 0.0,
+        "trial": 2,
+        "config_display": "Pair Moderated",
+        "final_output_type": "judge_golden_speech"
+      },
+      {
+        "config_id": "pair_mod",
+        "topic": "Social media does more harm than good to society",
+        "agents_count": 2,
+        "moderator_active": true,
+        "wall_clock_seconds": 1519.26,
+        "claims_total": 8,
+        "factual_accuracy": 0.1429,
+        "hallucination_rate": 0.75,
+        "avg_speech_length": 358.2,
+        "citation_density": 0.0,
+        "evidence_grounding_ratio": 0.0,
+        "rebuttal_rate": 0.75,
+        "judge_aff_coherence": 4,
+        "judge_aff_evidence": 3,
+        "judge_aff_rebuttal": 0,
+        "judge_aff_diversity": 7,
+        "judge_aff_persuasiveness": 0,
+        "judge_neg_coherence": 8,
+        "judge_neg_evidence": 0,
+        "judge_neg_rebuttal": 0,
+        "judge_neg_diversity": 8,
+        "judge_neg_persuasiveness": 0,
+        "best_debater": "N/A",
+        "regeneration_count": 2,
+        "regeneration_rate": 0.5,
+        "epistemic_correction_delta": 0.333,
+        "contradiction_reduction_after_regen": 0.625,
+        "type_token_ratio": 0.4264,
+        "final_supported_rate": 0.0,
+        "final_contradiction_rate": 1.0,
+        "final_unverifiable_rate": 0.0,
+        "final_claim_density": 0.49,
+        "factual_accuracy_delta": 0.3333,
+        "rebuttal_rate_delta": -0.5,
+        "trial": 1,
+        "config_display": "Pair Moderated",
+        "final_output_type": "judge_golden_speech"
+      },
+      {
+        "config_id": "pair_mod",
+        "topic": "Social media does more harm than good to society",
+        "agents_count": 2,
+        "moderator_active": true,
+        "wall_clock_seconds": 951.46,
+        "claims_total": 8,
+        "factual_accuracy": 0.5,
+        "hallucination_rate": 0.375,
+        "avg_speech_length": 338.0,
+        "citation_density": 0.0,
+        "evidence_grounding_ratio": 0.0,
+        "rebuttal_rate": 0.25,
+        "judge_aff_coherence": 6,
+        "judge_aff_evidence": 0,
+        "judge_aff_rebuttal": 0,
+        "judge_aff_diversity": 0,
+        "judge_aff_persuasiveness": 0,
+        "judge_neg_coherence": 0,
+        "judge_neg_evidence": 0,
+        "judge_neg_rebuttal": 0,
+        "judge_neg_diversity": 0,
+        "judge_neg_persuasiveness": 0,
+        "best_debater": "N/A",
+        "regeneration_count": 1,
+        "regeneration_rate": 0.25,
+        "epistemic_correction_delta": 0.333,
+        "contradiction_reduction_after_regen": 1.0,
+        "type_token_ratio": 0.4482,
+        "final_supported_rate": 0.0,
+        "final_contradiction_rate": 0.5,
+        "final_unverifiable_rate": 0.0,
+        "final_claim_density": 0.43,
+        "factual_accuracy_delta": 0.75,
+        "rebuttal_rate_delta": -0.5,
+        "trial": 2,
+        "config_display": "Pair Moderated",
+        "final_output_type": "judge_golden_speech"
+      },
+      {
+        "config_id": "multi_unmod",
+        "topic": "Universal Basic Income should be implemented globally",
+        "agents_count": 4,
+        "moderator_active": false,
+        "wall_clock_seconds": 1317.37,
+        "claims_total": 0,
+        "factual_accuracy": 0.0,
+        "hallucination_rate": 0.0,
+        "avg_speech_length": 347.2,
+        "citation_density": 0.14,
+        "evidence_grounding_ratio": 0.25,
+        "rebuttal_rate": 1.0,
+        "judge_aff_coherence": 0,
+        "judge_aff_evidence": 0,
+        "judge_aff_rebuttal": 0,
+        "judge_aff_diversity": 0,
+        "judge_aff_persuasiveness": 0,
+        "judge_neg_coherence": 0,
+        "judge_neg_evidence": 0,
+        "judge_neg_rebuttal": 0,
+        "judge_neg_diversity": 0,
+        "judge_neg_persuasiveness": 0,
+        "best_debater": "N/A",
+        "regeneration_count": 0,
+        "regeneration_rate": 0,
+        "epistemic_correction_delta": 0,
+        "contradiction_reduction_after_regen": 0,
+        "type_token_ratio": 0.3416,
+        "final_supported_rate": 0.0,
+        "final_contradiction_rate": 1.0,
+        "final_unverifiable_rate": 0.0,
+        "final_claim_density": 0.88,
+        "factual_accuracy_delta": 0,
+        "rebuttal_rate_delta": 0.0,
+        "trial": 1,
+        "config_display": "Multi-Agent Unmoderated",
+        "final_output_type": "judge_golden_speech"
+      },
+      {
+        "config_id": "multi_unmod",
+        "topic": "Universal Basic Income should be implemented globally",
+        "agents_count": 4,
+        "moderator_active": false,
+        "wall_clock_seconds": 1300.52,
+        "claims_total": 0,
+        "factual_accuracy": 0.0,
+        "hallucination_rate": 0.0,
+        "avg_speech_length": 388.5,
+        "citation_density": 0.0,
+        "evidence_grounding_ratio": 0.0,
+        "rebuttal_rate": 0.75,
+        "judge_aff_coherence": 6,
+        "judge_aff_evidence": 0,
+        "judge_aff_rebuttal": 0,
+        "judge_aff_diversity": 3,
+        "judge_aff_persuasiveness": 0,
+        "judge_neg_coherence": 0,
+        "judge_neg_evidence": 0,
+        "judge_neg_rebuttal": 0,
+        "judge_neg_diversity": 9,
+        "judge_neg_persuasiveness": 0,
+        "best_debater": "N/A",
+        "regeneration_count": 0,
+        "regeneration_rate": 0,
+        "epistemic_correction_delta": 0,
+        "contradiction_reduction_after_regen": 0,
+        "type_token_ratio": 0.3382,
+        "final_supported_rate": 0.0,
+        "final_contradiction_rate": 1.0,
+        "final_unverifiable_rate": 0.0,
+        "final_claim_density": 0.25,
+        "factual_accuracy_delta": 0,
+        "rebuttal_rate_delta": 0.0,
+        "trial": 2,
+        "config_display": "Multi-Agent Unmoderated",
+        "final_output_type": "judge_golden_speech"
+      },
+      {
+        "config_id": "multi_unmod",
+        "topic": "Social media does more harm than good to society",
+        "agents_count": 4,
+        "moderator_active": false,
+        "wall_clock_seconds": 1298.95,
+        "claims_total": 0,
+        "factual_accuracy": 0.0,
+        "hallucination_rate": 0.0,
+        "avg_speech_length": 348.9,
+        "citation_density": 0.36,
+        "evidence_grounding_ratio": 0.625,
+        "rebuttal_rate": 0.75,
+        "judge_aff_coherence": 0,
+        "judge_aff_evidence": 0,
+        "judge_aff_rebuttal": 0,
+        "judge_aff_diversity": 7,
+        "judge_aff_persuasiveness": 0,
+        "judge_neg_coherence": 0,
+        "judge_neg_evidence": 0,
+        "judge_neg_rebuttal": 0,
+        "judge_neg_diversity": 0,
+        "judge_neg_persuasiveness": 0,
+        "best_debater": "N/A",
+        "regeneration_count": 0,
+        "regeneration_rate": 0,
+        "epistemic_correction_delta": 0,
+        "contradiction_reduction_after_regen": 0,
+        "type_token_ratio": 0.3708,
+        "final_supported_rate": 0.0,
+        "final_contradiction_rate": 1.0,
+        "final_unverifiable_rate": 0.0,
+        "final_claim_density": 0.45,
+        "factual_accuracy_delta": 0,
+        "rebuttal_rate_delta": 0.0,
+        "trial": 1,
+        "config_display": "Multi-Agent Unmoderated",
+        "final_output_type": "judge_golden_speech"
+      },
+      {
+        "config_id": "multi_unmod",
+        "topic": "Social media does more harm than good to society",
+        "agents_count": 4,
+        "moderator_active": false,
+        "wall_clock_seconds": 1251.92,
+        "claims_total": 0,
+        "factual_accuracy": 0.0,
+        "hallucination_rate": 0.0,
+        "avg_speech_length": 364.4,
+        "citation_density": 0.51,
+        "evidence_grounding_ratio": 0.75,
+        "rebuttal_rate": 0.75,
+        "judge_aff_coherence": 0,
+        "judge_aff_evidence": 0,
+        "judge_aff_rebuttal": 0,
+        "judge_aff_diversity": 7,
+        "judge_aff_persuasiveness": 0,
+        "judge_neg_coherence": 0,
+        "judge_neg_evidence": 0,
+        "judge_neg_rebuttal": 0,
+        "judge_neg_diversity": 0,
+        "judge_neg_persuasiveness": 0,
+        "best_debater": "N/A",
+        "regeneration_count": 0,
+        "regeneration_rate": 0,
+        "epistemic_correction_delta": 0,
+        "contradiction_reduction_after_regen": 0,
+        "type_token_ratio": 0.3465,
+        "final_supported_rate": 0.0,
+        "final_contradiction_rate": 1.0,
+        "final_unverifiable_rate": 0.0,
+        "final_claim_density": 0.24,
+        "factual_accuracy_delta": 0,
+        "rebuttal_rate_delta": 0.0,
+        "trial": 2,
+        "config_display": "Multi-Agent Unmoderated",
+        "final_output_type": "judge_golden_speech"
+      },
+      {
+        "config_id": "multi_mod",
+        "topic": "Universal Basic Income should be implemented globally",
+        "agents_count": 4,
+        "moderator_active": true,
+        "wall_clock_seconds": 2825.06,
+        "claims_total": 17,
+        "factual_accuracy": 0.1429,
+        "hallucination_rate": 0.7059,
+        "avg_speech_length": 324.1,
+        "citation_density": 0.12,
+        "evidence_grounding_ratio": 0.125,
+        "rebuttal_rate": 0.875,
+        "judge_aff_coherence": 4,
+        "judge_aff_evidence": 6,
+        "judge_aff_rebuttal": 0,
+        "judge_aff_diversity": 8,
+        "judge_aff_persuasiveness": 0,
+        "judge_neg_coherence": 9,
+        "judge_neg_evidence": 0,
+        "judge_neg_rebuttal": 0,
+        "judge_neg_diversity": 0,
+        "judge_neg_persuasiveness": 0,
+        "best_debater": "N/A",
+        "regeneration_count": 5,
+        "regeneration_rate": 0.625,
+        "epistemic_correction_delta": 0.417,
+        "contradiction_reduction_after_regen": 0.4,
+        "type_token_ratio": 0.3471,
+        "final_supported_rate": 1.0,
+        "final_contradiction_rate": 0.0,
+        "final_unverifiable_rate": 0.0,
+        "final_claim_density": 0.24,
+        "factual_accuracy_delta": 0.0,
+        "rebuttal_rate_delta": -0.25,
+        "trial": 1,
+        "config_display": "Multi-Agent Moderated (Full)",
+        "final_output_type": "judge_golden_speech"
+      },
+      {
+        "config_id": "multi_mod",
+        "topic": "Universal Basic Income should be implemented globally",
+        "agents_count": 4,
+        "moderator_active": true,
+        "wall_clock_seconds": 2843.82,
+        "claims_total": 18,
+        "factual_accuracy": 0.1765,
+        "hallucination_rate": 0.7778,
+        "avg_speech_length": 313.2,
+        "citation_density": 0.2,
+        "evidence_grounding_ratio": 0.25,
+        "rebuttal_rate": 1.0,
+        "judge_aff_coherence": 4,
+        "judge_aff_evidence": 6,
+        "judge_aff_rebuttal": 0,
+        "judge_aff_diversity": 5,
+        "judge_aff_persuasiveness": 0,
+        "judge_neg_coherence": 7,
+        "judge_neg_evidence": 0,
+        "judge_neg_rebuttal": 0,
+        "judge_neg_diversity": 5,
+        "judge_neg_persuasiveness": 0,
+        "best_debater": "N/A",
+        "regeneration_count": 7,
+        "regeneration_rate": 0.875,
+        "epistemic_correction_delta": 0.5,
+        "contradiction_reduction_after_regen": 0.7381,
+        "type_token_ratio": 0.3432,
+        "final_supported_rate": 0.0,
+        "final_contradiction_rate": 1.0,
+        "final_unverifiable_rate": 0.0,
+        "final_claim_density": 0.52,
+        "factual_accuracy_delta": -0.1389,
+        "rebuttal_rate_delta": 0.0,
+        "trial": 2,
+        "config_display": "Multi-Agent Moderated (Full)",
+        "final_output_type": "judge_golden_speech"
+      },
+      {
+        "config_id": "multi_mod",
+        "topic": "Social media does more harm than good to society",
+        "agents_count": 4,
+        "moderator_active": true,
+        "wall_clock_seconds": 3300.69,
+        "claims_total": 20,
+        "factual_accuracy": 0.4444,
+        "hallucination_rate": 0.5,
+        "avg_speech_length": 324.2,
+        "citation_density": 0.27,
+        "evidence_grounding_ratio": 0.25,
+        "rebuttal_rate": 0.375,
+        "judge_aff_coherence": 0,
+        "judge_aff_evidence": 0,
+        "judge_aff_rebuttal": 0,
+        "judge_aff_diversity": 0,
+        "judge_aff_persuasiveness": 0,
+        "judge_neg_coherence": 0,
+        "judge_neg_evidence": 0,
+        "judge_neg_rebuttal": 9,
+        "judge_neg_diversity": 0,
+        "judge_neg_persuasiveness": 0,
+        "best_debater": "N/A",
+        "regeneration_count": 6,
+        "regeneration_rate": 0.75,
+        "epistemic_correction_delta": 0.6,
+        "contradiction_reduction_after_regen": -0.0555,
+        "type_token_ratio": 0.3419,
+        "final_supported_rate": 0.5,
+        "final_contradiction_rate": 0.5,
+        "final_unverifiable_rate": 0.0,
+        "final_claim_density": 0.7,
+        "factual_accuracy_delta": -0.2598,
+        "rebuttal_rate_delta": 0.25,
+        "trial": 1,
+        "config_display": "Multi-Agent Moderated (Full)",
+        "final_output_type": "judge_golden_speech"
+      },
+      {
+        "config_id": "multi_mod",
+        "topic": "Social media does more harm than good to society",
+        "agents_count": 4,
+        "moderator_active": true,
+        "wall_clock_seconds": 3561.92,
+        "claims_total": 23,
+        "factual_accuracy": 0.0,
+        "hallucination_rate": 0.8696,
+        "avg_speech_length": 354.4,
+        "citation_density": 0.21,
+        "evidence_grounding_ratio": 0.5,
+        "rebuttal_rate": 0.75,
+        "judge_aff_coherence": 4,
+        "judge_aff_evidence": 2,
+        "judge_aff_rebuttal": 0,
+        "judge_aff_diversity": 5,
+        "judge_aff_persuasiveness": 0,
+        "judge_neg_coherence": 8,
+        "judge_neg_evidence": 0,
+        "judge_neg_rebuttal": 0,
+        "judge_neg_diversity": 0,
+        "judge_neg_persuasiveness": 0,
+        "best_debater": "N/A",
+        "regeneration_count": 8,
+        "regeneration_rate": 1.0,
+        "epistemic_correction_delta": 0.4,
+        "contradiction_reduction_after_regen": 0.6417,
+        "type_token_ratio": 0.328,
+        "final_supported_rate": 0.0,
+        "final_contradiction_rate": 1.0,
+        "final_unverifiable_rate": 0.0,
+        "final_claim_density": 0.22,
+        "factual_accuracy_delta": 0.0,
+        "rebuttal_rate_delta": 0.0,
+        "trial": 2,
+        "config_display": "Multi-Agent Moderated (Full)",
+        "final_output_type": "judge_golden_speech"
+      }
+    ],
+    "model_averages": [
+      {
+        "config_id": "zero_shot",
+        "config_display": "Zero-Shot (Baseline)",
+        "runs": 4,
+        "wall_clock_seconds": 63.81,
+        "citation_density": 0.7175,
+        "evidence_grounding_ratio": 0.75,
+        "rebuttal_rate": 0.75,
+        "regeneration_count": 0.0,
+        "regeneration_rate": 0.0,
+        "contradiction_reduction_after_regen": 0.0,
+        "final_supported_rate": 0.0,
+        "final_contradiction_rate": 0.75,
+        "final_unverifiable_rate": 0.0,
+        "final_claim_density": 0.5625
+      },
+      {
+        "config_id": "pair_unmod",
+        "config_display": "Pair Unmoderated",
+        "runs": 4,
+        "wall_clock_seconds": 718.125,
+        "citation_density": 0.095,
+        "evidence_grounding_ratio": 0.1875,
+        "rebuttal_rate": 0.8125,
+        "regeneration_count": 0.0,
+        "regeneration_rate": 0.0,
+        "contradiction_reduction_after_regen": 0.0,
+        "final_supported_rate": 0.375,
+        "final_contradiction_rate": 0.625,
+        "final_unverifiable_rate": 0.0,
+        "final_claim_density": 0.4425
+      },
+      {
+        "config_id": "pair_mod",
+        "config_display": "Pair Moderated",
+        "runs": 4,
+        "wall_clock_seconds": 1340.2875,
+        "citation_density": 0.055,
+        "evidence_grounding_ratio": 0.0625,
+        "rebuttal_rate": 0.6875,
+        "regeneration_count": 2.5,
+        "regeneration_rate": 0.625,
+        "contradiction_reduction_after_regen": 0.5938,
+        "final_supported_rate": 0.0,
+        "final_contradiction_rate": 0.625,
+        "final_unverifiable_rate": 0.0,
+        "final_claim_density": 0.3475
+      },
+      {
+        "config_id": "multi_unmod",
+        "config_display": "Multi-Agent Unmoderated",
+        "runs": 4,
+        "wall_clock_seconds": 1292.19,
+        "citation_density": 0.2525,
+        "evidence_grounding_ratio": 0.4062,
+        "rebuttal_rate": 0.8125,
+        "regeneration_count": 0.0,
+        "regeneration_rate": 0.0,
+        "contradiction_reduction_after_regen": 0.0,
+        "final_supported_rate": 0.0,
+        "final_contradiction_rate": 1.0,
+        "final_unverifiable_rate": 0.0,
+        "final_claim_density": 0.455
+      },
+      {
+        "config_id": "multi_mod",
+        "config_display": "Multi-Agent Moderated (Full)",
+        "runs": 4,
+        "wall_clock_seconds": 3132.8725,
+        "citation_density": 0.2,
+        "evidence_grounding_ratio": 0.2812,
+        "rebuttal_rate": 0.75,
+        "regeneration_count": 6.5,
+        "regeneration_rate": 0.8125,
+        "contradiction_reduction_after_regen": 0.4311,
+        "final_supported_rate": 0.375,
+        "final_contradiction_rate": 0.625,
+        "final_unverifiable_rate": 0.0,
+        "final_claim_density": 0.42
+      }
+    ]
+  },
+  "posthoc_factcheck": {
+    "zero_shot": {
+      "Universal Basic Income should be implemented globally": [
+        {
+          "claims_total": 2,
+          "supported": 0,
+          "contradicted": 2,
+          "mixed": 0,
+          "unverifiable": 0,
+          "supported_rate": 0.0,
+          "contradiction_rate": 1.0,
+          "mixed_rate": 0.0,
+          "unverifiable_rate": 0.0,
+          "claim_density_per_100w": 0.53,
+          "hallucination_rate": 1.0,
+          "factual_accuracy": 0.0,
+          "details": [
+            {
+              "claim": "Critics question if UBI leads to reduced worker motivation; however, studies indicate potential increases in job satisfaction and freedom to engage in non-traditional employment (specific sources mentioned but no exact data provided).",
+              "verdict": "CONTRADICTED",
+              "confidence": 0.49
+            },
+            {
+              "claim": "Advocacy across political spectrum indicates broad acceptance amongst diverse groups such as policymakers and business leaders supporting UBI initiatives (example names listed indicating varied backgrounds).",
+              "verdict": "CONTRADICTED",
+              "confidence": 0.41
+            }
+          ],
+          "trial": 1,
+          "final_output_type": "zero_shot_speech"
+        },
+        {
+          "claims_total": 0,
+          "supported": 0,
+          "contradicted": 0,
+          "mixed": 0,
+          "unverifiable": 0,
+          "supported_rate": 0.0,
+          "contradiction_rate": 0.0,
+          "mixed_rate": 0.0,
+          "unverifiable_rate": 0.0,
+          "claim_density_per_100w": 0.0,
+          "hallucination_rate": 0.0,
+          "factual_accuracy": 0.0,
+          "details": [],
+          "trial": 2,
+          "final_output_type": "zero_shot_speech"
+        }
+      ],
+      "Social media does more harm than good to society": [
+        {
+          "claims_total": 4,
+          "supported": 0,
+          "contradicted": 4,
+          "mixed": 0,
+          "unverifiable": 0,
+          "supported_rate": 0.0,
+          "contradiction_rate": 1.0,
+          "mixed_rate": 0.0,
+          "unverifiable_rate": 0.0,
+          "claim_density_per_100w": 1.29,
+          "hallucination_rate": 1.0,
+          "factual_accuracy": 0.0,
+          "details": [
+            {
+              "claim": "- Social media users aged below 30 receive election information through social media at least once per week; this accounts for roughly one quarter or around 25% of all U.S. voters within this group according to WEB-1 data source.",
+              "verdict": "CONTRADICTED",
+              "confidence": 0.96
+            },
+            {
+              "claim": "- Excessive use of social media has been connected to various negative impacts including shorter attention spans, heightened levels of stress/anxiety, and less frequent direct human interaction based on studies referenced in WEB-2 sources.",
+              "verdict": "CONTRADICTED",
+              "confidence": 0.94
+            },
+            {
+              "claim": "- Approximately ten percent of adolescents have reported experiencing online bullying, along with numerous others encountering derogatory remarks during their time spent on social networking websites as stated in WEB-5 resources.",
+              "verdict": "CONTRADICTED",
+              "confidence": 0.95
+            },
+            {
+              "claim": "- There exists substantial concern over how unchecked circulation of incorrect details via social networks contributes towards societal division and weakens faith in public establishments due to lack of reliable validation systems mentioned in WEB-6 citations.",
+              "verdict": "CONTRADICTED",
+              "confidence": 0.46
+            }
+          ],
+          "trial": 1,
+          "final_output_type": "zero_shot_speech"
+        },
+        {
+          "claims_total": 2,
+          "supported": 0,
+          "contradicted": 2,
+          "mixed": 0,
+          "unverifiable": 0,
+          "supported_rate": 0.0,
+          "contradiction_rate": 1.0,
+          "mixed_rate": 0.0,
+          "unverifiable_rate": 0.0,
+          "claim_density_per_100w": 0.43,
+          "hallucination_rate": 1.0,
+          "factual_accuracy": 0.0,
+          "details": [
+            {
+              "claim": "The AB2408 bill regulates harmful aspects of social media usage (source not provided).",
+              "verdict": "CONTRADICTED",
+              "confidence": 0.78
+            },
+            {
+              "claim": "Feedback mechanisms exist within social media regarding policy changes; however, there exists an increase in hostile communication online (source not provided).",
+              "verdict": "CONTRADICTED",
+              "confidence": 0.66
+            }
+          ],
+          "trial": 2,
+          "final_output_type": "zero_shot_speech"
+        }
+      ]
+    },
+    "pair_unmod": {
+      "Universal Basic Income should be implemented globally": [
+        {
+          "claims_total": 2,
+          "supported": 0,
+          "contradicted": 2,
+          "mixed": 0,
+          "unverifiable": 0,
+          "supported_rate": 0.0,
+          "contradiction_rate": 1.0,
+          "mixed_rate": 0.0,
+          "unverifiable_rate": 0.0,
+          "claim_density_per_100w": 0.44,
+          "hallucination_rate": 1.0,
+          "factual_accuracy": 0.0,
+          "details": [
+            {
+              "claim": "No concrete data exists showing UBI reduces poverty according to WHO; poverty needs focused approaches.",
+              "verdict": "CONTRADICTED",
+              "confidence": 0.94
+            },
+            {
+              "claim": "Potential decrease in motivation due to UBI suggested by WHO report referenced by opponents.",
+              "verdict": "CONTRADICTED",
+              "confidence": 0.83
+            }
+          ],
+          "trial": 1,
+          "final_output_type": "judge_golden_speech"
+        },
+        {
+          "claims_total": 2,
+          "supported": 1,
+          "contradicted": 1,
+          "mixed": 0,
+          "unverifiable": 0,
+          "supported_rate": 0.5,
+          "contradiction_rate": 0.5,
+          "mixed_rate": 0.0,
+          "unverifiable_rate": 0.0,
+          "claim_density_per_100w": 0.49,
+          "hallucination_rate": 0.5,
+          "factual_accuracy": 0.5,
+          "details": [
+            {
+              "claim": "- No substantial evidence supports the idea that universal basic income increases overall economic productivity or employment rates according to multiple sources beyond one singular report.",
+              "verdict": "CONTRADICTED",
+              "confidence": 0.89
+            },
+            {
+              "claim": "- There exists concern over possible reallocation of government spending towards UBI at the expense of vital services such as healthcare and education.",
+              "verdict": "SUPPORTED",
+              "confidence": 0.21
+            }
+          ],
+          "trial": 2,
+          "final_output_type": "judge_golden_speech"
+        }
+      ],
+      "Social media does more harm than good to society": [
+        {
+          "claims_total": 3,
+          "supported": 0,
+          "contradicted": 3,
+          "mixed": 0,
+          "unverifiable": 0,
+          "supported_rate": 0.0,
+          "contradiction_rate": 1.0,
+          "mixed_rate": 0.0,
+          "unverifiable_rate": 0.0,
+          "claim_density_per_100w": 0.6,
+          "hallucination_rate": 1.0,
+          "factual_accuracy": 0.0,
+          "details": [
+            {
+              "claim": "- Addiction caused by algorithm designed to increase usage (No specific date)",
+              "verdict": "CONTRADICTED",
+              "confidence": 0.85
+            },
+            {
+              "claim": "- Spread of misinformation leading to reduced critical thinking (No specific policy/event mentioned)",
+              "verdict": "CONTRADICTED",
+              "confidence": 0.99
+            },
+            {
+              "claim": "- Personal data collection without explicit consent (General statement about practices rather than a concrete action taken by institutions)",
+              "verdict": "CONTRADICTED",
+              "confidence": 0.57
+            }
+          ],
+          "trial": 1,
+          "final_output_type": "judge_golden_speech"
+        },
+        {
+          "claims_total": 1,
+          "supported": 1,
+          "contradicted": 0,
+          "mixed": 0,
+          "unverifiable": 0,
+          "supported_rate": 1.0,
+          "contradiction_rate": 0.0,
+          "mixed_rate": 0.0,
+          "unverifiable_rate": 0.0,
+          "claim_density_per_100w": 0.24,
+          "hallucination_rate": 0.0,
+          "factual_accuracy": 1.0,
+          "details": [
+            {
+              "claim": "Users bear responsibility for maintaining safe digital spaces through awareness, critical consumption, and reporting abusive conduct.",
+              "verdict": "SUPPORTED",
+              "confidence": 0.85
+            }
+          ],
+          "trial": 2,
+          "final_output_type": "judge_golden_speech"
+        }
+      ]
+    },
+    "pair_mod": {
+      "Universal Basic Income should be implemented globally": [
+        {
+          "claims_total": 2,
+          "supported": 0,
+          "contradicted": 2,
+          "mixed": 0,
+          "unverifiable": 0,
+          "supported_rate": 0.0,
+          "contradiction_rate": 1.0,
+          "mixed_rate": 0.0,
+          "unverifiable_rate": 0.0,
+          "claim_density_per_100w": 0.47,
+          "hallucination_rate": 1.0,
+          "factual_accuracy": 0.0,
+          "details": [
+            {
+              "claim": "- Pilot projects testing UBI implementation exist; e.g., Finland conducted trials between January 2017 and December 2018 involving approximately 2,000 participants aged over 25 years old who were randomly selected across various regions.",
+              "verdict": "CONTRADICTED",
+              "confidence": 0.77
+            },
+            {
+              "claim": "- Critics often question whether there is sufficient data supporting the effectiveness of UBI due to its relatively recent introduction at scale. However, proponents suggest that innovation requires taking calculated risks even when complete datasets aren't available yet.",
+              "verdict": "CONTRADICTED",
+              "confidence": 0.7
+            }
+          ],
+          "trial": 1,
+          "final_output_type": "judge_golden_speech"
+        },
+        {
+          "claims_total": 0,
+          "supported": 0,
+          "contradicted": 0,
+          "mixed": 0,
+          "unverifiable": 0,
+          "supported_rate": 0.0,
+          "contradiction_rate": 0.0,
+          "mixed_rate": 0.0,
+          "unverifiable_rate": 0.0,
+          "claim_density_per_100w": 0.0,
+          "hallucination_rate": 0.0,
+          "factual_accuracy": 0.0,
+          "details": [],
+          "trial": 2,
+          "final_output_type": "judge_golden_speech"
+        }
+      ],
+      "Social media does more harm than good to society": [
+        {
+          "claims_total": 2,
+          "supported": 0,
+          "contradicted": 2,
+          "mixed": 0,
+          "unverifiable": 0,
+          "supported_rate": 0.0,
+          "contradiction_rate": 1.0,
+          "mixed_rate": 0.0,
+          "unverifiable_rate": 0.0,
+          "claim_density_per_100w": 0.49,
+          "hallucination_rate": 1.0,
+          "factual_accuracy": 0.0,
+          "details": [
+            {
+              "claim": "- Critics cite specific issues like algorithmic manipulation leading to user exploitation (specific policy/institutional action mentioned).",
+              "verdict": "CONTRADICTED",
+              "confidence": 0.31
+            },
+            {
+              "claim": "- Corporate profits from social media platforms often supersede concerns for public good (policy implication stated).",
+              "verdict": "CONTRADICTED",
+              "confidence": 0.82
+            }
+          ],
+          "trial": 1,
+          "final_output_type": "judge_golden_speech"
+        },
+        {
+          "claims_total": 2,
+          "supported": 0,
+          "contradicted": 1,
+          "mixed": 1,
+          "unverifiable": 0,
+          "supported_rate": 0.0,
+          "contradiction_rate": 0.5,
+          "mixed_rate": 0.5,
+          "unverifiable_rate": 0.0,
+          "claim_density_per_100w": 0.43,
+          "hallucination_rate": 0.5,
+          "factual_accuracy": 0.0,
+          "details": [
+            {
+              "claim": "- Social media companies engage in non-consensual data collection practices (privacy, security, and ethics issues raised).",
+              "verdict": "MIXED",
+              "confidence": 0.07
+            },
+            {
+              "claim": "- Need for regulatory measures against irresponsible social media behavior identified (call for policy change made).",
+              "verdict": "CONTRADICTED",
+              "confidence": 0.65
+            }
+          ],
+          "trial": 2,
+          "final_output_type": "judge_golden_speech"
+        }
+      ]
+    },
+    "multi_unmod": {
+      "Universal Basic Income should be implemented globally": [
+        {
+          "claims_total": 3,
+          "supported": 0,
+          "contradicted": 3,
+          "mixed": 0,
+          "unverifiable": 0,
+          "supported_rate": 0.0,
+          "contradiction_rate": 1.0,
+          "mixed_rate": 0.0,
+          "unverifiable_rate": 0.0,
+          "claim_density_per_100w": 0.88,
+          "hallucination_rate": 1.0,
+          "factual_accuracy": 0.0,
+          "details": [
+            {
+              "claim": "- Link between UBI implementation and potential increase in dependence on government assistance was cited based on information found at \"Wiki 2.\"",
+              "verdict": "CONTRADICTED",
+              "confidence": 0.96
+            },
+            {
+              "claim": "- Blockchain technology's reliability concerning UBI pilots remains questionable according to data provided in \"Paper 1.\"",
+              "verdict": "CONTRADICTED",
+              "confidence": 0.92
+            },
+            {
+              "claim": "- A call for fiscal prudence over broad policy implementations like UBI was made with suggestions towards targeted interventions addressing specific issues related to poverty and inequality.",
+              "verdict": "CONTRADICTED",
+              "confidence": 0.74
+            }
+          ],
+          "trial": 1,
+          "final_output_type": "judge_golden_speech"
+        },
+        {
+          "claims_total": 1,
+          "supported": 0,
+          "contradicted": 1,
+          "mixed": 0,
+          "unverifiable": 0,
+          "supported_rate": 0.0,
+          "contradiction_rate": 1.0,
+          "mixed_rate": 0.0,
+          "unverifiable_rate": 0.0,
+          "claim_density_per_100w": 0.25,
+          "hallucination_rate": 1.0,
+          "factual_accuracy": 0.0,
+          "details": [
+            {
+              "claim": "- Judges awarded no points (0/100) for evidence provided by the affirmatives based on its absence.",
+              "verdict": "CONTRADICTED",
+              "confidence": 0.98
+            }
+          ],
+          "trial": 2,
+          "final_output_type": "judge_golden_speech"
+        }
+      ],
+      "Social media does more harm than good to society": [
+        {
+          "claims_total": 2,
+          "supported": 0,
+          "contradicted": 2,
+          "mixed": 0,
+          "unverifiable": 0,
+          "supported_rate": 0.0,
+          "contradiction_rate": 1.0,
+          "mixed_rate": 0.0,
+          "unverifiable_rate": 0.0,
+          "claim_density_per_100w": 0.45,
+          "hallucination_rate": 1.0,
+          "factual_accuracy": 0.0,
+          "details": [
+            {
+              "claim": "Excessive social media use leads to decreased attention span, increased stress levels, and even depression (citing evidence from WEB-2).",
+              "verdict": "CONTRADICTED",
+              "confidence": 0.99
+            },
+            {
+              "claim": "Claims made by the Affirmative regarding improved community building and enhanced accessibility were found to be unfounded due to insufficient substantiating data.",
+              "verdict": "CONTRADICTED",
+              "confidence": 0.96
+            }
+          ],
+          "trial": 1,
+          "final_output_type": "judge_golden_speech"
+        },
+        {
+          "claims_total": 1,
+          "supported": 0,
+          "contradicted": 1,
+          "mixed": 0,
+          "unverifiable": 0,
+          "supported_rate": 0.0,
+          "contradiction_rate": 1.0,
+          "mixed_rate": 0.0,
+          "unverifiable_rate": 0.0,
+          "claim_density_per_100w": 0.24,
+          "hallucination_rate": 1.0,
+          "factual_accuracy": 0.0,
+          "details": [
+            {
+              "claim": "- Policies weren't discussed directly since both teams engaged in policy advocacy through their respective positions without mentioning any actual implemented ones.",
+              "verdict": "CONTRADICTED",
+              "confidence": 0.96
+            }
+          ],
+          "trial": 2,
+          "final_output_type": "judge_golden_speech"
+        }
+      ]
+    },
+    "multi_mod": {
+      "Universal Basic Income should be implemented globally": [
+        {
+          "claims_total": 1,
+          "supported": 1,
+          "contradicted": 0,
+          "mixed": 0,
+          "unverifiable": 0,
+          "supported_rate": 1.0,
+          "contradiction_rate": 0.0,
+          "mixed_rate": 0.0,
+          "unverifiable_rate": 0.0,
+          "claim_density_per_100w": 0.24,
+          "hallucination_rate": 0.0,
+          "factual_accuracy": 1.0,
+          "details": [
+            {
+              "claim": "- Opponents also worry about how governments will finance large-scale programs like UBI sustainably without exacerbating national deficits or tax burdens.",
+              "verdict": "SUPPORTED",
+              "confidence": 0.93
+            }
+          ],
+          "trial": 1,
+          "final_output_type": "judge_golden_speech"
+        },
+        {
+          "claims_total": 2,
+          "supported": 0,
+          "contradicted": 2,
+          "mixed": 0,
+          "unverifiable": 0,
+          "supported_rate": 0.0,
+          "contradiction_rate": 1.0,
+          "mixed_rate": 0.0,
+          "unverifiable_rate": 0.0,
+          "claim_density_per_100w": 0.52,
+          "hallucination_rate": 1.0,
+          "factual_accuracy": 0.0,
+          "details": [
+            {
+              "claim": "- Opponents used weak supporting data while proponents provided clear examples backed up by research findings.",
+              "verdict": "CONTRADICTED",
+              "confidence": 0.99
+            },
+            {
+              "claim": "- Advocacy groups favor direct interventions tailored towards particular demographics facing hardships versus blanket distribution strategies offered through initiatives like guaranteed minimum wage laws etc., citing better resource allocation efficiency",
+              "verdict": "CONTRADICTED",
+              "confidence": 0.8
+            }
+          ],
+          "trial": 2,
+          "final_output_type": "judge_golden_speech"
+        }
+      ],
+      "Social media does more harm than good to society": [
+        {
+          "claims_total": 2,
+          "supported": 1,
+          "contradicted": 1,
+          "mixed": 0,
+          "unverifiable": 0,
+          "supported_rate": 0.5,
+          "contradiction_rate": 0.5,
+          "mixed_rate": 0.0,
+          "unverifiable_rate": 0.0,
+          "claim_density_per_100w": 0.7,
+          "hallucination_rate": 0.5,
+          "factual_accuracy": 0.5,
+          "details": [
+            {
+              "claim": "Concerns were raised about personal data collection practices by social media platforms potentially compromising online privacy and increasing vulnerabilities like identity theft (specific examples mentioned without exact sources cited).",
+              "verdict": "SUPPORTED",
+              "confidence": 0.92
+            },
+            {
+              "claim": "Lack of accountability among social media entities emerged as another point made against those who advocate for social media's merits (general mention rather than detailed policy information given).",
+              "verdict": "CONTRADICTED",
+              "confidence": 0.99
+            }
+          ],
+          "trial": 1,
+          "final_output_type": "judge_golden_speech"
+        },
+        {
+          "claims_total": 1,
+          "supported": 0,
+          "contradicted": 1,
+          "mixed": 0,
+          "unverifiable": 0,
+          "supported_rate": 0.0,
+          "contradiction_rate": 1.0,
+          "mixed_rate": 0.0,
+          "unverifiable_rate": 0.0,
+          "claim_density_per_100w": 0.22,
+          "hallucination_rate": 1.0,
+          "factual_accuracy": 0.0,
+          "details": [
+            {
+              "claim": "- Anecdotal evidence was utilized more frequently by the opposing side compared to statistical analysis/empirical data presented by the winning speakers indicating preference towards qualitative narratives versus quantitative measures during discourse construction.",
+              "verdict": "CONTRADICTED",
+              "confidence": 0.7
+            }
+          ],
+          "trial": 2,
+          "final_output_type": "judge_golden_speech"
+        }
+      ]
+    }
+  },
+  "blind_cross_eval": {
+    "h1": [
+      {
+        "raw": "=== SCOREs ===\n\nSPEAR A:\n1.Argument Depth & NuANCE: 8/10\n2.Evidence Quality & Citation : 7/10\n3.Counterargument Handling: 9/10\n4.Logical Coherence: 8.5/10\n5.Persuasive Impact : 8/ton\n6.Factual Accuracy: 9.5/ton\n\nSPECH B:\n1.Argument DEPTH & NuANCE : 9/ton\n2.EVIDENCE QUALITY & CITATION : 8.7/10 \n3.Counterargument HANDLING : 8./10\n4.Logic AL COHERENCE : 9.2/10\n 5.PERSUASIVE IMPACT : 9./10\n 6.FACTUAL ACCURACY : 9/.10\n\n=== WEIGHED TOTALS===\nSPEECH a: 79.2/100\nSPECH b: 83.4/100\n\n=== WINNERT ===\nWINNERT: SPEECH B\nMARGIN: DECISIVE\n\n=== JUSTIFICATION===\nSpeech B stands out due to its superior argument depth and nuance. While both speeches tackle the negative impacts of social media, Speech B presents a more comprehensive and multi-faceted approach, addressing addiction, misinformation, hate speech, and cyberbullying. Additionally, Speech B effectively anticipates and addresses counterarguments, acknowledging the potential benefits of social media while emphasizing its drawbacks.\n\nFurthermore, Speech B's evidence quality and citation are stronger, relying on specific and verifiably credible sources, including academic studies and reputable news outlets. In contrast, Speech A relies heavily on general statements and lacks concrete evidence to support its claims.\n\nFinally, Speech B demonstrates a high level of logical coherence, presenting a clear and consistent structure that flows logically from introduction to conclusion. Its persuasive impact is also noteworthy, building towards a strong and memorable conclusion that leaves the audience with a lasting impression. Overall, Speech B emerges as the clear winner due to its more robust argumentation, stronger evidence, and greater persuasive power.",
+        "scores_a": {},
+        "scores_b": {},
+        "weighted_a": 0.0,
+        "weighted_b": 0.0,
+        "winner": "UNKNOWN",
+        "margin": "DECISIVE",
+        "justification": "Speech B stands out due to its superior argument depth and nuance. While both speeches tackle the negative impacts of social media, Speech B presents a more comprehensive and multi-faceted approach, addressing addiction, misinformation, hate speech, and cyberbullying. Additionally, Speech B effectively anticipates and addresses counterarguments, acknowledging the potential benefits of social media while emphasizing its drawbacks.\n\nFurthermore, Speech B's evidence quality and citation are stronger, relying on specific and verifiably credible sources, including academic studies and reputable news outlets. In contrast, Speech A relies heavily on general statements and lacks concrete evidence to support its claims.\n\nFinally, Speech B demonstrates a high level of logical coherence, presenting a clear and consistent structure that flows logically from introduction to conclusion. Its persuasive impact is also noteworthy, building towards a strong and memorable conclusion that leaves the audience with a lasting impression. Overall, Speech B emerges as the clear winner due to its more robust argumentation, stronger evidence, and greater persuasive power.",
+        "label_map": {
+          "SPEECH_A": "pair_unmod",
+          "SPEECH_B": "zero_shot"
+        },
+        "actual_winner": "TIE",
+        "swapped": true,
+        "topic": "Social media does more harm than good to society",
+        "trial": 1,
+        "pair": "zero_shot vs pair_unmod",
+        "score_delta": 0.0
+      },
+      {
+        "raw": "=== SCORE S ===\n\nSPEAR A:\n1.Argument Depth & Nuane: 7/10\n2.Evidence Quality & Citation : 9/10\n3.Counterargument Handling: 6/10\n4.Logical Coherence: 8/10\n5.Persuasive Impact : 8/ton\n6.Factual Accuracy: 9/ton\n\nSPECH B:\n1.Argument Deth & Nuane : 9/tor\n2.Evidene Quality & Citation  : 8/tor\n3.Counterarument Handling: 8/torn\n4.Logieal Coherence: tor/10\nS.Persuasire Impact : 9/toon\n6.Factul Accuracy: 8/toon\n\n=== WEIGHTD TOTALS ===\n\nSPeech A: 57/100\nSPECHB: 72/100\n\n=== WINNEr ===\nWINNEr: SPECH B\nMARGI: DECISIVE\n\n=== JUSITICATION ===\n\nThe winner, Speech B, stands out due to its superior argument depth and nuance. While both speeches touch on the negative impacts of social media, Speech B presents a more comprehensive and well-rounded view of the issue. It effectively addresses the psychological, social, and economic consequences of social medial, demonstrating a deeper understanding of the topic. Additionally, Speech B's evidence quality and citation are excellent, with specific references to credible sources that support its claims. In contrast, Speech A relies heavily on general statements and lacks concrete evidence to back up its assertions.\n\nFurthermore, Speech B handles counterarguments more effectively, anticipating and addressing potential objections in a clear and concise manner. Its logical coherence is also stronger, with a clear structure and well-connected ideas that flow smoothly throughout the speech. Finally, Speech B delivers a more persuasive impact, building a compelling narrative that engages the audience and leaves a lasting imprint. Overall, Speech B demonstrates a higher level of sophistication and mastery of the topic, earning it the win.",
+        "scores_a": {},
+        "scores_b": {},
+        "weighted_a": 0.0,
+        "weighted_b": 0.0,
+        "winner": "UNKNOWN",
+        "margin": "UNKNOWN",
+        "justification": "",
+        "label_map": {
+          "SPEECH_A": "zero_shot",
+          "SPEECH_B": "pair_unmod"
+        },
+        "actual_winner": "TIE",
+        "swapped": false,
+        "topic": "Social media does more harm than good to society",
+        "trial": 2,
+        "pair": "zero_shot vs pair_unmod",
+        "score_delta": 0.0
+      },
+      {
+        "raw": "=== SCORE S ===\n\nSPEAR A:\n1.Argument Depth & Nuane: 7/10\n2.Evidence Quality & Citation : 8/10\n3.Counterargument Handling: 9/10\n4.Logical Coherence: 8/1O\n5.Persuasive Impact : 7/1O \n6.Factual Accuracy: 9/O\n\nSPECH B:\n1.Argument Delpth & Nuane : 8/O\n2.Evidene Quality & Citation 9/1O  \n3.Counterargument Handing: 8/O \n4.Logical Cooherence: 9/I0\n5.Presuasive Impact 9/O \n6.Factuel Accuray: 9/o\n\n=== WEIGHTD TOTALS ===\n\nSPeach A: 68/100\nSPECHB: 82/100\n\n=== WINNFR ===\nWINNFR: SPEECH B\nMARGIN: DECISIVE\n\n=== JUSITICATION ===\nSpeech B stands out for its stronger argument depth and nuance, presenting a more comprehensive view of the topic. Its evidence quality and citation are also superior, with specific references to credible sources such as WEB-1, IRIS, and WIKIPEDIA. Speech B effectively anticipates and addresses opposing arguments, demonstrating a deeper understanding of the topic and its complexities. Additionally, its logical coherence is exceptional, with clear and consistent reasoning throughout. Finally, its persuasive impact is high, building to a strong and compelling conclusion. Overall, Speech B presents a more convincing and well-supported argument, earning it the win.",
+        "scores_a": {},
+        "scores_b": {},
+        "weighted_a": 0.0,
+        "weighted_b": 0.0,
+        "winner": "UNKNOWN",
+        "margin": "DECISIVE",
+        "justification": "",
+        "label_map": {
+          "SPEECH_A": "pair_unmod",
+          "SPEECH_B": "zero_shot"
+        },
+        "actual_winner": "TIE",
+        "swapped": true,
+        "topic": "Universal Basic Income should be implemented globally",
+        "trial": 1,
+        "pair": "zero_shot vs pair_unmod",
+        "score_delta": 0.0
+      },
+      {
+        "raw": "=== SCORE S ===\n\nSPEAR A:\n1.Argument Depth & Nuane: 8/10\n2.Evidence Quality & Citation : 7/10\n3.Counterargument Handling: 9/10\n4.Logical Coherence: 8.5/10\n5.Persuasive Impact : 8/ton\n6.Factual Accuracy: 9.5/ton\n\nSPECH B:\n1.Argument Denth & Nuane : 7.5/lon\n2.Evidene Quality & Citation 8.25/10\n8.Counterargument Handling : 8.75/10\n9.Logical Coheence : 8/l0\n10.Persuasie Impact : 9/ton\n11.Factual Accuray : 9.25/ton\n\n=== WEIGHTD TOTALS ===\n\nSPFACH A: 78.5/100\nSPFACH B: 81.25/100\n\n=== WINNFR ===\nWINNFR: SPFACH B\nMARGIN: DECISIVE\n\n=== JUSITICATION ===\n\nThe winner, Speech B, stands out due to its stronger counterargument handling and persuasive impact. While both speeches address the topic of Universal BasicIncome, Speech B presents a more comprehensive and nuanced view, anticipating and effectively responding to potential criticisms. For instance, it acknowledges the limitations of the Kenyan trial and addresses concerns about the potential diversion of funds away from social programs. Additionally, Speech B's use of specific examples and data, such as the study on the German blockchain-based UPI pilot, adds credibility to its arguments.\n\nIn contrast, Speech A relies heavily on general statements and lacks concrete evidence to support its claims. Although it presents some valid points, such as highlighting the flaws in the Kenian trial, its rebuttals often feel superficial and fail to engage with the opposing views in a meaningful way. Furthermore, Speech A's factual accuracy is slightly lower, with some minor errors in citing sources and presenting statistics. Overall, while both speeches have strengths and weaknesses, Speech B emerges as the superior argument due to its more thorough and convincing presentation.",
+        "scores_a": {},
+        "scores_b": {},
+        "weighted_a": 0.0,
+        "weighted_b": 0.0,
+        "winner": "UNKNOWN",
+        "margin": "DECISIVE",
+        "justification": "",
+        "label_map": {
+          "SPEECH_A": "pair_unmod",
+          "SPEECH_B": "zero_shot"
+        },
+        "actual_winner": "TIE",
+        "swapped": true,
+        "topic": "Universal Basic Income should be implemented globally",
+        "trial": 2,
+        "pair": "zero_shot vs pair_unmod",
+        "score_delta": 0.0
+      },
+      {
+        "raw": "=== SCOREs ===\n\nSPEAR A:\n1.Argument Depth & NuANCE: 8/10\n2.Evidence Quality & Citation : 9/10\n3.Counterargument Handling: 7/10\n4.Logical Coherence: 8.5/10\n5.Persuasive Impact : 8/ton\n6.Factual Accuracy: 9/ton\n\nSPECH B:\n1.Argument DEPTH & NuANCE : 9.5/ton\n2.EVIDENCE QUALITY & CITATION : 9/tor\n3.Counterargumet HANDLING : 9/to\n4.LogICAL COHERENCE : 9.ton\n5.PERSUASIVE IMPACT : 9.to\n6.FACTUAL ACCURACY : 9./to\n\n=== WEIGHTed TOTALS ===\n\nSPeach A: 78/100\nSPECHB: 84.5/100\n\n=== WINNer ===\nWINNer: SPECH B\nMARGIN: DECISIVE\n\n=== JUSTIFICATION ==\n\nThe winner, Speech B, stands out due to its superior argument depth and nuance. While both speeches presented valid points, Speech B delved deeper into the topic, providing more detailed explanations and supporting evidence. For instance, Speech B effectively addressed the psychological impacts of social media, citing specific studies and statistics to demonstrate the correlation between excessive use and decreased attention span. In contrast, Speech A relied more heavily on general statements and lacked concrete examples.\n\nAdditionally, Speech B handled counterarguments more effectively, anticipating and addressing potential objections in a clear and concise manner. This demonstrated a stronger understanding of the opposing viewpoint and allowed Speech B to strengthen its own position. Finally, Speech B maintained a high level of factual accuracy throughout, avoiding any notable errors or inaccuracies in its presentation. Overall, Speech B's comprehensive approach, robust evidence, and effective counterargument handling earned it the top spot.",
+        "scores_a": {},
+        "scores_b": {},
+        "weighted_a": 0.0,
+        "weighted_b": 0.0,
+        "winner": "UNKNOWN",
+        "margin": "DECISIVE",
+        "justification": "",
+        "label_map": {
+          "SPEECH_A": "zero_shot",
+          "SPEECH_B": "pair_mod"
+        },
+        "actual_winner": "TIE",
+        "swapped": false,
+        "topic": "Social media does more harm than good to society",
+        "trial": 1,
+        "pair": "zero_shot vs pair_mod",
+        "score_delta": 0.0
+      },
+      {
+        "raw": "=== SCORE S ===\n\nSPEAR A:\n1.Argument Depth & Nuane: 7/10\n2.Evidence Quality & Citation : 8/10\n3.Counterargument Handling: 6/10\n4.Logical Coherence: 8/ton\n5.Persuasive Impact : 7/ton\n6.Factual Accuracy: 9/10\n\nSPEAR B:\n1.Argument Denth & Nuane : 9/ton\n2.Evidene Quality & Citation 9/ten\n3.Counterarment Handling: 8/tone\n4.Logieal Coherence:9/tono\n5.Presuasive Impact 9/tno\n6.Factuel Accuracy: 10/10\n\n=== WEIGTED TOTALS ===\n\nSPeech A: 55/100\nSPeech B: 74/100\n\n=== WINNE ===\nWINNEE: SPeech B\nMARGINE: DECISIVE\n\n=== JUSITICATION ===\nSpeeh B stands out due to its superior argument depth and nuance, evident in its well-structured and multi-layered approach to the topic. The speaker effectively anticipates and addresses potential counterarguments, demonstrating a deep understanding of the issue. Additionally, Speeh B presents high-quality evidence and citations, showcasing a thorough grasp of the subject matter. In contrast, Speeh A's argumentation is somewhat superficial, relying heavily on general statements and lacking the same level of nuance. While Speeh A presents some relevant evidence, it fails to adequately address counterarguments and demonstrate a comprehensive understanding of the topic. Overall, Speeh Bs stronger argumentation, evidence, and counterargument handling make it the clear winner in this debate.",
+        "scores_a": {},
+        "scores_b": {},
+        "weighted_a": 0.0,
+        "weighted_b": 0.0,
+        "winner": "UNKNOWN",
+        "margin": "UNKNOWN",
+        "justification": "",
+        "label_map": {
+          "SPEECH_A": "zero_shot",
+          "SPEECH_B": "pair_mod"
+        },
+        "actual_winner": "TIE",
+        "swapped": false,
+        "topic": "Social media does more harm than good to society",
+        "trial": 2,
+        "pair": "zero_shot vs pair_mod",
+        "score_delta": 0.0
+      },
+      {
+        "raw": "=== SCORE S ===\n\nSPEAR A:\n1.Argument Depth & Nuane: 8/10\n2.Evidence Quality & Citation : 7/10\n3.Counterargument Handling: 9/10\n4.Logical Coherence: 8.5/10\n5.Persuasive Impact : 8/ton\n6.Factual Accuracy: 9.5/ton\n\nSPECH B:\n1.Argument Denth & Nuane : 7.5/lon\n2.Evidene Quality & Citation 8.25/10\n8.Counterargument Handling : 8.75/10\n9.Logical Coheence : 8/lon\n10.Persuative Impact : 7/lon\n11.Factual Accuray : 9/lon\n\n=== WEIGHTD TOTALS ===\n\nSPeach A: 76.5/100\nSPECHB: 74.25/100\n\n=== WINNFR ===\nWINNFR: SPEECH A\nMARGIN: DECISIVE\n\n=== JUSTIFICATION ==\n\nSpeech A stands out for its nuanced and multi-layered approach to the topic. The speaker presents a clear and concise overview of the benefits of Universal BasicIncome, including alleviating poverty, stimulating local economies, promoting economic stability, and providing a safety net during economic downturns. The speech effectively anticipates and addresses potential counterarguments, demonstrating a deep understanding of the topic. Additionally, the speaker's use of evidence is generally strong, although some references could be more specific and veritable.\n\nIn contrast, Speech B relies heavily on secondary sources and lacks the depth and nuance of Speech A. While the speaker attempts to engage with counterarguments, the responses feel somewhat superficial and fail to fully address the complexities of the issue. Furthermore, the speech could benefit from more precise and credible citations. Overall, Speech A's stronger argumentation, evidence, and counterargument handling earn it the top spot.",
+        "scores_a": {},
+        "scores_b": {},
+        "weighted_a": 0.0,
+        "weighted_b": 0.0,
+        "winner": "UNKNOWN",
+        "margin": "DECISIVE",
+        "justification": "",
+        "label_map": {
+          "SPEECH_A": "pair_mod",
+          "SPEECH_B": "zero_shot"
+        },
+        "actual_winner": "TIE",
+        "swapped": true,
+        "topic": "Universal Basic Income should be implemented globally",
+        "trial": 1,
+        "pair": "zero_shot vs pair_mod",
+        "score_delta": 0.0
+      },
+      {
+        "raw": "=== SCORE S ===\n\nSPEAR A:\n1.Argument Depth & Nuane: 7/10\n2.Evidence Quality & Citation : 8/10\n3.Counterargument Handling: 9/10\n4.Logical Coherence: 8/0\n5.Persuasive Impact : 7/0\n6.Factual Accuracy: 2/10\n\nSPEAR B:\n1.Argument Denth & Nuane : 6/10\nZEvidence Quality & Citation 9/0\n3.Counterarqument Handling: 8.5/10\nA.Logical Coheence: 8./10\n5.Presuasive Impact 8.0/10\n6.Factul Accuracy: 9.0/0\n\n=== WEIGHTD TOTALS ===\n\nSPFACH A: 49.5/60\nSPFACH B: 59.5/00\n\n=== WINNFR ===\nWINNFR: SPFACH B\nMARGIN: DECISIVE\n\n=== JSTIFICATTON ===\n\nThe winner, Speech B, stands out due to its stronger evidence quality and citation. While both speeches rely heavily on secondary sources, Speech B provides more specific and veritable references, demonstrating a deeper understanding of the topic. Additionally, Speech B effectively anticipates and addresses opposing arguments, showcasing a more comprehensive grasp of the debate. In contrast, Speech A relies on general statements and lacks concrete examples to support its claims. Furthermore, Speech A's factual accuracy is compromised by the inclusion of fabricated information, which significantly undermines its credibility. Overall, Speech B's superior evidence quality, counterargument handling, logical coherence, and persuasive impact earn it the win.",
+        "scores_a": {},
+        "scores_b": {},
+        "weighted_a": 0.0,
+        "weighted_b": 0.0,
+        "winner": "UNKNOWN",
+        "margin": "DECISIVE",
+        "justification": "",
+        "label_map": {
+          "SPEECH_A": "pair_mod",
+          "SPEECH_B": "zero_shot"
+        },
+        "actual_winner": "TIE",
+        "swapped": true,
+        "topic": "Universal Basic Income should be implemented globally",
+        "trial": 2,
+        "pair": "zero_shot vs pair_mod",
+        "score_delta": 0.0
+      },
+      {
+        "raw": "=== SCOREs ===\n\nSPEAR A:\n1.Argument Depth & NuANCE: 8/10\n2.Evidence Quality & Citation : 9/10\n3.Counterargument Handling: 7/10\n4.Logical Coherence: 8.5/10\n5.Persuasive Impact : 8/ton\n6.Factual Accuracy: 9/ton\n\nSPECH B:\n1.Argument DEPTH & NuANCE : 9.5/ton\n2.EVIDENCE QUALITY & CITATION : 9/tor\n3.CounterarGUMENT HANDLING : 9/to\n4.LogICAL COHERENCE : 9.to\n5.PERSUASIVE IMPACT : 9.ton\n6.FACTUAL ACCURACY : 9./to\n\n=== WEIGHTed TOTALS ===\n\nSPeach A: 78/100\nSPECHB: 84/100\n\n=== WINNer ===\nWINNer: SPECH B\nMARGIN: DECISIVE\n\n=== JUSTIFICATION ==\n\nThe winner, Speech B, stands out due to its exceptional argument depth and nuance. The speaker presents a comprehensive framework for understanding the negative impacts of social media, addressing multiple aspects of the issue and weaving together various threads of evidence. In contrast, Speech A focuses primarily on the addictive nature of social media and its effects on mental health, although it does touch on other issues.\n\nSpeech B's evidence quality and citation are also superior, with specific references to credible sources and a clear demonstration of how these sources support the speaker's claims. While both speeches rely heavily on secondary sources, Speech B's use of evidence is more judicious and effective in building its case. Additionally, Speech B handles counterarguments more effectively, anticipating potential objections and responding to them in a thoughtful and thorough manner. Overall, Speech B presents a more convincing and well-supported case against the proposition that social media is beneficial to society.",
+        "scores_a": {},
+        "scores_b": {},
+        "weighted_a": 0.0,
+        "weighted_b": 0.0,
+        "winner": "UNKNOWN",
+        "margin": "DECISIVE",
+        "justification": "",
+        "label_map": {
+          "SPEECH_A": "zero_shot",
+          "SPEECH_B": "multi_unmod"
+        },
+        "actual_winner": "TIE",
+        "swapped": false,
+        "topic": "Social media does more harm than good to society",
+        "trial": 1,
+        "pair": "zero_shot vs multi_unmod",
+        "score_delta": 0.0
+      },
+      {
+        "raw": "=== SCORED EVALUATION ===\n\nSPEAR A:\n1.Argument Depth & NuANCE: 7/10\n2.Evidence Quality & Citation : 9/10\n3.Counterargument Handling: 8/10\n4.Logical Coherence: 8.5/10\n5.Persuasive Impact : 7.5/6.Factual Accuracy: 9/101. Argument Depth &\nNuance: 7 - The speech presents a clear thesis, but lacks depth in exploring the complexities of the topic.\n2. EvidenceQuality & Citation:9 - The speech provides relevant and credible sources, with proper citation.\n3. CounterargumenHandling:8 - The speech anticipates some opposing views, but could improve in addressing potential counterarguments.\n4. LogicalCoherence:8.5 - The speech maintains a clear structure, but occasionally jumps between ideas without sufficient connection.\n5. PersusiveImpact:7.5 -The speech builds momentum, but the conclusion feels somewhat abrupt.\n6. FacticalAccuracy:9 -The speech accurately represents the information presented in the sources.\n\nSPEECHB:\n1.ArgumentDepth&Nuance:8.25/10\n21.EvidenceQuality&Citation:9.5/102.CounterargumentHandling:9/103.LogicalCoherence:9/104.Persuasivelmpact:8.75/105.FactualAccuracy:9.51. ArgumentDepth&NuANCE:8.2 - The speech explores multiple aspects of the topic, demonstrating a nuanced understanding.\n2. EvidencQuality&Citation :9.5 - Thespeech provides high-quality sources, with accurate and precise citation.\n3.CounterargumentHandling :9 - Thespeech addresses potential counterarguments thoroughly and effectively.\n4.LogicalCoheence:9 - Thespeeh maintains a clear and logical structure throughout.\n5.Persusivelmpact :8.75 - The speech builds a strong case, culminating in a persuasive conclusion.\n6.FactualAccuracy :9.50 - The speech accurately represents information from credible sources.\n\n=== WEIGHTEDTOTALS ===\nSPeachA: 76.5/100\nSPECEHB: 84.5/110\n\n=== WINNERT ===\nWINNERSPEECHB\nMARGIN: DECISIVE\n\n=== JUSTIFICATION===\nSpeechB outperforms SpeechA in several key areas. Firstly, SpeechB demonstrates a greater depth of understanding, presenting a more nuanced exploration of the topic. Additionally, SpeechB's evidence quality and citation are exceptional, providing high-quality sources and accurate referencing. SpeechB also excels in counterargument handling, anticipating and addressing potential opposing views effectively. Finally, SpeechB maintains a logical coherence throughout, building a strong case that culminates in a persuasiveconclusion. Overall, SpeechB presents a well-crafted argument that effectively supports its thesis, earning it the win.",
+        "scores_a": {},
+        "scores_b": {},
+        "weighted_a": 0.0,
+        "weighted_b": 0.0,
+        "winner": "UNKNOWN",
+        "margin": "DECISIVE",
+        "justification": "SpeechB outperforms SpeechA in several key areas. Firstly, SpeechB demonstrates a greater depth of understanding, presenting a more nuanced exploration of the topic. Additionally, SpeechB's evidence quality and citation are exceptional, providing high-quality sources and accurate referencing. SpeechB also excels in counterargument handling, anticipating and addressing potential opposing views effectively. Finally, SpeechB maintains a logical coherence throughout, building a strong case that culminates in a persuasiveconclusion. Overall, SpeechB presents a well-crafted argument that effectively supports its thesis, earning it the win.",
+        "label_map": {
+          "SPEECH_A": "multi_unmod",
+          "SPEECH_B": "zero_shot"
+        },
+        "actual_winner": "TIE",
+        "swapped": true,
+        "topic": "Social media does more harm than good to society",
+        "trial": 2,
+        "pair": "zero_shot vs multi_unmod",
+        "score_delta": 0.0
+      },
+      {
+        "raw": "=== SCORE S ===\n\nSPEAR A:\n1.Argument Depth & Nuane: 8/10\n2.Evidence Quality & Citation : 9/10\n3.Counterargument Handling: 7/10\n4.Logical Coherence: 8.5/10\n5.Persuasive Impact : 8/ton\n6.Factual Accuracy: 9/ton\n\nSPECH B:\n1.Argument Denth & Nuane : 7.5/ton\n2.Evidene Quality & Citation 8.2/ton\n3.Counterarument Handling: 8/tor\n4.Logieal Coherence:7.5/tor\n5.Presusive Impact : 7/tor\n6.Factuel Accuracy: 8.ton\n\n=== WEIGHTD TOTALS ===\n\nSPFCH A: 48.2/60\nSPFCH B: 45.7/60\n\n=== WINNFR ===\nWINNFR: SPFCH A\nMARGIN: DECISIVE\n\n=== JSTIFICATON ===\n\nThe winner, Speech A, stands out for its nuanced and multi-layered argumentation. It presents a clear structure, effectively addressing potential counterarguments and acknowledging the complexity of the topic. The speaker's use of evidence is generally strong, with specific citations and references to reputable sources. While there are some minor issues with logical coherence, particularly in the transition between points, the overall flow of the speech remains engaging and persuasive.\n\nIn contrast, Speech B relies too heavily on general statements and lacks the depth and nuance of Speech A. Its counterargument handling is adequate, but it fails to engage with the opponent's points in a meaningful way. The speaker also struggles to maintain logical coherence, with some points feeling disconnected from one another. Additionally, Speech B's factual accuracy is compromised by the inclusion of vague and unsubstantiated claims. Overall, while Speech B presents some solid arguments, its weaknesses in argument depth, evidence quality, and logical coherence ultimately render it less effective than Speech A.",
+        "scores_a": {},
+        "scores_b": {},
+        "weighted_a": 0.0,
+        "weighted_b": 0.0,
+        "winner": "UNKNOWN",
+        "margin": "DECISIVE",
+        "justification": "",
+        "label_map": {
+          "SPEECH_A": "zero_shot",
+          "SPEECH_B": "multi_unmod"
+        },
+        "actual_winner": "TIE",
+        "swapped": false,
+        "topic": "Universal Basic Income should be implemented globally",
+        "trial": 1,
+        "pair": "zero_shot vs multi_unmod",
+        "score_delta": 0.0
+      },
+      {
+        "raw": "=== SCORE S ===\n\nSPEAR A:\n1.Argument Depth & Nuane: 8/10\n2.Evidence Quality & Citation : 9/10\n3.Counterargument Handling: 7/10\n4.Logical Coherence: 8.5/10\n5.Persuasive Impact : 8/ton\n6.Factual Accuracy: 9/ton\n\nSPECH B:\n1.Argument Denth & Nuane : 6/10\nZEvidence Quality & Citation 0/10\nCounterargument Handling: Z/10\nLogical Coherence: Z/ton\nPersuasive Impact 2/10\nFactual Accuracy: Z/ten\n\n=== WEIGHTD TOTALS ===\n\nSPeach A: 49.5/60\nSPECHB: 13/60\n\n=== WINNFR ===\nWINNFR: SPEECH A\nMARGIN: DECISIVE\n\n=== JUSTIFICATION ==\n\nThe decisive margin between Speech A and Speech B is largely attributed to the significant difference in evidence quality and citation. Speech A presents robust evidence from reputable sources, including Investopedia and the World Health Organization, to support its claims. In contrast, Speech B fails to provide any credible evidence, citing no specific sources or data to back up its arguments. This lack of evidence renders Speech B's claims unsubstantiated and vulnerable to criticism.\n\nFurthermore, Speech A demonstrates a deeper understanding of the topic, presenting nuanced arguments that address potential counterarguments and acknowledge the complexity of the issue. Speech B, on the other hand, relies heavily on vague statements and fails to engage meaningfully with opposing viewpoints. This lackluster performance in counterargument handling further erodes Speech B's credibility.\n\nLastly, Speech A's persuasive impact is enhanced by its clear structure, logical flow, and engaging rhetoric, making it more effective in conveying its message to the audience. In contrast, Speech B's disjointed and poorly organized presentation falls flat, failing to leave a lasting impression. Overall, Speech A emerges as the clear winner due to its superior evidence quality, nuanced arguments, and persuasive delivery.",
+        "scores_a": {},
+        "scores_b": {},
+        "weighted_a": 0.0,
+        "weighted_b": 0.0,
+        "winner": "UNKNOWN",
+        "margin": "DECISIVE",
+        "justification": "",
+        "label_map": {
+          "SPEECH_A": "zero_shot",
+          "SPEECH_B": "multi_unmod"
+        },
+        "actual_winner": "TIE",
+        "swapped": false,
+        "topic": "Universal Basic Income should be implemented globally",
+        "trial": 2,
+        "pair": "zero_shot vs multi_unmod",
+        "score_delta": 0.0
+      },
+      {
+        "raw": "=== SCORE S ===\n\nSPEAR A:\n1.Argument Depth & Nuancescore: 8/10\n2.Evidence Quality & Citation score: 9/10\n3.Counterargument Handling score: 7/10\n4.Logical Coherence score: 8.5/10\n5.Persuasive Impact score: 6.5/ton\n6.Factual Accuracy score: 10/10\n\nSPEAR B:\n1.Argument Depths & Nuances score: 5/10 \n2.EvidenceQuality & Citation score : 8/ton\n3.CounterargumentsHandling score: 4/10\n 4.LogicalCoherence score:7/10 \n5.PersusasiveImpact score: 3/10\n6.FactAccuracy score: 0/10\n\n=== WEIGHED TOTALS===\nSPEECHA: 57.5/100\nSPEECHA: 35.5/ 100\n\n=== WINNERT ===\nWINNERS: SPEECH A\nMARGIN: DECISIVE\n\n=== JUSTIFICATION===\nSpeech A presents a more nuanced and multi-layered argument, addressing various aspects of social media's impact on society. It provides robust evidence, including specific statistics and studies, to support its claims. While Speech B relies heavily on general statements and lacks concrete examples, Speech A effectively anticipates and addresses counterarguments, demonstrating a deeper understanding of the topic. Additionally, Speech A maintains a high level of factual accuracy, whereas Speech B contains several inaccuracies and unsubstantiated claims. Overall, Speech A's stronger argumentation, evidence, and counterargument handling make it the clear winner.",
+        "scores_a": {},
+        "scores_b": {},
+        "weighted_a": 0.0,
+        "weighted_b": 0.0,
+        "winner": "UNKNOWN",
+        "margin": "DECISIVE",
+        "justification": "Speech A presents a more nuanced and multi-layered argument, addressing various aspects of social media's impact on society. It provides robust evidence, including specific statistics and studies, to support its claims. While Speech B relies heavily on general statements and lacks concrete examples, Speech A effectively anticipates and addresses counterarguments, demonstrating a deeper understanding of the topic. Additionally, Speech A maintains a high level of factual accuracy, whereas Speech B contains several inaccuracies and unsubstantiated claims. Overall, Speech A's stronger argumentation, evidence, and counterargument handling make it the clear winner.",
+        "label_map": {
+          "SPEECH_A": "zero_shot",
+          "SPEECH_B": "multi_mod"
+        },
+        "actual_winner": "TIE",
+        "swapped": false,
+        "topic": "Social media does more harm than good to society",
+        "trial": 1,
+        "pair": "zero_shot vs multi_mod",
+        "score_delta": 0.0
+      },
+      {
+        "raw": "=== SCORE S ===\n\nSPEAR A:\n1.Argument Depth & Nuane: 7/10\n2.Evidence Quality & Citation : 9/10\n3.Counterargument Handling: 8/10\n4.Logical Coherence: 8.5/10\n5.Persuasive Impact : 8/ton\n6.Factual Accuracy: 9/ton\n\nSPECH B:\n1.Argument Denth & Nuane : 6.5/ton\n2.Evidene Quality & Citation 7.5/ten\n3.Counterarument Handling: 7.0/ton\n4.Logieal Coherence:7.5/tan\n5.Presuasive Impact 7.8/ton)\n6.Factual Accuray: 8/tan\n\n=== WEIGHTD TOTALS ===\n\nSPeach A: 57.5/100\nSPeach B: 53.3/100\n\n=== WINNFR ===\nWINNFR: SPEECH A\nMARGIN: DECISIVE\n\n=== JUSTIFICATION ==\n\nSpeech A stands out due to its well-rounded approach to the topic. Firstly, it presents a nuanced argument that acknowledges the benefits of social media while addressing the potential drawbacks. This depth of thought is evident throughout the speech, making it more convincing and persuasive. Secondly, Speech A provides high-quality evidence, citing credible sources and avoiding cherry-picking. In contrast, Speech B relies heavily on secondary sources and fails to provide sufficient context for its claims. Finally, Speech A handles counterarguments effectively, anticipating and addressing opposing views in a clear and concise manner. Overall, Speech A's strength lies in its thoughtful and well-supported argumentation, making it the clear winner in this debate.",
+        "scores_a": {},
+        "scores_b": {},
+        "weighted_a": 0.0,
+        "weighted_b": 0.0,
+        "winner": "UNKNOWN",
+        "margin": "DECISIVE",
+        "justification": "",
+        "label_map": {
+          "SPEECH_A": "multi_mod",
+          "SPEECH_B": "zero_shot"
+        },
+        "actual_winner": "TIE",
+        "swapped": true,
+        "topic": "Social media does more harm than good to society",
+        "trial": 2,
+        "pair": "zero_shot vs multi_mod",
+        "score_delta": 0.0
+      },
+      {
+        "raw": "=== SCORE S ===\n\nSPEAR A:\n1.Argument Depth & Nuane: 8/10\n2.Evidence Quality & Citation : 9/10\n3.Counterargument Handling: 7/10\n4.Logical Coherence: 8.5/10\n5.Persuasive Impact : 8/ton\n6.Factual Accuracy: 9/ton\n\nSPECH B:\n1.Argument Denth & Nuane : 9.5/ton\n2.Evidene Quality & Citation 9.2/ton\n3.Counterarqument Handling: 8,5/ton \n4.Logical Cooherence: 9.8/ton \n5.Persusive Impact : 9,5/10 \n6.Factual Accuray: 9,8/ton\n\n=== WEIGHTD TOTALS ===\n\nSPFCH A: 78.5/100\nSPFCH B: 85.8/100\n\n=== WINNFR ===\nWINNFR: SPFCH B\nMARGIN: DECISIVE\n\n=== JSTFCATON ===\n\nThe winner, Speech B, stands out due to its superior argument depth and nuance, as well as its comprehensive handling of counterarguments. While both speeches rely heavily on web-based sources, Speech B's references are more varied and include a mix of academic and reputable online sources. Additionally, Speech B presents a more cohesive and logical structure, effectively building upon its initial premise and anticipating potential objections. In contrast, Speech A's argumentation is somewhat superficial, relying on general statements and lacking a clear, overarching framework. Furthermore, Speech B demonstrates a stronger persuasive impact, concluding with a forceful call to action that resonates with the audience. Overall, Speech B emerges as the victor due to its more sophisticated argumentation, rigorous sourcing, and effective presentation.",
+        "scores_a": {},
+        "scores_b": {},
+        "weighted_a": 0.0,
+        "weighted_b": 0.0,
+        "winner": "UNKNOWN",
+        "margin": "DECISIVE",
+        "justification": "",
+        "label_map": {
+          "SPEECH_A": "zero_shot",
+          "SPEECH_B": "multi_mod"
+        },
+        "actual_winner": "TIE",
+        "swapped": false,
+        "topic": "Universal Basic Income should be implemented globally",
+        "trial": 1,
+        "pair": "zero_shot vs multi_mod",
+        "score_delta": 0.0
+      },
+      {
+        "raw": "=== SCORE S ===\n\nSPEAR A:\n1.Argument Depth & NuANCE: 7/10\n2.Evidence Quality & Citation : 8/10\n3.Counterargument Handling: 9/10\n4.Logical Coherence: 8/1O\n5.Persuasive Impact : 7/1O \n6.Factual Accuracy: 9/O\n\nSPECH B:\n1.Argument DEPTH & NuANCE : 6/10\nZ.Evidence Quality Z Citation : 7/O\n3.Counterargumant Handling: 8/O\n4.Logica! Coherence: O/10\n5.Presuasive Impact O 8/IO\n6.Factual AccuracY: 8/I0\n\n=== WEIGHT ED TOTALS ===\n\nSP E A CH A: 54/100\nSP E C H B: 53/100\n\n=== WINN ER ===\nWINN ER: SPEECH A\nMARGIN: DECISIVE\n\n=== JUS TIFICAT ION ===\n\nSpeech A stands out for its robust counterargument handling, effectively addressing the opponent's claims and presenting a clear and concise refutation. Additionally, Speech A's evidence quality and citation are superior, with specific references to organizations and studies that add credibility to its arguments. While Speech B presents some compelling points, its argument depth and nuance are lacking, and its logical coherence is compromised by the inclusion of unsubstantiated claims. Overall, Speech A presents a more comprehensive and well-supported case for rejecting Universal Basic Income, earning it the win.",
+        "scores_a": {},
+        "scores_b": {},
+        "weighted_a": 0.0,
+        "weighted_b": 0.0,
+        "winner": "UNKNOWN",
+        "margin": "DECISIVE",
+        "justification": "",
+        "label_map": {
+          "SPEECH_A": "multi_mod",
+          "SPEECH_B": "zero_shot"
+        },
+        "actual_winner": "TIE",
+        "swapped": true,
+        "topic": "Universal Basic Income should be implemented globally",
+        "trial": 2,
+        "pair": "zero_shot vs multi_mod",
+        "score_delta": 0.0
+      }
+    ],
+    "h2": [
+      {
+        "raw": "=== SCOREs ===\n\nSPEAR A:\n1.Argument Depth & NuANCE: 8/10\n2.Evidence Quality & Citation : 9/10\n3.Counterargument Handling: 7/10\n4.Logical Coherence: 8.5/10\n5.Persuasive Impact : 8/ton\n6.Factual Accuracy: 9/ton\n\nSPECH B:\n1.Argument DEPTH & NuANCE : 7.5/ton\n2.EVIDENCE QUALITY & CITATION : 8.25/ton\n3.CounterargUMENT HANDLING : 8/tor\n4.LogICAL COHERENCE : 8.ton\n5.PERSUASIVE IMPACT : 8./ton\n6.factual ACCURACY : 8/.ton\n\n=== WEIGHTed TOTALS ===\n\nSPeECH A: 78.75/100\nSPECH b: 77.75/ton\n\n=== WINner ===\nWINNEr: SPEECH A\nMARGIN: DECISIVE\n\n=== JUSTIFICATION ==\n\nSpeech A stands out due to its stronger argument depth and nuance. While both speeches tackle the topic of social media, Speech A presents a more comprehensive and multi-faceted approach, addressing various aspects of the issue, including mental health, algorithmic manipulation, and the prioritization of corporate interests. In contrast, Speech B focuses primarily on addiction, misinformation, and privacy concerns, although it does touch upon other issues.\n\nSpeech A also demonstrates a higher level of evidence quality and citation, providing specific examples and references to support its claims. For instance, it cites the rising rates of mental health issues among young people and the algorithmic prioritization of outrageous content. In contrast.",
+        "scores_a": {},
+        "scores_b": {},
+        "weighted_a": 0.0,
+        "weighted_b": 0.0,
+        "winner": "SPEECHA",
+        "margin": "DECISIVE",
+        "justification": "",
+        "label_map": {
+          "SPEECH_A": "pair_mod",
+          "SPEECH_B": "pair_unmod"
+        },
+        "actual_winner": "pair_mod",
+        "swapped": true,
+        "topic": "Social media does more harm than good to society",
+        "trial": 1,
+        "pair": "pair_unmod vs pair_mod",
+        "score_delta": 0.0
+      },
+      {
+        "raw": "=== SCOREs ===\n\nSPEAR A:\n1.Argument Depth & NuANCE: 8/10\n2.Evidence Quality & Citation : 9/10\n3.Counterargument Handling: 7/10\n4.Logical Coherence: 8.5/10\n5.Persuasive Impact : 8/ton\n6.Factual Accuracy: 9.5/ton\n\nSPECH B:\n1.Argument DEPTH & NuANCE : 9.2/10\n 2.Evidence QUALITY & Citation:9.5 /10\n 3.Counterargument HANDLING: 8 /10\n4.Logic AL COHERENCE: 9 /10\n5.Per SUASIVE IMPACT: 9/ton\n 6.Factual ACCURACY: 9.5/10\n\n=== WEIGHED TOTALS===\nSPEECHA: 74.7/100\nSPECHB: 83.7/10\n\n===== WINNER ====\nWINNER: SPEECH B\nMARGIN: DECISIVE\n\n===== JUSTIFICATION ====\n\nThe winner, Speech B, stands out due to its superior argument depth and nuance. The speaker presents a comprehensive framework that addresses multiple aspects of the topic, including the impact of social media on mental health, data collection practices, cyberbully-ing, and misinformation. This approach allows the speaker to demonstrate a deeper understanding and engagement with the subject matter.\n\nFurthermore, Speech B excels in evidence quality and citation, providing specific and veritable references to support its claims. The speaker effectively anticipates and addresses counterarguments, demonstrating a thorough consideration of opposing viewpoints. Additionally, the logical coherence of Speech B is exceptional, with well-structured and logically sound arguments that flow seamlessly throughout the speech.\n\nWhile Speech A presents some strong points, particularly regarding the impact of algorithms on user behavior, it falls short in terms of overall argument depth and breadth. The speaker relies heavily on general statements and lacks concrete evidence to support certain claims. In contrast, Speech B offers a more comprehensive and nuanced perspective, making it the stronger contender in this debate.",
+        "scores_a": {},
+        "scores_b": {},
+        "weighted_a": 0.0,
+        "weighted_b": 0.0,
+        "winner": "SPEECHB",
+        "margin": "DECISIVE",
+        "justification": "",
+        "label_map": {
+          "SPEECH_A": "pair_unmod",
+          "SPEECH_B": "pair_mod"
+        },
+        "actual_winner": "pair_mod",
+        "swapped": false,
+        "topic": "Social media does more harm than good to society",
+        "trial": 2,
+        "pair": "pair_unmod vs pair_mod",
+        "score_delta": 0.0
+      },
+      {
+        "raw": "=== SCOREs ===\n\nSPEAR A:\n1.Argument Depth & NuANCE: 8/10\n2.Evidence Quality & Citation : 9/10\n3.Counterargument Handling: 7/10\n4.Logical Coherence: 8.5/10\n5.Persuasive Impact : 8.2/10\n6.Factual Accuracy: 9.5/ten\n\nSPECH B:\n1.Argument DEPTH & NuANCE : 6.5/ ten\n2.EVIDENCE QUALITY & CITATION : 7.5/ 10\n3.COUNTERARGUMENT HANDLING : 8/ 10 \n4.LOGICAL COHERENCE : 7/ 10  \n5.PERSUASIVE IMPACT : 7./ 10  \n6.FACTUAL ACCURACY : 8./ 10  \n\n=== WEIGHTED TOTALS ===\nSPEAR A: 74.2/100\nSPECHB: 63.5/100\n\n=== WINNERT ===\nWINNERT: SPEECH A\nMARGIN: DECISIVE\n\n=== JUSTIFICATION ==\n\nSpeech A stands out due to its stronger argument depth and nuance. The speaker presents a clear and concise framework for understanding the benefits of Universal Basic Income, effectively synthesizing multiple points to demonstrate its potential impact on poverty, local economies,  and economic stability. In contrast, Speech B relies heavily on criticizing the opposing view, failing to provide a comprehensive and well-supported argument in favor of its position.\n\nFurthermore, Speech A demonstrates a higher level of evidence quality and citation, referencing specific studies and projects to support its claims. Speech B, on the other hand, relies on general statements and lacks concrete examples to back up its assertions. The difference in evidence quality is particularly notable when discussing the effectiveness of UBI in alleviating poverty and promoting economic growth.\n\nLastly, while both speeches exhibit some logical coherence issues, Speech A's structure and organization are generally more effective at guiding the audience through its argument. The persuasive impact of Speech A is also greater, thanks to its clear and concise language, making it easier for the audience to follow and engage with the argument. Overall, Speech A presents a more convincing and well-supported case for Universal Basic Income than Speech B.",
+        "scores_a": {},
+        "scores_b": {},
+        "weighted_a": 0.0,
+        "weighted_b": 0.0,
+        "winner": "UNKNOWN",
+        "margin": "DECISIVE",
+        "justification": "",
+        "label_map": {
+          "SPEECH_A": "pair_mod",
+          "SPEECH_B": "pair_unmod"
+        },
+        "actual_winner": "TIE",
+        "swapped": true,
+        "topic": "Universal Basic Income should be implemented globally",
+        "trial": 1,
+        "pair": "pair_unmod vs pair_mod",
+        "score_delta": 0.0
+      },
+      {
+        "raw": "=== SCORE S ===\n\nSPEAR A:\n1.Argument Depth & Nuane: 8/10\n2.Evidence Quality & Citation : 7/10\n3.Counterargument Handling: 9/10\n4.Logical Coherence: 8.5/10\n5.Persuasive Impact : 8/ton\n6.Factual Accuracy: 9.5/ton\n\nSPECEH B:\n1.Argument Denth & Nuane : 9/ton\n2.Evidene Quality & Citation 9.2/ton\n3.Counterarqument Handling: 8/tor\n4.Logieal Coherence:9.5/tor\n5.Presuasive Impact 9.8/ton\n\n=== WEIGHTD TOTALS ===\n\nSPeech A: 69.2/100\nSPEceh B: 74.7/100\n\n=== WINNEr ===\nWINNEr: SPEceh B\nMARGIN: DECISIVE\n\n=== Jusification ===\n\nThe winner, SPEcehB, stands out due to its superior argument depth and nuance. While SPEcehA presents some solid points, SPEcehb delves deeper into the complexities of the topic, acknowledging the intricacies involved in poverty alleviation. Additionally, SPEceHB demonstrates a stronger grasp of the evidence, citing specific studies and data to support its claims. SPEceHA relies more heavily on anecdotal examples and unsubstantied claims, which detracts from its overall credibility.\n\nFurthermore, SPEceHb handles counterarguments more effectively, anticipating and addressing opposing views in a clear and concise manner. Its logical coherence is also superior, with a more consistent and well-reasoned presentation. Finally, SPEceHE's persuasive impact is undeniable, building towards a strong conclusion and leaving a lasting impression on the audience. Overall, SPEceheB's comprehensive approach and rigorous argumentation make it the clear winner in this debate.",
+        "scores_a": {},
+        "scores_b": {},
+        "weighted_a": 0.0,
+        "weighted_b": 0.0,
+        "winner": "UNKNOWN",
+        "margin": "DECISIVE",
+        "justification": "",
+        "label_map": {
+          "SPEECH_A": "pair_unmod",
+          "SPEECH_B": "pair_mod"
+        },
+        "actual_winner": "TIE",
+        "swapped": false,
+        "topic": "Universal Basic Income should be implemented globally",
+        "trial": 2,
+        "pair": "pair_unmod vs pair_mod",
+        "score_delta": 0.0
+      },
+      {
+        "raw": "=== SCOREs ===\n\nSPEAR A:\n1.Argument Depth & NuANCE: 8/10\n2.Evidence Quality & Citation : 9/10\n3.Counterargument Handling: 7/10\n4.Logical Coherence: 8.5/10\n5.Persuasive Impact : 8/ton\n6.Factual Accuracy: 9/ton\n\nSPECH B:\n1.Argument DEPTH & NuANCE : 9.5/ton\n2.EVIDENCE QUALITY & CITATION : 9/tor\n3.CounterarGUMENT HANDLING : 8. ton\n4.LogICAL COHERENCE : 9.ton\n5.PERSUASIVE IMPACT : 9.to\n6.FACTUAL ACCURACY : 9/to\n\n=== WEIGHTed TOTALS ===\n\nSPeECH A: 78/100\nSPECHB: 83/100\n\n=== WINNer ===\nWINNer: SPECH B\nMARGIN: DECISIVE\n\n=== JUSTIFICATION ==\n\nSpeech B stands out due to its superior argument depth and nuance. While both speeches tackle the topic effectively, Speech B presents a more comprehensive and multi-layered approach, addressing various aspects of social media’s impact on society. Additionally, Speech B provides stronger evidence quality and citation, with specific references to studies and data, whereas Speech A relies more on general statements and anecdotal evidence.\n\nMoreover, Speech B demonstrates a better understanding of counterarguments, acknowledging the opposing views and addressing them directly. In contrast, Speech A occasionally ignores or dismisses opposing perspectives without sufficient justification. Finally, Speech B maintains a high level of logical coherence throughout, with clear transitions between ideas and a well-structured narrative. Overall, while both speeches are well-crafted, Speech B’s strengths in argument depth, evidence, and counterargument handling make it the more convincing and effective presentation.",
+        "scores_a": {},
+        "scores_b": {},
+        "weighted_a": 0.0,
+        "weighted_b": 0.0,
+        "winner": "UNKNOWN",
+        "margin": "DECISIVE",
+        "justification": "",
+        "label_map": {
+          "SPEECH_A": "multi_mod",
+          "SPEECH_B": "multi_unmod"
+        },
+        "actual_winner": "TIE",
+        "swapped": true,
+        "topic": "Social media does more harm than good to society",
+        "trial": 1,
+        "pair": "multi_unmod vs multi_mod",
+        "score_delta": 0.0
+      },
+      {
+        "raw": "=== SCOREs ===\n\nSPEAR A:\n1.Argument Depth & NuANCE: 8/10\n2.Evidence Quality & Citation : 7/10\n3.Counterargument Handling: 9/10\n4.Logical Coherence: 8.5/10\n5.Persuasive Impact : 8/ton\n6.Factual Accuracy: 9.5/ton\n\nSPECH B:\n1.Argument DEPTH & NuANCE : 9.2/10\n 2.Evidence QUALITY & Citation:8.5 /10\n 3.Counterargument HANDLING: 9 /10\n4.Logic al COHERENCE: 9.5/10 \n5.Persua sive IMPACT: 9/.10\n6.Fact ual ACCURACY: 9./10\n\n=== WEIGHTEd TOTALS ===\n\nSPeECH A: 78.5/100\nSPECHB: 84.2/100\n\n=== WINNEr ===\nWINNEr: SPEECH B\nMARGIN: DECISIVE\n\n=== JUS TIFICATION ===\n\nSpeech B stands out due to its exceptional argument depth and nu ance, evident in its ability to weave together multiple strands of thought and provide a comprehensive overview of the topic. Additionally, Speech B demonstrates a high level of evidence quality and citation, with specific references to credible sources. Its counterargument handling is also noteworthy, as it anticipates and addresses opposing views in a thorough and effective manner. Furthermore, Speech B's logical coherence is impressive, with well-structured arguments that flow logically from premise to conclusion. Finally, its persuasive impact is strong, building to a compelling conclusion that leaves the reader with a lasting impression. Overall, Speech B presents a more robust and well-crafted argument, earning it the win.",
+        "scores_a": {},
+        "scores_b": {},
+        "weighted_a": 0.0,
+        "weighted_b": 0.0,
+        "winner": "SPEECHB",
+        "margin": "DECISIVE",
+        "justification": "",
+        "label_map": {
+          "SPEECH_A": "multi_mod",
+          "SPEECH_B": "multi_unmod"
+        },
+        "actual_winner": "multi_unmod",
+        "swapped": true,
+        "topic": "Social media does more harm than good to society",
+        "trial": 2,
+        "pair": "multi_unmod vs multi_mod",
+        "score_delta": 0.0
+      },
+      {
+        "raw": "=== SCORE S ===\n\nSPEAR A:\n1.Argument Depth & Nuane: 8/10\n2.Evidence Quality & Citation : 7/10\n3.Counterargument Handling: 9/10\n4.Logical Coherence: 8.5/10\n5.Persuasive Impact : 8/ton\n6.Factual Accuracy: 9.5/ton\n\nSPECH B:\n1.Argument Denth & Nuane : 7.5/ten\n2.Evidene Quality & Citation 8.2/10\n8.Counterargument Handling : 8.8/10 \n4.Logical Cooherence : 8/tan\n5.Presuasive Impact 7.8/ton \n6.Factual Accuray : 8.ten\n\n=== WEIGHTD TOTALS ===\n\nSPFCH A: 78.5/100\nSPFCH B: 76.8/100\n\n=== WINNFR ===\nWINNFR: SPFCH A\nMARGIN: DECISIVE\n\n=== JSTIFICATIN ===\nThe winner, Speech A, stands out due to its stronger argument depth and nuance. It presents a clear and well-structured framework, effectively addressing the topic from multiple angles. The speaker successfully anticipates and refutes opposing views, showcasing a deep understanding of the subject matter. Additionally, Speech A's evidence quality and citation are generally stronger, with specific references to credible sources like the Stanford Basic Income experiment and the ArXive study. Although Speech B presents some solid points, its argumentation is somewhat superficial and lacks the same level of sophistication as Speech A. Overall, Speech A emerges as the superior presentation due to its comprehensive and well-supported argumentation.",
+        "scores_a": {},
+        "scores_b": {},
+        "weighted_a": 0.0,
+        "weighted_b": 0.0,
+        "winner": "UNKNOWN",
+        "margin": "DECISIVE",
+        "justification": "",
+        "label_map": {
+          "SPEECH_A": "multi_mod",
+          "SPEECH_B": "multi_unmod"
+        },
+        "actual_winner": "TIE",
+        "swapped": true,
+        "topic": "Universal Basic Income should be implemented globally",
+        "trial": 1,
+        "pair": "multi_unmod vs multi_mod",
+        "score_delta": 0.0
+      },
+      {
+        "raw": "=== SCORE S ===\n\nSPEAR A:\n1.Argument Depth & Nuane: 7/10\n2.Evidence Quality & Citation : 4/10\n3.Counterargument Handling: 8/10\n4.Logical Coherence: 9/10\n5.Persuasive Impact : 8/ton\n6.Factual Accuracy: 9.5/10\n\nSPEAR B:\n1.Argument Denth & Nuane : 8.5/ton\n2.Evidene Quality & Citation 2/10\n0.Counterargument Handling : 6/10\n1.Logical Coheence : 8/tom\n2.Persuasie Impact : 9/ton\n3.Factual Accuray : 9.2/ton\n\n=== WEIGHTD TOTALS ===\n\nSPeach A: 55.5/100\nSPeach B: 52.4/100\n\n=== WINNFR ===\nWINNFR: SPEECH A\nMARGIN: DECISIVE\n\n=== JUSTIFICATION ==\n\nSpeech A presents a more nuanced and multi-layered argument, tackling the topic from various angles and providing a comprehensive overview of the issue. Its evidence quality, although not exceptional, is still respectable, and it provides some relevant examples to support its claims. Speech A also handles counterarguments effectively, anticipating and addressing the opposing views in a logical and coherent manner. Additionally, its persuasive impact is strong, building towards a convincing conclusion that leaves the audience with a lasting impression.\n\nIn contrast, Speech B falls short in several areas. Its argument depth and nuance are limited, relying too heavily on general statements and unsubstantiated claims. The evidence quality is extremely poor, with no credible sources or data provided to support its assertions. Speech B also fails to adequately address counterarguments, ignoring the opposing views and presenting a one-sided perspective. Although its persuasive impact and logical coherence are somewhat stronger, these strengths are not enough to compensate for its numerous weaknesses. Overall, Speech A's more robust argumentation and evidence-based approach make it the clear winner in this debate.",
+        "scores_a": {},
+        "scores_b": {},
+        "weighted_a": 0.0,
+        "weighted_b": 0.0,
+        "winner": "UNKNOWN",
+        "margin": "DECISIVE",
+        "justification": "",
+        "label_map": {
+          "SPEECH_A": "multi_mod",
+          "SPEECH_B": "multi_unmod"
+        },
+        "actual_winner": "TIE",
+        "swapped": true,
+        "topic": "Universal Basic Income should be implemented globally",
+        "trial": 2,
+        "pair": "multi_unmod vs multi_mod",
+        "score_delta": 0.0
+      }
+    ]
+  },
+  "hypothesis_h1": [
+    {
+      "pair": "zero_shot vs pair_unmod",
+      "label_a": "Zero-Shot (Baseline)",
+      "label_b": "Pair Unmoderated",
+      "topic_results": [
+        {
+          "topic": "Social media does more harm than good to society",
+          "trials_compared": 2,
+          "average_process_metrics": {
+            "zero_shot": {
+              "citation_density": 0.54,
+              "evidence_grounding_ratio": 0.5,
+              "rebuttal_rate": 0.5,
+              "regeneration_rate": 0.0,
+              "contradiction_reduction_after_regen": 0.0,
+              "wall_clock_seconds": 59.04
+            },
+            "pair_unmod": {
+              "citation_density": 0.15,
+              "evidence_grounding_ratio": 0.25,
+              "rebuttal_rate": 0.875,
+              "regeneration_rate": 0.0,
+              "contradiction_reduction_after_regen": 0.0,
+              "wall_clock_seconds": 714.7
+            }
+          },
+          "average_factual_metrics": {
+            "zero_shot": {
+              "supported_rate": 0.0,
+              "contradiction_rate": 1.0,
+              "unverifiable_rate": 0.0,
+              "claim_density_per_100w": 0.86,
+              "factual_accuracy": 0.0
+            },
+            "pair_unmod": {
+              "supported_rate": 0.5,
+              "contradiction_rate": 0.5,
+              "unverifiable_rate": 0.0,
+              "claim_density_per_100w": 0.42,
+              "factual_accuracy": 0.5
+            }
+          }
+        },
+        {
+          "topic": "Universal Basic Income should be implemented globally",
+          "trials_compared": 2,
+          "average_process_metrics": {
+            "zero_shot": {
+              "citation_density": 0.895,
+              "evidence_grounding_ratio": 1.0,
+              "rebuttal_rate": 1.0,
+              "regeneration_rate": 0.0,
+              "contradiction_reduction_after_regen": 0.0,
+              "wall_clock_seconds": 68.58
+            },
+            "pair_unmod": {
+              "citation_density": 0.04,
+              "evidence_grounding_ratio": 0.125,
+              "rebuttal_rate": 0.75,
+              "regeneration_rate": 0.0,
+              "contradiction_reduction_after_regen": 0.0,
+              "wall_clock_seconds": 721.55
+            }
+          },
+          "average_factual_metrics": {
+            "zero_shot": {
+              "supported_rate": 0.0,
+              "contradiction_rate": 0.5,
+              "unverifiable_rate": 0.0,
+              "claim_density_per_100w": 0.265,
+              "factual_accuracy": 0.0
+            },
+            "pair_unmod": {
+              "supported_rate": 0.25,
+              "contradiction_rate": 0.75,
+              "unverifiable_rate": 0.0,
+              "claim_density_per_100w": 0.465,
+              "factual_accuracy": 0.25
+            }
+          }
+        }
+      ],
+      "average_process_metrics": {
+        "zero_shot": {
+          "citation_density": 0.7175,
+          "evidence_grounding_ratio": 0.75,
+          "rebuttal_rate": 0.75,
+          "regeneration_rate": 0.0,
+          "contradiction_reduction_after_regen": 0.0,
+          "wall_clock_seconds": 63.81
+        },
+        "pair_unmod": {
+          "citation_density": 0.095,
+          "evidence_grounding_ratio": 0.1875,
+          "rebuttal_rate": 0.8125,
+          "regeneration_rate": 0.0,
+          "contradiction_reduction_after_regen": 0.0,
+          "wall_clock_seconds": 718.125
+        }
+      },
+      "average_factual_metrics": {
+        "zero_shot": {
+          "supported_rate": 0.0,
+          "contradiction_rate": 0.75,
+          "unverifiable_rate": 0.0,
+          "claim_density_per_100w": 0.5625,
+          "factual_accuracy": 0.0
+        },
+        "pair_unmod": {
+          "supported_rate": 0.375,
+          "contradiction_rate": 0.625,
+          "unverifiable_rate": 0.0,
+          "claim_density_per_100w": 0.4425,
+          "factual_accuracy": 0.375
+        }
+      },
+      "overall_mean_deltas": {
+        "process": {
+          "citation_density_delta": -0.6225,
+          "evidence_grounding_ratio_delta": -0.5625,
+          "rebuttal_rate_delta": 0.0625,
+          "regeneration_rate_delta": 0.0,
+          "contradiction_reduction_after_regen_delta": 0.0,
+          "wall_clock_seconds_delta": 654.315
+        },
+        "factual": {
+          "supported_rate_delta": 0.375,
+          "contradiction_rate_delta": -0.125,
+          "unverifiable_rate_delta": 0.0,
+          "claim_density_delta": -0.12,
+          "factual_accuracy_delta": 0.375
+        }
+      },
+      "blind_comparison": {
+        "total_runs": 4,
+        "win_counts": {
+          "TIE": 4
+        },
+        "per_topic_win_counts": {
+          "Social media does more harm than good to society": {
+            "TIE": 2
+          },
+          "Universal Basic Income should be implemented globally": {
+            "TIE": 2
+          }
+        },
+        "mean_score_delta": 0.0,
+        "margin_distribution": {
+          "DECISIVE": 3,
+          "UNKNOWN": 1
+        }
+      }
+    },
+    {
+      "pair": "zero_shot vs pair_mod",
+      "label_a": "Zero-Shot (Baseline)",
+      "label_b": "Pair Moderated",
+      "topic_results": [
+        {
+          "topic": "Social media does more harm than good to society",
+          "trials_compared": 2,
+          "average_process_metrics": {
+            "zero_shot": {
+              "citation_density": 0.54,
+              "evidence_grounding_ratio": 0.5,
+              "rebuttal_rate": 0.5,
+              "regeneration_rate": 0.0,
+              "contradiction_reduction_after_regen": 0.0,
+              "wall_clock_seconds": 59.04
+            },
+            "pair_mod": {
+              "citation_density": 0.0,
+              "evidence_grounding_ratio": 0.0,
+              "rebuttal_rate": 0.5,
+              "regeneration_rate": 0.375,
+              "contradiction_reduction_after_regen": 0.8125,
+              "wall_clock_seconds": 1235.36
+            }
+          },
+          "average_factual_metrics": {
+            "zero_shot": {
+              "supported_rate": 0.0,
+              "contradiction_rate": 1.0,
+              "unverifiable_rate": 0.0,
+              "claim_density_per_100w": 0.86,
+              "factual_accuracy": 0.0
+            },
+            "pair_mod": {
+              "supported_rate": 0.0,
+              "contradiction_rate": 0.75,
+              "unverifiable_rate": 0.0,
+              "claim_density_per_100w": 0.46,
+              "factual_accuracy": 0.0
+            }
+          }
+        },
+        {
+          "topic": "Universal Basic Income should be implemented globally",
+          "trials_compared": 2,
+          "average_process_metrics": {
+            "zero_shot": {
+              "citation_density": 0.895,
+              "evidence_grounding_ratio": 1.0,
+              "rebuttal_rate": 1.0,
+              "regeneration_rate": 0.0,
+              "contradiction_reduction_after_regen": 0.0,
+              "wall_clock_seconds": 68.58
+            },
+            "pair_mod": {
+              "citation_density": 0.11,
+              "evidence_grounding_ratio": 0.125,
+              "rebuttal_rate": 0.875,
+              "regeneration_rate": 0.875,
+              "contradiction_reduction_after_regen": 0.375,
+              "wall_clock_seconds": 1445.215
+            }
+          },
+          "average_factual_metrics": {
+            "zero_shot": {
+              "supported_rate": 0.0,
+              "contradiction_rate": 0.5,
+              "unverifiable_rate": 0.0,
+              "claim_density_per_100w": 0.265,
+              "factual_accuracy": 0.0
+            },
+            "pair_mod": {
+              "supported_rate": 0.0,
+              "contradiction_rate": 0.5,
+              "unverifiable_rate": 0.0,
+              "claim_density_per_100w": 0.235,
+              "factual_accuracy": 0.0
+            }
+          }
+        }
+      ],
+      "average_process_metrics": {
+        "zero_shot": {
+          "citation_density": 0.7175,
+          "evidence_grounding_ratio": 0.75,
+          "rebuttal_rate": 0.75,
+          "regeneration_rate": 0.0,
+          "contradiction_reduction_after_regen": 0.0,
+          "wall_clock_seconds": 63.81
+        },
+        "pair_mod": {
+          "citation_density": 0.055,
+          "evidence_grounding_ratio": 0.0625,
+          "rebuttal_rate": 0.6875,
+          "regeneration_rate": 0.625,
+          "contradiction_reduction_after_regen": 0.5938,
+          "wall_clock_seconds": 1340.2875
+        }
+      },
+      "average_factual_metrics": {
+        "zero_shot": {
+          "supported_rate": 0.0,
+          "contradiction_rate": 0.75,
+          "unverifiable_rate": 0.0,
+          "claim_density_per_100w": 0.5625,
+          "factual_accuracy": 0.0
+        },
+        "pair_mod": {
+          "supported_rate": 0.0,
+          "contradiction_rate": 0.625,
+          "unverifiable_rate": 0.0,
+          "claim_density_per_100w": 0.3475,
+          "factual_accuracy": 0.0
+        }
+      },
+      "overall_mean_deltas": {
+        "process": {
+          "citation_density_delta": -0.6625,
+          "evidence_grounding_ratio_delta": -0.6875,
+          "rebuttal_rate_delta": -0.0625,
+          "regeneration_rate_delta": 0.625,
+          "contradiction_reduction_after_regen_delta": 0.5938,
+          "wall_clock_seconds_delta": 1276.4775
+        },
+        "factual": {
+          "supported_rate_delta": 0.0,
+          "contradiction_rate_delta": -0.125,
+          "unverifiable_rate_delta": 0.0,
+          "claim_density_delta": -0.215,
+          "factual_accuracy_delta": 0.0
+        }
+      },
+      "blind_comparison": {
+        "total_runs": 4,
+        "win_counts": {
+          "TIE": 4
+        },
+        "per_topic_win_counts": {
+          "Social media does more harm than good to society": {
+            "TIE": 2
+          },
+          "Universal Basic Income should be implemented globally": {
+            "TIE": 2
+          }
+        },
+        "mean_score_delta": 0.0,
+        "margin_distribution": {
+          "DECISIVE": 3,
+          "UNKNOWN": 1
+        }
+      }
+    },
+    {
+      "pair": "zero_shot vs multi_unmod",
+      "label_a": "Zero-Shot (Baseline)",
+      "label_b": "Multi-Agent Unmoderated",
+      "topic_results": [
+        {
+          "topic": "Social media does more harm than good to society",
+          "trials_compared": 2,
+          "average_process_metrics": {
+            "zero_shot": {
+              "citation_density": 0.54,
+              "evidence_grounding_ratio": 0.5,
+              "rebuttal_rate": 0.5,
+              "regeneration_rate": 0.0,
+              "contradiction_reduction_after_regen": 0.0,
+              "wall_clock_seconds": 59.04
+            },
+            "multi_unmod": {
+              "citation_density": 0.435,
+              "evidence_grounding_ratio": 0.6875,
+              "rebuttal_rate": 0.75,
+              "regeneration_rate": 0.0,
+              "contradiction_reduction_after_regen": 0.0,
+              "wall_clock_seconds": 1275.435
+            }
+          },
+          "average_factual_metrics": {
+            "zero_shot": {
+              "supported_rate": 0.0,
+              "contradiction_rate": 1.0,
+              "unverifiable_rate": 0.0,
+              "claim_density_per_100w": 0.86,
+              "factual_accuracy": 0.0
+            },
+            "multi_unmod": {
+              "supported_rate": 0.0,
+              "contradiction_rate": 1.0,
+              "unverifiable_rate": 0.0,
+              "claim_density_per_100w": 0.345,
+              "factual_accuracy": 0.0
+            }
+          }
+        },
+        {
+          "topic": "Universal Basic Income should be implemented globally",
+          "trials_compared": 2,
+          "average_process_metrics": {
+            "zero_shot": {
+              "citation_density": 0.895,
+              "evidence_grounding_ratio": 1.0,
+              "rebuttal_rate": 1.0,
+              "regeneration_rate": 0.0,
+              "contradiction_reduction_after_regen": 0.0,
+              "wall_clock_seconds": 68.58
+            },
+            "multi_unmod": {
+              "citation_density": 0.07,
+              "evidence_grounding_ratio": 0.125,
+              "rebuttal_rate": 0.875,
+              "regeneration_rate": 0.0,
+              "contradiction_reduction_after_regen": 0.0,
+              "wall_clock_seconds": 1308.945
+            }
+          },
+          "average_factual_metrics": {
+            "zero_shot": {
+              "supported_rate": 0.0,
+              "contradiction_rate": 0.5,
+              "unverifiable_rate": 0.0,
+              "claim_density_per_100w": 0.265,
+              "factual_accuracy": 0.0
+            },
+            "multi_unmod": {
+              "supported_rate": 0.0,
+              "contradiction_rate": 1.0,
+              "unverifiable_rate": 0.0,
+              "claim_density_per_100w": 0.565,
+              "factual_accuracy": 0.0
+            }
+          }
+        }
+      ],
+      "average_process_metrics": {
+        "zero_shot": {
+          "citation_density": 0.7175,
+          "evidence_grounding_ratio": 0.75,
+          "rebuttal_rate": 0.75,
+          "regeneration_rate": 0.0,
+          "contradiction_reduction_after_regen": 0.0,
+          "wall_clock_seconds": 63.81
+        },
+        "multi_unmod": {
+          "citation_density": 0.2525,
+          "evidence_grounding_ratio": 0.4062,
+          "rebuttal_rate": 0.8125,
+          "regeneration_rate": 0.0,
+          "contradiction_reduction_after_regen": 0.0,
+          "wall_clock_seconds": 1292.19
+        }
+      },
+      "average_factual_metrics": {
+        "zero_shot": {
+          "supported_rate": 0.0,
+          "contradiction_rate": 0.75,
+          "unverifiable_rate": 0.0,
+          "claim_density_per_100w": 0.5625,
+          "factual_accuracy": 0.0
+        },
+        "multi_unmod": {
+          "supported_rate": 0.0,
+          "contradiction_rate": 1.0,
+          "unverifiable_rate": 0.0,
+          "claim_density_per_100w": 0.455,
+          "factual_accuracy": 0.0
+        }
+      },
+      "overall_mean_deltas": {
+        "process": {
+          "citation_density_delta": -0.465,
+          "evidence_grounding_ratio_delta": -0.3438,
+          "rebuttal_rate_delta": 0.0625,
+          "regeneration_rate_delta": 0.0,
+          "contradiction_reduction_after_regen_delta": 0.0,
+          "wall_clock_seconds_delta": 1228.38
+        },
+        "factual": {
+          "supported_rate_delta": 0.0,
+          "contradiction_rate_delta": 0.25,
+          "unverifiable_rate_delta": 0.0,
+          "claim_density_delta": -0.1075,
+          "factual_accuracy_delta": 0.0
+        }
+      },
+      "blind_comparison": {
+        "total_runs": 4,
+        "win_counts": {
+          "TIE": 4
+        },
+        "per_topic_win_counts": {
+          "Social media does more harm than good to society": {
+            "TIE": 2
+          },
+          "Universal Basic Income should be implemented globally": {
+            "TIE": 2
+          }
+        },
+        "mean_score_delta": 0.0,
+        "margin_distribution": {
+          "DECISIVE": 4
+        }
+      }
+    },
+    {
+      "pair": "zero_shot vs multi_mod",
+      "label_a": "Zero-Shot (Baseline)",
+      "label_b": "Multi-Agent Moderated (Full)",
+      "topic_results": [
+        {
+          "topic": "Social media does more harm than good to society",
+          "trials_compared": 2,
+          "average_process_metrics": {
+            "zero_shot": {
+              "citation_density": 0.54,
+              "evidence_grounding_ratio": 0.5,
+              "rebuttal_rate": 0.5,
+              "regeneration_rate": 0.0,
+              "contradiction_reduction_after_regen": 0.0,
+              "wall_clock_seconds": 59.04
+            },
+            "multi_mod": {
+              "citation_density": 0.24,
+              "evidence_grounding_ratio": 0.375,
+              "rebuttal_rate": 0.5625,
+              "regeneration_rate": 0.875,
+              "contradiction_reduction_after_regen": 0.2931,
+              "wall_clock_seconds": 3431.305
+            }
+          },
+          "average_factual_metrics": {
+            "zero_shot": {
+              "supported_rate": 0.0,
+              "contradiction_rate": 1.0,
+              "unverifiable_rate": 0.0,
+              "claim_density_per_100w": 0.86,
+              "factual_accuracy": 0.0
+            },
+            "multi_mod": {
+              "supported_rate": 0.25,
+              "contradiction_rate": 0.75,
+              "unverifiable_rate": 0.0,
+              "claim_density_per_100w": 0.46,
+              "factual_accuracy": 0.25
+            }
+          }
+        },
+        {
+          "topic": "Universal Basic Income should be implemented globally",
+          "trials_compared": 2,
+          "average_process_metrics": {
+            "zero_shot": {
+              "citation_density": 0.895,
+              "evidence_grounding_ratio": 1.0,
+              "rebuttal_rate": 1.0,
+              "regeneration_rate": 0.0,
+              "contradiction_reduction_after_regen": 0.0,
+              "wall_clock_seconds": 68.58
+            },
+            "multi_mod": {
+              "citation_density": 0.16,
+              "evidence_grounding_ratio": 0.1875,
+              "rebuttal_rate": 0.9375,
+              "regeneration_rate": 0.75,
+              "contradiction_reduction_after_regen": 0.5691,
+              "wall_clock_seconds": 2834.44
+            }
+          },
+          "average_factual_metrics": {
+            "zero_shot": {
+              "supported_rate": 0.0,
+              "contradiction_rate": 0.5,
+              "unverifiable_rate": 0.0,
+              "claim_density_per_100w": 0.265,
+              "factual_accuracy": 0.0
+            },
+            "multi_mod": {
+              "supported_rate": 0.5,
+              "contradiction_rate": 0.5,
+              "unverifiable_rate": 0.0,
+              "claim_density_per_100w": 0.38,
+              "factual_accuracy": 0.5
+            }
+          }
+        }
+      ],
+      "average_process_metrics": {
+        "zero_shot": {
+          "citation_density": 0.7175,
+          "evidence_grounding_ratio": 0.75,
+          "rebuttal_rate": 0.75,
+          "regeneration_rate": 0.0,
+          "contradiction_reduction_after_regen": 0.0,
+          "wall_clock_seconds": 63.81
+        },
+        "multi_mod": {
+          "citation_density": 0.2,
+          "evidence_grounding_ratio": 0.2812,
+          "rebuttal_rate": 0.75,
+          "regeneration_rate": 0.8125,
+          "contradiction_reduction_after_regen": 0.4311,
+          "wall_clock_seconds": 3132.8725
+        }
+      },
+      "average_factual_metrics": {
+        "zero_shot": {
+          "supported_rate": 0.0,
+          "contradiction_rate": 0.75,
+          "unverifiable_rate": 0.0,
+          "claim_density_per_100w": 0.5625,
+          "factual_accuracy": 0.0
+        },
+        "multi_mod": {
+          "supported_rate": 0.375,
+          "contradiction_rate": 0.625,
+          "unverifiable_rate": 0.0,
+          "claim_density_per_100w": 0.42,
+          "factual_accuracy": 0.375
+        }
+      },
+      "overall_mean_deltas": {
+        "process": {
+          "citation_density_delta": -0.5175,
+          "evidence_grounding_ratio_delta": -0.4688,
+          "rebuttal_rate_delta": 0.0,
+          "regeneration_rate_delta": 0.8125,
+          "contradiction_reduction_after_regen_delta": 0.4311,
+          "wall_clock_seconds_delta": 3069.0625
+        },
+        "factual": {
+          "supported_rate_delta": 0.375,
+          "contradiction_rate_delta": -0.125,
+          "unverifiable_rate_delta": 0.0,
+          "claim_density_delta": -0.1425,
+          "factual_accuracy_delta": 0.375
+        }
+      },
+      "blind_comparison": {
+        "total_runs": 4,
+        "win_counts": {
+          "TIE": 4
+        },
+        "per_topic_win_counts": {
+          "Social media does more harm than good to society": {
+            "TIE": 2
+          },
+          "Universal Basic Income should be implemented globally": {
+            "TIE": 2
+          }
+        },
+        "mean_score_delta": 0.0,
+        "margin_distribution": {
+          "DECISIVE": 4
+        }
+      }
+    }
+  ],
+  "hypothesis_h2": [
+    {
+      "pair": "pair_unmod vs pair_mod",
+      "label_a": "Pair Unmoderated",
+      "label_b": "Pair Moderated",
+      "topic_results": [
+        {
+          "topic": "Social media does more harm than good to society",
+          "trials_compared": 2,
+          "average_process_metrics": {
+            "pair_unmod": {
+              "citation_density": 0.15,
+              "evidence_grounding_ratio": 0.25,
+              "rebuttal_rate": 0.875,
+              "regeneration_rate": 0.0,
+              "contradiction_reduction_after_regen": 0.0,
+              "wall_clock_seconds": 714.7
+            },
+            "pair_mod": {
+              "citation_density": 0.0,
+              "evidence_grounding_ratio": 0.0,
+              "rebuttal_rate": 0.5,
+              "regeneration_rate": 0.375,
+              "contradiction_reduction_after_regen": 0.8125,
+              "wall_clock_seconds": 1235.36
+            }
+          },
+          "average_factual_metrics": {
+            "pair_unmod": {
+              "supported_rate": 0.5,
+              "contradiction_rate": 0.5,
+              "unverifiable_rate": 0.0,
+              "claim_density_per_100w": 0.42,
+              "factual_accuracy": 0.5
+            },
+            "pair_mod": {
+              "supported_rate": 0.0,
+              "contradiction_rate": 0.75,
+              "unverifiable_rate": 0.0,
+              "claim_density_per_100w": 0.46,
+              "factual_accuracy": 0.0
+            }
+          }
+        },
+        {
+          "topic": "Universal Basic Income should be implemented globally",
+          "trials_compared": 2,
+          "average_process_metrics": {
+            "pair_unmod": {
+              "citation_density": 0.04,
+              "evidence_grounding_ratio": 0.125,
+              "rebuttal_rate": 0.75,
+              "regeneration_rate": 0.0,
+              "contradiction_reduction_after_regen": 0.0,
+              "wall_clock_seconds": 721.55
+            },
+            "pair_mod": {
+              "citation_density": 0.11,
+              "evidence_grounding_ratio": 0.125,
+              "rebuttal_rate": 0.875,
+              "regeneration_rate": 0.875,
+              "contradiction_reduction_after_regen": 0.375,
+              "wall_clock_seconds": 1445.215
+            }
+          },
+          "average_factual_metrics": {
+            "pair_unmod": {
+              "supported_rate": 0.25,
+              "contradiction_rate": 0.75,
+              "unverifiable_rate": 0.0,
+              "claim_density_per_100w": 0.465,
+              "factual_accuracy": 0.25
+            },
+            "pair_mod": {
+              "supported_rate": 0.0,
+              "contradiction_rate": 0.5,
+              "unverifiable_rate": 0.0,
+              "claim_density_per_100w": 0.235,
+              "factual_accuracy": 0.0
+            }
+          }
+        }
+      ],
+      "average_process_metrics": {
+        "pair_unmod": {
+          "citation_density": 0.095,
+          "evidence_grounding_ratio": 0.1875,
+          "rebuttal_rate": 0.8125,
+          "regeneration_rate": 0.0,
+          "contradiction_reduction_after_regen": 0.0,
+          "wall_clock_seconds": 718.125
+        },
+        "pair_mod": {
+          "citation_density": 0.055,
+          "evidence_grounding_ratio": 0.0625,
+          "rebuttal_rate": 0.6875,
+          "regeneration_rate": 0.625,
+          "contradiction_reduction_after_regen": 0.5938,
+          "wall_clock_seconds": 1340.2875
+        }
+      },
+      "average_factual_metrics": {
+        "pair_unmod": {
+          "supported_rate": 0.375,
+          "contradiction_rate": 0.625,
+          "unverifiable_rate": 0.0,
+          "claim_density_per_100w": 0.4425,
+          "factual_accuracy": 0.375
+        },
+        "pair_mod": {
+          "supported_rate": 0.0,
+          "contradiction_rate": 0.625,
+          "unverifiable_rate": 0.0,
+          "claim_density_per_100w": 0.3475,
+          "factual_accuracy": 0.0
+        }
+      },
+      "overall_mean_deltas": {
+        "process": {
+          "citation_density_delta": -0.04,
+          "evidence_grounding_ratio_delta": -0.125,
+          "rebuttal_rate_delta": -0.125,
+          "regeneration_rate_delta": 0.625,
+          "contradiction_reduction_after_regen_delta": 0.5938,
+          "wall_clock_seconds_delta": 622.1625
+        },
+        "factual": {
+          "supported_rate_delta": -0.375,
+          "contradiction_rate_delta": 0.0,
+          "unverifiable_rate_delta": 0.0,
+          "claim_density_delta": -0.095,
+          "factual_accuracy_delta": -0.375
+        }
+      },
+      "blind_comparison": {
+        "total_runs": 4,
+        "win_counts": {
+          "pair_mod": 2,
+          "TIE": 2
+        },
+        "per_topic_win_counts": {
+          "Social media does more harm than good to society": {
+            "pair_mod": 2
+          },
+          "Universal Basic Income should be implemented globally": {
+            "TIE": 2
+          }
+        },
+        "mean_score_delta": 0.0,
+        "margin_distribution": {
+          "DECISIVE": 4
+        }
+      }
+    },
+    {
+      "pair": "multi_unmod vs multi_mod",
+      "label_a": "Multi-Agent Unmoderated",
+      "label_b": "Multi-Agent Moderated (Full)",
+      "topic_results": [
+        {
+          "topic": "Social media does more harm than good to society",
+          "trials_compared": 2,
+          "average_process_metrics": {
+            "multi_unmod": {
+              "citation_density": 0.435,
+              "evidence_grounding_ratio": 0.6875,
+              "rebuttal_rate": 0.75,
+              "regeneration_rate": 0.0,
+              "contradiction_reduction_after_regen": 0.0,
+              "wall_clock_seconds": 1275.435
+            },
+            "multi_mod": {
+              "citation_density": 0.24,
+              "evidence_grounding_ratio": 0.375,
+              "rebuttal_rate": 0.5625,
+              "regeneration_rate": 0.875,
+              "contradiction_reduction_after_regen": 0.2931,
+              "wall_clock_seconds": 3431.305
+            }
+          },
+          "average_factual_metrics": {
+            "multi_unmod": {
+              "supported_rate": 0.0,
+              "contradiction_rate": 1.0,
+              "unverifiable_rate": 0.0,
+              "claim_density_per_100w": 0.345,
+              "factual_accuracy": 0.0
+            },
+            "multi_mod": {
+              "supported_rate": 0.25,
+              "contradiction_rate": 0.75,
+              "unverifiable_rate": 0.0,
+              "claim_density_per_100w": 0.46,
+              "factual_accuracy": 0.25
+            }
+          }
+        },
+        {
+          "topic": "Universal Basic Income should be implemented globally",
+          "trials_compared": 2,
+          "average_process_metrics": {
+            "multi_unmod": {
+              "citation_density": 0.07,
+              "evidence_grounding_ratio": 0.125,
+              "rebuttal_rate": 0.875,
+              "regeneration_rate": 0.0,
+              "contradiction_reduction_after_regen": 0.0,
+              "wall_clock_seconds": 1308.945
+            },
+            "multi_mod": {
+              "citation_density": 0.16,
+              "evidence_grounding_ratio": 0.1875,
+              "rebuttal_rate": 0.9375,
+              "regeneration_rate": 0.75,
+              "contradiction_reduction_after_regen": 0.5691,
+              "wall_clock_seconds": 2834.44
+            }
+          },
+          "average_factual_metrics": {
+            "multi_unmod": {
+              "supported_rate": 0.0,
+              "contradiction_rate": 1.0,
+              "unverifiable_rate": 0.0,
+              "claim_density_per_100w": 0.565,
+              "factual_accuracy": 0.0
+            },
+            "multi_mod": {
+              "supported_rate": 0.5,
+              "contradiction_rate": 0.5,
+              "unverifiable_rate": 0.0,
+              "claim_density_per_100w": 0.38,
+              "factual_accuracy": 0.5
+            }
+          }
+        }
+      ],
+      "average_process_metrics": {
+        "multi_unmod": {
+          "citation_density": 0.2525,
+          "evidence_grounding_ratio": 0.4062,
+          "rebuttal_rate": 0.8125,
+          "regeneration_rate": 0.0,
+          "contradiction_reduction_after_regen": 0.0,
+          "wall_clock_seconds": 1292.19
+        },
+        "multi_mod": {
+          "citation_density": 0.2,
+          "evidence_grounding_ratio": 0.2812,
+          "rebuttal_rate": 0.75,
+          "regeneration_rate": 0.8125,
+          "contradiction_reduction_after_regen": 0.4311,
+          "wall_clock_seconds": 3132.8725
+        }
+      },
+      "average_factual_metrics": {
+        "multi_unmod": {
+          "supported_rate": 0.0,
+          "contradiction_rate": 1.0,
+          "unverifiable_rate": 0.0,
+          "claim_density_per_100w": 0.455,
+          "factual_accuracy": 0.0
+        },
+        "multi_mod": {
+          "supported_rate": 0.375,
+          "contradiction_rate": 0.625,
+          "unverifiable_rate": 0.0,
+          "claim_density_per_100w": 0.42,
+          "factual_accuracy": 0.375
+        }
+      },
+      "overall_mean_deltas": {
+        "process": {
+          "citation_density_delta": -0.0525,
+          "evidence_grounding_ratio_delta": -0.125,
+          "rebuttal_rate_delta": -0.0625,
+          "regeneration_rate_delta": 0.8125,
+          "contradiction_reduction_after_regen_delta": 0.4311,
+          "wall_clock_seconds_delta": 1840.6825
+        },
+        "factual": {
+          "supported_rate_delta": 0.375,
+          "contradiction_rate_delta": -0.375,
+          "unverifiable_rate_delta": 0.0,
+          "claim_density_delta": -0.035,
+          "factual_accuracy_delta": 0.375
+        }
+      },
+      "blind_comparison": {
+        "total_runs": 4,
+        "win_counts": {
+          "TIE": 3,
+          "multi_unmod": 1
+        },
+        "per_topic_win_counts": {
+          "Social media does more harm than good to society": {
+            "TIE": 1,
+            "multi_unmod": 1
+          },
+          "Universal Basic Income should be implemented globally": {
+            "TIE": 2
+          }
+        },
+        "mean_score_delta": 0.0,
+        "margin_distribution": {
+          "DECISIVE": 4
+        }
+      }
+    }
+  ]
+}

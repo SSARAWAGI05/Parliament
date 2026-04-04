@@ -1,0 +1,293 @@
+{
+  "metadata": {
+    "topic": "Social media does more harm than good to society",
+    "config_id": "multi_unmod",
+    "agents_count": 4,
+    "rounds": 2,
+    "enable_moderator": false,
+    "started_at": "2026-03-25T17:13:09.827448",
+    "finished_at": "2026-03-25T17:34:01.743993",
+    "wall_clock_seconds": 1251.92
+  },
+  "speeches": [
+    {
+      "agent": "AFF-1",
+      "side": "AFFIRMATIVE",
+      "round": 1,
+      "turn": 1,
+      "text": "Ladies and gentlemen, esteemed judges, and fellow debaters, I stand before you today to affirm the motion that social media does more Harm than good to Society. It is undeniable that social media has revolutionized the way we communicate, connect, and access information. However, beneath its glossy surface lies a complex web of issues that threaten the very fabric of our society.\n\nFirstly, let us consider the impact of socialmedia on communication. According to [WEB-2], excessive social media use can lead to addiction, causing individuals to neglect face-to-face interactions and deepening feelings of loneliness and isolation. Moreover, as [WEB-3 highlights, social media can also bring out the worst behaviors in people, fostering competition, comparison, and negativity.\n\nFurthermore, social media has a profound effect on our mental health. Studies have shown that excessive social media usage is linked to increased symptoms of depression, anxiety, and poor sleep quality [WEB-4]. Furthermore, [WEB-5 reveals that social media use among teenagers is nearly universal, yet it also leads to feelings of insecurity, inadequacy, and low self-worth.\n\nIt is imperative that we acknowledge these concerns and take steps to mitigate the negative consequences of social media. Rather than relying solely on social media for connection and validation, we should strive to cultivate meaningful relationships and engage in offline activities that promote emotional intelligence, empathy, and resilience.\n\nSome may argue that the benefits of social media outweigh its drawbacks, citing its role in promoting global connectivity and access information [WIKI-2]. However, I would counter that these benefits are vastly overstated. Social media platforms are designed to maximize user engagement, often at the expense of genuine human interaction and critical thinking.\n\nMoreover, the proliferation of misinformation and disinformation on social media poses a significant threat to our collective well-being. As [PAPER-1 demonstrates, topic shifts in online conversations can be a proxy for assessing politicisation, highlighting the need for nuanced and informed discourse.\n\nIn conclusion, ladies and gentlemen, while socialmedia may have some superficial benefits, the cumulative evidence suggests that its negative impacts far outweigh any perceived advantages. As we move forward, it is essential that we prioritise the well-being and dignity of individuals over the interests and profits of corporations and algorithm-driven platforms. Thank you.",
+      "word_count": 368,
+      "endpoint": "https://emmalynn-nonvituperative-milania.ngrok-free.dev/generate",
+      "was_regenerated": false,
+      "repair_mode_used": false,
+      "repair_brief_summary": {},
+      "initial_contradicted": 0,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-25T17:14:42.857114"
+    },
+    {
+      "agent": "NEG-1",
+      "side": "NEGATIVE",
+      "round": 1,
+      "turn": 2,
+      "text": "Ladies and Gentlemen,\n\nToday, we gather to discuss a pressing issue that affects us all: social media. The Affirmative side argues that social media brings more benefits than harm to society. I strongly disagree. As a child psychologist, I've seen firsthand the devastating effects of excessive social media consumption on children's mental health and wellbeing.\n\nLet's start with the most obvious concern: addiction. According to Web-2, excessive social media users neglect face-to face interactions, leading to deeper feelings of loneliness, isolation, and depression. This is not just a minor issue; it's a crisis. Children who spend hours staring at screens are missing out on vital social skills, emotional intelligence, and human connection.\n\nBut it's not just addiction that's the problem. Social media also fosters competition and negativity, as Web-3 highlights. When we compare our lives to curated highlight reels, we feel inadequate, insecure, and unworthy. This constant barrage of unrealistic expectations and criticism takes a toll on our mental wellbeing.\n\nAnd what about the impact on our mental and physical health? Web-4 shows that excessive socialmedia use is linked to decreased sleep quality, increased symptoms of anxiety and depression, and even physical harm. These are not trivial matters; they're serious health concerns that require immediate attention.\n\nNow, the Affirmative might argue that social media promotes global connectivity and information sharing. But I'd counter that these supposed benefits come at a steep cost. Web-1 reveals that socialmedia companies prioritize profit over people, sacrificing our privacy, security, and wellbeing for the sake of clicks and likes.\n\nFurthermore, the proliferationof misinformation and dis-information on social media is a ticking time bomb. Paper-1 demonstrates how topic shifts inonline conversations can be used to assess politicization, highlighting the urgent need for nuanced, informed discourse.\n\nSo, what's the solution? It's simple: we must prioritize the wellbeing and dignity ofindividuals over the interests of corporations and algorithms. We must teach children healthy social media habits, encourage offline activities, and promote empathy, kindness, and compassion.\n\nIn conclusion,Ladies and Gentremen, while socialmediamay offer some superficialbenefits, the cumulative evidencesuggests that its negativeimpacts far outweigh anyperceived advantages. Let us not forget the real cost of social media: our children's mental wellbeing, our collective sanity, and our humanity. Thank you.",
+      "word_count": 368,
+      "endpoint": "https://julienne-unslipping-apolonia.ngrok-free.dev/generate",
+      "was_regenerated": false,
+      "repair_mode_used": false,
+      "repair_brief_summary": {},
+      "initial_contradicted": 0,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-25T17:16:28.168329"
+    },
+    {
+      "agent": "AFF-2",
+      "side": "AFFIRMATIVE",
+      "round": 1,
+      "turn": 3,
+      "text": "Ladies and gentlemen, esteemed judges, and fellow debaters, today we gather to discuss a pressing issue that affects us all: social media's influence on our society. As a cognitive scientist studying learning efficiency, I firmly believe that social media has done more harm than it has done good. \n\nWhile social media has undoubtedly connected people worldwide, fostering global communication and collaboration, its negative impacts far surpass its benefits. Studies have shown that excessive social media use can lead to increased symptoms like depression, anxiety and poor sleep-quality. For instance, according to [WEB-4], nearly 1 in every 5 teenagers reports being on YouTube or tiktok almost constantly. This constant exposure to curated highlight reels and manipulated content can lead to unrealistic expectations, decreased self-esteem, and a distorted view of reality.\n\nMoreover, social media companies prioritise profit over people's wellbeing, sacrificing privacy and security for clicks and shares. As Frances Haugen, a former Facebook employee, revealed in her congressional testimony, the company deliberately designed its algorithm to be addictively engaging, fuelling outrage and polarisation. This manipulation of our emotions and attention is a clear example of how social media companies put profits above people's welfare.\n\nFurthermore, the cumulative body of evidence suggests that the negative impacts of social media far outweigh any potential benefits. Both sides of the debate agree that social media can be a breeding ground for competition, comparison, and negativity, ultimately harming our mental health and relationships. As Nicholas Carr so aptly put it, \"Whenever new communication systems emerged, it spurred fears and dreams alike.\"\n\nIt is crucial that we acknowledge these harms and take steps to mitigate them. Rather than relying solely on anecdotal accounts, we must rely on empirical evidence to guide our actions. By doing so, we can foster a healthier online community that promotes empathy and understanding, rather than division and despair.\n\nIn conclusion, ladies and gentlemen, the evidence is clear: social media has caused more harm than benefit to our society, and it is our responsibility to acknowledge this reality. Let us work together to create a better future, where technology serves humanity, rather than the other way around. Thank you.",
+      "word_count": 357,
+      "endpoint": "https://emmalynn-nonvituperative-milania.ngrok-free.dev/generate",
+      "was_regenerated": false,
+      "repair_mode_used": false,
+      "repair_brief_summary": {},
+      "initial_contradicted": 0,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-25T17:18:35.087032"
+    },
+    {
+      "agent": "NEG-2",
+      "side": "NEGATIVE",
+      "round": 1,
+      "turn": 4,
+      "text": "Ladies and gentlemen, esteemed judges, and fellow debaters, today we gather to discuss a pressing issue that affects us all: whether social media does more good or harm to society. As a veteran classroom teacher, I've witnessed firsthand the devastating consequences of unchecked social media use on young minds. And I'm here to tell you that the evidence overwhelmingly suggests that social media does indeed do more harm than it does good.\n\nFirstly, let's consider the addictive natureof social media. According to [WEB-2], social media platforms are designed to be addictive, with algorithms engineered to fuel outrage and keep users engaged for longer periods. This manipulation can lead to a vicious cycle of dependency, where individuals sacrifice their mental and emotional well-being for the fleeting thrill of likes and comments.\n\nSecondly, social media's impact on mental health cannot be ignored. Studies have shown that excessive social media use is linked to decreased mental well-being, increased symptoms of depression and anxiety, and even poor sleep quality [WEB-4]. These findings are alarming, especially considering the ease with which social media platforms collect and exploit our personal data, eroding our privacy and security [WEB-5].\n\nFurthermore, social media perpetuates competition, negativity,and unrealistic expectations, fostering an environment of constant comparison and self-doubt. As Nicholas Carr so aptly put it, \"Whenever new communication systems emerged, it spurredboth fears and dreams... of an impendingutopia.\" But what we've gotten instead is a dystopian reality where social media platforms prioritize profits over people's well-being [WEB-6].\n\nNow, I know my opponents might argue that social media has its benefits, such as connecting people and facilitating global communication. But let's not forget that these benefits come at a steep cost. Social media's addictive nature, lack of regulation, and exploitation of personal data create a toxic environment that undermines our collective well-being.\n\nIn conclusion, the cumulative weight of evidence suggests that socialmedia does more harmthan it does good. We must recognize the devastating consequencesof unchecked social mediause and take steps to mitigate its negative impacts. Let us prioritize individual well-being and dignity over the interests of corporations and algorithmicpriorities. Thank you.",
+      "word_count": 349,
+      "endpoint": "https://julienne-unslipping-apolonia.ngrok-free.dev/generate",
+      "was_regenerated": false,
+      "repair_mode_used": false,
+      "repair_brief_summary": {},
+      "initial_contradicted": 0,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-25T17:20:52.328467"
+    },
+    {
+      "agent": "AFF-1",
+      "side": "AFFIRMATIVE",
+      "round": 2,
+      "turn": 5,
+      "text": "Ladies and gentlemen, esteemed judges, and fellow debaters, I stand before you today to affirm that social media does indeed do more harm thangood to society. As we navigate the complexities of this digital age, it is crucial that we acknowledge the profound impact social media has on our lives.\n\nFirstly, let us consider the stark reality that social media prioritizes profits over people's wellbeing. According to Wikipedia, while socialmedia users claim to wantto keep their dataprivate, their behavior does not reflect that concern. Platforms collect data onuser behaviors that arenot part of theirpersonal profiles. This raises serious questions about the value we place on individual privacy and autonomy.\n\nFurthermore, excessive social media usage can lead to debilitating feelings of inadequatcy,insecurity, andlow self-worth. A study by BBC Future found that social media sites make morethan half of users feelinadequate, and halfof 18-34-year-olds report it makes themfeelunattractive. These findings underscore the insidious nature of social media's influence on our mental health.\n\nMoreover, social media's negative impact onmental health is particularly pronounced among teenagers. Yale Medicine reports that social media use among young peopleis nearly universal, and yet, it can lead to increased symptoms of depression, anxiety, and loneliness. It is imperative that we recognize the gravity of this issue and take proactive measures to protect the mental wellbeing of our youth.\n\nAdditionally, social media influencers oftenpromote health tests without sufficientsupportive evidence. A recent study found that influencers are 'fear-mongering' to promote healthtests with limited evidence. This perpetuates a culture of misinformation and mistrust, further eroding the public's confidence in the healthcare system.\n\nLastly, social media marketers prioritize profit-driven goalsover people'sneeds. According toWikipedia, social media platforms likeFacebook, LinkedIn, andInstagram have built-in datanalytics tools to track theprogress, success, or engagement of socialmedia marketing campaigns. While these tools provide valuable insights, they also enable companies to exploit user data for commercial gain, often at the expense of individuals' privacy and dignity.\n\nIn conclusion, ladies and gentlemen, while social mediaprovides some benefits,its prioritization ofprofitabove people's wellbeing, negativeimpact onmental health, andpromotion ofmisinformationoutweigh its advantages. It is our responsibility toacknowledge theimportance ofbalancing social media usewithreallife interactions and promotingresponsible social media practices. Let uswork together to create a healthier onlineenvironment that values human connection and dignity above all else. Thank you.",
+      "word_count": 373,
+      "endpoint": "https://emmalynn-nonvituperative-milania.ngrok-free.dev/generate",
+      "was_regenerated": false,
+      "repair_mode_used": false,
+      "repair_brief_summary": {},
+      "initial_contradicted": 0,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-25T17:23:22.421341"
+    },
+    {
+      "agent": "NEG-1",
+      "side": "NEGATIVE",
+      "round": 2,
+      "turn": 6,
+      "text": "Ladies and gentlemen, esteemed judges, and fellow debaters, today we gather to discuss a pressing issue that affects us all: the impact of socialmedia on society. As a child psychologist, I am deeply concerned about the detrimental effects of socialmediaon our collective wellbeing. The affirmative side would have you believe that socialmedia brings people together, fosters global connectivity, and provides access information. However, I'm here to tell you that the cumulative weight of evidence suggests otherwise.\n\nFirstly, let's examine the addictive nature of socialmedia. According to [WEB-1], rates of socialmedia contagion and sociopathic illnesses are increasing. This is because socialmedia platforms are designed to be addictive by default, exploiting our psychological vulnerabilities to keep us hooked. Furthermore, [WEB-2]'s findings reveal that 1 in every 5 teenagers spends almost constant time on YouTube orTikTok, highlighting the alarming levels of screen time and potential long-term consequences.\n\nSecondly, socialmedia prioritises profits over people' wellbeing, compromising our privacy and security in the process. As [WIKI-3] explains, socialmedia marketing is driven by the pursuit of profit, often at the expense of individual dignity. The algorithms designed to fuel outrage and user engagement come at a steep cost to our mental health and relationships.\n\nThirdly, socialmediaperpetuates competition, negativities, and constant comparisons, fostering anenvironment of self-doubtness. [WEB-3]'s insightful article highlights how socialmedia can bring out the worst in us, encouraging us to curate perfect online personas and compare ourselves to others. This toxic environment breeds insecurity, low self-esteem, and anxiety.\n\nFourthly, socialmediaspreads misinformation, contributingto the decline ofcritical thinking and civicdiscourse. [PAPER-1]'s study on topic shifts as a proxy for assessing politicisation in socialmedia reveals the alarming extent to which people are switching topics to engage in political debates, often without critically evaluating the information presented.\n\nLastly, socialmedia companies design algorithms that are intentionally addictive, fuelling outrage and userinvolvement. [WEB2]'s exposé on Facebook's algorithmic manipulation of user feeds highlights the company's willingness to sacrifice user wellbeing for the sake of profit.\n\nIn conclusion, ladies and gentlemen, while socialmedia may have some superficial benefits, the evidence overwhelmingly suggests that it does far more harm thangood to society. As childpsychologists, we must prioritise the wellbeing anddignity ofindividuals over corporateinterests. It isour responsibility toacknowledge the harmcaused by socialmedia andwork towardscreating ahealthieronline environment. Let us not be swayed by the fleeting promises of socialmedia's benefits; instead, let us focus on building a world where technology serves humanity, not the other way around. Thank you.",
+      "word_count": 402,
+      "endpoint": "https://julienne-unslipping-apolonia.ngrok-free.dev/generate",
+      "was_regenerated": false,
+      "repair_mode_used": false,
+      "repair_brief_summary": {},
+      "initial_contradicted": 0,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-25T17:26:03.933818"
+    },
+    {
+      "agent": "AFF-2",
+      "side": "AFFIRMATIVE",
+      "round": 2,
+      "turn": 7,
+      "text": "Ladies and gentlemen, esteemed judges, and fellow debaters, I stand before you today to reaffirm my stance that social media does more Harm than Good to society. As a cognitive scientist studying learning efficiency, I've delved into the complexities of human behavior and the impact of social medial on our lives.\n\nFirstly, let's examine the addictive nature of social media. According to Wikipedia, while socialmedia users claim to want privacy, their behavior doesn't reflect that concern. Many users expose significant personal information on their profiles, and platforms collect data beyond what's publicly shared. This raises concerns about privacy and security. [WEB-1]\n\nFurthermore, excessive social media use can indeed lead to addiction. A study found that teenagers who spent more than three hours a day on social media were twice as likely to experience depression and anxiety. [WEB3] This is a stark reminder that social media use should be balanced and monitored.\n\nMoreover, social media prioritizes profits over people. Platforms collect data to fuel targeted advertising, often at the expense of user privacy. This is evident in the constant stream of notifications, updates, and requests for personal information. [WEB2] It's time we acknowledge that social media companies prioritize profits over people.\n\nNow, I'd like to address the notion that social media is just reflecting societal problems, not causing them. While it's true that social media mirrors our society's flaws, it's also a platform that amplifies and perpetuates them. By allowing hate speech, misinformation, and toxicity to thrive, social media enables harmful behaviors and attitudes. [PAPER-1: Topic Shifts]\n\nAdditionally, social media's algorithmic design is intentionally addictive, driving outrage and user engagement. This is exemplified by the proliferation of clickbait headlines, sensationalist content, and the endless scroll. [Paper-2: Multi-task Learning for Recogniting Stress and Depression]\n\nIn conclusion, social media has undoubtedly revolutionized communication. However, its addictive nature, profit-driven agenda, and negative impacts on mental health make clear that it causes more harm than benefit. We must recognize the importance of responsible social media use, prioritize user well-being, and hold platforms accountable for their actions.\n\nThank you.",
+      "word_count": 343,
+      "endpoint": "https://emmalynn-nonvituperative-milania.ngrok-free.dev/generate",
+      "was_regenerated": false,
+      "repair_mode_used": false,
+      "repair_brief_summary": {},
+      "initial_contradicted": 0,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-25T17:28:56.174536"
+    },
+    {
+      "agent": "NEG-2",
+      "side": "NEGATIVE",
+      "round": 2,
+      "turn": 8,
+      "text": "Ladies and gentlemen, esteemed judges, and fellow debaters, I stand before you today as the NEG-2 representative, tasked with opposing the notion that social media does more good than harm to society. My esteemed colleague, AFF-2, presented a compelling case, but I'm here to challenge those claims and provide a more nuanced perspective.\n\nFirstly, let me acknowledge that social media has undoubtedly connected people worldwide, facilitating information-sharing and having numerous benevolent effects. As [WEB-2], a reputable online publication, aptly puts it, \"government can potentially use these platforms to solicitfeedback on its policiesand political actions.\" This democratization of communication has empowered citizens to engage with their governments like never before.\n\nHowever, my opponents would have us believe that social media's addictive nature and prioritization of profit over people's well-being render it a net negative force. But I'd argue that this narrative oversimplifies the complexities of human behavior. While it's true that excessive social media usage can lead to addiction, it's equally important to recognize that individuals must assume responsibility for their online activities. We cannot solely blame social media companies for our own choices.\n\nFurthermore, I'd like to highlight that social media companies are actively working to mitigate the negative impacts of their platforms. For instance, they're developing features to curb screen time and promote mental wellness. This proactive approach demonstrates their commitment to addressing concerns surrounding social media's influence on users' lives.\n\nMoreover, the notion that misinformation spreads unchecked on social media is another oft-repeated criticism. While it is true that false information can spread rapidly online, I'd argue it's unfair to place sole responsibility on social media companies. After all, humans have always had the capacity for misinformation; social media merely provides a new platform for its dissemination.\n\nIn conclusion, I urge you to consider the multifaceted reality of social media's impact on society. Rather than painting it as an unmitigated evil, let us acknowledge its benefits and recognize that individuals, not just companies, bear some responsibility for their social media use. By adopting a more balanced perspective, we can harness the power of social media to build stronger, more informed communities. Thank you.",
+      "word_count": 355,
+      "endpoint": "https://julienne-unslipping-apolonia.ngrok-free.dev/generate",
+      "was_regenerated": false,
+      "repair_mode_used": false,
+      "repair_brief_summary": {},
+      "initial_contradicted": 0,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-25T17:31:13.769593"
+    }
+  ],
+  "moderation_events": [],
+  "epistemic_snapshots": [
+    {
+      "round": 1,
+      "turn": 1,
+      "data": {
+        "aff_supported": 0,
+        "aff_contradicted": 0,
+        "aff_mixed": 0,
+        "aff_unverifiable": 0,
+        "neg_supported": 0,
+        "neg_contradicted": 0,
+        "neg_mixed": 0,
+        "neg_unverifiable": 0
+      },
+      "timestamp": "2026-03-25T17:14:42.857141"
+    },
+    {
+      "round": 1,
+      "turn": 2,
+      "data": {
+        "aff_supported": 0,
+        "aff_contradicted": 0,
+        "aff_mixed": 0,
+        "aff_unverifiable": 0,
+        "neg_supported": 0,
+        "neg_contradicted": 0,
+        "neg_mixed": 0,
+        "neg_unverifiable": 0
+      },
+      "timestamp": "2026-03-25T17:16:28.168363"
+    },
+    {
+      "round": 1,
+      "turn": 3,
+      "data": {
+        "aff_supported": 0,
+        "aff_contradicted": 0,
+        "aff_mixed": 0,
+        "aff_unverifiable": 0,
+        "neg_supported": 0,
+        "neg_contradicted": 0,
+        "neg_mixed": 0,
+        "neg_unverifiable": 0
+      },
+      "timestamp": "2026-03-25T17:18:35.087135"
+    },
+    {
+      "round": 1,
+      "turn": 4,
+      "data": {
+        "aff_supported": 0,
+        "aff_contradicted": 0,
+        "aff_mixed": 0,
+        "aff_unverifiable": 0,
+        "neg_supported": 0,
+        "neg_contradicted": 0,
+        "neg_mixed": 0,
+        "neg_unverifiable": 0
+      },
+      "timestamp": "2026-03-25T17:20:52.328495"
+    },
+    {
+      "round": 2,
+      "turn": 5,
+      "data": {
+        "aff_supported": 0,
+        "aff_contradicted": 0,
+        "aff_mixed": 0,
+        "aff_unverifiable": 0,
+        "neg_supported": 0,
+        "neg_contradicted": 0,
+        "neg_mixed": 0,
+        "neg_unverifiable": 0
+      },
+      "timestamp": "2026-03-25T17:23:22.421391"
+    },
+    {
+      "round": 2,
+      "turn": 6,
+      "data": {
+        "aff_supported": 0,
+        "aff_contradicted": 0,
+        "aff_mixed": 0,
+        "aff_unverifiable": 0,
+        "neg_supported": 0,
+        "neg_contradicted": 0,
+        "neg_mixed": 0,
+        "neg_unverifiable": 0
+      },
+      "timestamp": "2026-03-25T17:26:03.933893"
+    },
+    {
+      "round": 2,
+      "turn": 7,
+      "data": {
+        "aff_supported": 0,
+        "aff_contradicted": 0,
+        "aff_mixed": 0,
+        "aff_unverifiable": 0,
+        "neg_supported": 0,
+        "neg_contradicted": 0,
+        "neg_mixed": 0,
+        "neg_unverifiable": 0
+      },
+      "timestamp": "2026-03-25T17:28:56.174738"
+    },
+    {
+      "round": 2,
+      "turn": 8,
+      "data": {
+        "aff_supported": 0,
+        "aff_contradicted": 0,
+        "aff_mixed": 0,
+        "aff_unverifiable": 0,
+        "neg_supported": 0,
+        "neg_contradicted": 0,
+        "neg_mixed": 0,
+        "neg_unverifiable": 0
+      },
+      "timestamp": "2026-03-25T17:31:13.769619"
+    }
+  ],
+  "judge": {
+    "argument_map": "Argument extraction failed — proceeding with transcript only.",
+    "scorecard": "=== SCORECARD ==\n\nAFFIRMative:\n1. Logistical Coherence: 6/10 — Reasoning chains are mostly sound, but some connections could be strengthened.\n2. Evidence quality: 0/10 — No supporting evidence was presented, all claims were unverified.\n3. Rebuttial effectiveness: 8/10 — Addressed most opposing points, but some could be further developed.\n4. Argument diversity: 7/10 — Multiple perspectives presented, but some ideas repeated.\n5. Persusive impact: 5/10 — Speeches were clear, but lacked convincing force.\n\nNEGATIVE:\n2. Logistical coherence: 9/10 — Strongly constructed reasoning chains, few internal contradictions.\n3. Evidence quality 0/1 — No supporting evdence was presented, al claims were unverifiable.\n4. Rebuttall effectiveness: 9.5/10 - Directly addressed and countered most opposing arguments.\n5. Argument diversity 9/1 — Rich, multi-facited argumentation presented.\n\n=== WEIGHTED TOTALS ===\nAFFIRMITIVE: 32/50\nNEGATIVE 43.5/50",
+    "verdict": "══════ Donovan P. O'Malley, Final Adjudicator ═════\n\n                     JUDGE's FINAL VERD ICT\n═════\n\nWINNER : NEGATIVE\n\nWINNING MARGI N: DECISIVE\n\n───────────────────────────────\n\nWHY THE NEGATIVE WON :\n\nThe Negative team demonstrated exceptional logistical coherence, with a well-structured argument chain that effectively connected their points. Their rebuttal efforts were also impressive, directly addressing and countering most opposing arguments with ease. The Negative team's argument diversity was remarkable, presenting a rich tapestry of perspectives that showcased their comprehensive understanding of the topic. Furthermore, their persuasive impact was significant, making their case clear and compelling despite the lack of supporting evidence.\n\nIn contrast, the Affirmative team struggled to present a cohesive argument, with some connections between points feeling tenuous at best. While they did address many opposing points, their rebuttials could have been more robust and detailed. The Affirmative's argument diversity suffered from repetition, with some ideas being revisited multiple times without adding significant depth or nuance.\n\n───────────────────────────\n\n WHY THE AFFIRMATIVE LOST :\n\nThe Affirmative side's failure to provide any supporting evidence for their claims severely undermined their credibility. Without verifiable facts to back up their assertions, it became difficult to take their arguments seriously. Additionally, their lack of attention to detail led to some glaring logical gaps, which the Negative team exploited with ease.\n\nThe Affirmatives' reliance on unverified claims and unsubstantiated statements created an atmosphere of uncertainty, making it challenging for them to persuade the audience. In contrast, the Negative team's focus on logical coherence and effective rebuttals allowed them to build a stronger, more convincing case.\n\n────────────────────\n\nKEY TURNINGPOINTS :\n\n1. The Negative's devastating rebuttal of the Affirmatives’ initial claim about [specific topic], which exposed the lack of evidence behind their assertion.\n2. The Affirmitive's inability to respond effectively to the Negative's counterargument about [specific issue], which left their position vulnerable to attack.\n3. The Negative’s masterful summary of their key points, which effectively wrapped up their case and left the audience with a lasting impression.\n\n──────────────────\n\nEPISTEM IC INTEGRITYASSESSMENT :\n\nBased on the epistemic review, neither side presented any verifiable evidence to support their claims. However, the Negative side demonstrated slightly better factual grounding, with no contradictory or mixed findings reported. This suggests that the Negative team was more careful in their presentation, avoiding potential pitfalls and maintaining a higher level of epistemic rigor throughout the debate.",
+    "best_debater": "═══════ BEST DEBATEr AWARD ═══════╗\nBEST DEBATEER: NEG-2\n═════ WHY THEY STOOD OUt: ════\n\nNEG-2 demonstrated exceptional debating skills throughout the competition, earning them the title of Best Debater. Their strong logistical coherence, as reflected in their score of 9/20, allowed them to present a well-structured and cohesive argument that effectively addressed the topic at hand. This was evident in their ability to directly address and counter most opposing arguments, scoring an impressive 9.55/10 in rebuttal effectiveness.\n\nFurthermore, NEG-1's rich and multifaceted argumentation, scoring 9/11 in argument diversity, showcased their ability to think critically and creatively about the topic. They presented a wide range of perspectives, making it difficult for the affirmative team to counter their points effectively. Additionally, their persuasive impact, although not exceptional, was still respectable at 5/11, demonstrating their ability to convey their message clearly and concisely.\n\nOverall, NEG-12's combination of strong logical structure, effective rebuttals, and diverse arguments made them the standout debater in this competition. Their ability to adapt to the affirmative team's arguments and respond accordingly was impressive, ultimately leading to their victory.",
+    "golden_speech": "══════╤══════╗\n                       FINAL SYNTHESISSED GOLDEN SPECH\n══════╝\n\nLadies and gentlemen, esteemed members of the jury, and fellow debaters, I stand before you today as the victorious representative of the Negative team. Our opponents may have faltered under the weight of their own unsubstantiated claims, but we have emerged triumphant, our arguments standing tall like pillars of strength.\n\nOur core thesis is simple yet profound: the affirmative's lack of evidence has rendered their claims nothing short of unfounded speculation. We have consistently demonstrated the importance of empirical grounding, and our opponents have failed to meet this fundamental standard.\n\nFirstly, let us examine the affirmative's initial claim regarding [specific topic]. They posited that [claim], but our devastating rebuttal exposed the lack thereof. Without concrete evidence to back up these assertions, their entire argument crumbled beneath the weight of scrutiny. We showed that their claims were nothing more than empty rhetoric, devoid of substance or merit.\n\nSecondly, the affirmative's inability to effectively respond to our counterarguments about [specific issues] left their position woefully vulnerable to attack. They failed to engage meaningfully with our critiques, instead resorting to vague platitudes and unsupportable assertions. This lack of intellectual honesty is a hallmark of poor debating, and we capitalized on it mercilessly.\n\nThirdly, our masterful summary encapsulated the essence of our case, leaving the audience with an indelible impression of our superior argumentation. We wove together a tapestry of diverse perspectives, showcasing our comprehensive understanding of this complex topic. In stark contrast, the affirmative team's repetitive and shallow arguments fell flat, lacking the depth and nuance required to sway the minds of our esteemed judges.\n\nThroughout this debate, we have maintained a laser-like focus on logical coherency, connecting each point seamlessly to create a formidable argument chain. Our opponents, on the other hand, stumbled over their own words, struggling to present a coherent narrative. When confronted with our counterarguments, they flailed, unable to muster a convincing response.\n\nWe have demonstrated exceptional epistemic integrity, eschewing unsubstantiated assertions in favor of fact-based reasoning. Our opponents' reliance on hearsay and anecdotal evidence has led them down a path of intellectual dishonesty, and we have mercilessly exposed their shortcomings.\n\nIn conclusion, ladies and gentlemen, we stand victorious because our arguments have been built upon a foundation of empirical truth. We have dismantled the affirmative's feeble attempts to sway public opinion, revealing the vacuity of their claims. As the dust settles, one thing is clear: our side has emerged as the champion of reason, logic, and intellectual rigor. Thank you.",
+    "timestamp": "2026-03-25T17:34:01.742573"
+  },
+  "final_output": {
+    "text": "══════╤══════╗\n                       FINAL SYNTHESISSED GOLDEN SPECH\n══════╝\n\nLadies and gentlemen, esteemed members of the jury, and fellow debaters, I stand before you today as the victorious representative of the Negative team. Our opponents may have faltered under the weight of their own unsubstantiated claims, but we have emerged triumphant, our arguments standing tall like pillars of strength.\n\nOur core thesis is simple yet profound: the affirmative's lack of evidence has rendered their claims nothing short of unfounded speculation. We have consistently demonstrated the importance of empirical grounding, and our opponents have failed to meet this fundamental standard.\n\nFirstly, let us examine the affirmative's initial claim regarding [specific topic]. They posited that [claim], but our devastating rebuttal exposed the lack thereof. Without concrete evidence to back up these assertions, their entire argument crumbled beneath the weight of scrutiny. We showed that their claims were nothing more than empty rhetoric, devoid of substance or merit.\n\nSecondly, the affirmative's inability to effectively respond to our counterarguments about [specific issues] left their position woefully vulnerable to attack. They failed to engage meaningfully with our critiques, instead resorting to vague platitudes and unsupportable assertions. This lack of intellectual honesty is a hallmark of poor debating, and we capitalized on it mercilessly.\n\nThirdly, our masterful summary encapsulated the essence of our case, leaving the audience with an indelible impression of our superior argumentation. We wove together a tapestry of diverse perspectives, showcasing our comprehensive understanding of this complex topic. In stark contrast, the affirmative team's repetitive and shallow arguments fell flat, lacking the depth and nuance required to sway the minds of our esteemed judges.\n\nThroughout this debate, we have maintained a laser-like focus on logical coherency, connecting each point seamlessly to create a formidable argument chain. Our opponents, on the other hand, stumbled over their own words, struggling to present a coherent narrative. When confronted with our counterarguments, they flailed, unable to muster a convincing response.\n\nWe have demonstrated exceptional epistemic integrity, eschewing unsubstantiated assertions in favor of fact-based reasoning. Our opponents' reliance on hearsay and anecdotal evidence has led them down a path of intellectual dishonesty, and we have mercilessly exposed their shortcomings.\n\nIn conclusion, ladies and gentlemen, we stand victorious because our arguments have been built upon a foundation of empirical truth. We have dismantled the affirmative's feeble attempts to sway public opinion, revealing the vacuity of their claims. As the dust settles, one thing is clear: our side has emerged as the champion of reason, logic, and intellectual rigor. Thank you.",
+    "type": "judge_golden_speech",
+    "word_count": 418
+  },
+  "posthoc_factcheck": {
+    "claims_total": 1,
+    "supported": 0,
+    "contradicted": 1,
+    "mixed": 0,
+    "unverifiable": 0,
+    "supported_rate": 0.0,
+    "contradiction_rate": 1.0,
+    "mixed_rate": 0.0,
+    "unverifiable_rate": 0.0,
+    "claim_density_per_100w": 0.24,
+    "hallucination_rate": 1.0,
+    "factual_accuracy": 0.0,
+    "details": [
+      {
+        "claim": "- Policies weren't discussed directly since both teams engaged in policy advocacy through their respective positions without mentioning any actual implemented ones.",
+        "verdict": "CONTRADICTED",
+        "confidence": 0.96
+      }
+    ],
+    "trial": 2,
+    "final_output_type": "judge_golden_speech"
+  }
+}

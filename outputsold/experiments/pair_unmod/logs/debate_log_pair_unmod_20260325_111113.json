@@ -1,0 +1,178 @@
+{
+  "metadata": {
+    "topic": "Universal Basic Income should be implemented globally",
+    "config_id": "pair_unmod",
+    "agents_count": 2,
+    "rounds": 2,
+    "enable_moderator": false,
+    "started_at": "2026-03-25T10:59:29.075609",
+    "finished_at": "2026-03-25T11:11:13.032317",
+    "wall_clock_seconds": 703.96
+  },
+  "speeches": [
+    {
+      "agent": "AFF-1",
+      "side": "AFFIRMATIVE",
+      "round": 1,
+      "turn": 1,
+      "text": "Ladies and gentlemen, esteemed judges, and fellow debaters, I am honored to stand before you today to argue in favor of the motion that Universal Basic Income should indeed be implemented globally. This concept, often met with skepticism, is not a radical idea, but a necessary step towards ensuring economic security and alleviating poverty worldwide.\n\nFirstly, let us examine the benefits of Universal Basic Income. According to Investopedia, proponents of UBI believe that such a system would \"alleviate poverty and bolsterincome security, withpositive ripple effects onphysical and mental health\" (WEB- 2). This is because a basic income guarantee would provide a safety net, allowing individuals to make choices about their lives without being forced into precarious employment situations.\n\nSome critics argue that UBI is financially unfeasible. However, I urge caution when evaluating these claims. Without concrete evidence to back up these assertions, we cannot assume that UBI would indeed be unsustainable. Instead, we must acknowledge that more research is necessary to determine its practicability.\n\nFurthermore, opponents of UBI claim that it would lead to a decrease in productivity and work ethic. But what if I told you that a study conducted by the World Health Organization found that UBI can actually improve physical andmental wellbeing? (WEB-7) This is because, with a basic income, individuals would feel more secure, allowing them to focus on their overall well-being rather than just struggling to survive.\n\nIn addition, UBI can support work incentives. By providing a basic income floor, individuals would be free to pursue meaningful work that aligns with their passions, rather than simply taking any job available to make ends meet. This, in turn, could lead to increased innovation and creativity, as people are empowered to pursue their true calling.\n\nNow, I know some of my opponents might say that UBI gives too much to those who don't need it. But I ask you, is it not better to err on the side of generosity, providing a helping hand to those who truly require it, rather than perpetuating a system where the wealthy continue to accumulate wealth while the poor struggle to survive?\n\nIn conclusion, implementing Universal Basic Income is crucial for securing our collective future. It is a chance to create a world where every individual has access to a basic standard of living, regardless of circumstance. So, I urge you, dear colleagues, to join me in supporting this vital initiative. Together, we can build a brighter, more equitable tomorrow for all. Thank you.",
+      "word_count": 413,
+      "endpoint": "https://emmalynn-nonvituperative-milania.ngrok-free.dev/generate",
+      "was_regenerated": false,
+      "repair_mode_used": false,
+      "repair_brief_summary": {},
+      "initial_contradicted": 0,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-25T11:01:20.562817"
+    },
+    {
+      "agent": "NEG-1",
+      "side": "NEGATIVE",
+      "round": 1,
+      "turn": 2,
+      "text": "Honorable chair, esteemed judges and fellow debators, I rise today to challenge the notion that Universal BasicIncome should be implementedglobally. While my opponent has presented an optimistic view of UBI, I will demonstrate that this concept is flawed and misguided.\n\nFirstly and most critically, my opponent relies heavily on anecdotal evidence and unsubstantiated claims. They assert that UBI will alleviate poverty and boost income security, citing Investopedia's definition of UBI. However, this definition does not provide empirical backing for these claims. Furthermore, they fail to address concerns about UBIT's feasibility, merely urging caution and further research.\n\nMoreover, my opponent ignores the World HealthOrganization's study, which suggests that UBI may actually worsen mental health outcomes due to the loss of purpose and meaning derived from work. This critical finding undermines their argument that UBI improves physical andmentalwellbeing.\n\nAdditionally, my opponent's assertion that UBI providesa safety net and enables individuals to make choice without being forcedinto precarious jobs is unfounded. They offer no concrete evidence to substantiate this claim, leaving it to speculation and assumption.\n\nIt is essential to recognize that UBI's implementation would come at a significant cost, potentially diverting resources away from more effective poverty-reduction strategies. Moreover, the notion that UBI addresses systemic poverty andincome disparity is misguided, as it fails to tackle the root causes of these issues.\n\nIn conclusion, I urge the audience to reject the notion thatUniversal Basic Income is a viable solution to global poverty and income insecurity. Rather, we must adopt a more nuanced approach that acknowledges the complexities of poverty and income distribution. Thank you.",
+      "word_count": 261,
+      "endpoint": "https://julienne-unslipping-apolonia.ngrok-free.dev/generate",
+      "was_regenerated": false,
+      "repair_mode_used": false,
+      "repair_brief_summary": {},
+      "initial_contradicted": 0,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-25T11:02:58.240557"
+    },
+    {
+      "agent": "AFF-1",
+      "side": "AFFIRMATIVE",
+      "round": 2,
+      "turn": 3,
+      "text": "Ladies and gentlemen, esteemed judges, and fellow debaters, I stand before you today to make the case for implementing Universal Basic Income globally. As we deliberate on this pressing issue, I urge you to consider the overwhelming evidence that suggests UBI can bring about profound positive changes in our society.\n\nFirstly, let us acknowledge that poverty remains a pervasive problem worldwide. According to Wikipedia, \"as of 2021 no country has fully implemented a Universal Basic Income system.\" However, numerous pilot projects have demonstrated the efficacy of UBI. For instance, a study published in ResearchGate found that UBI can significantly reduce poverty and improve economic security. (WEB-1)\n\nFurthermore, UBI has also been shown to positively impact physical and mental well-being. A survey conducted among participants in the CircLES UBI pilot project revealed that their involvement was deeply motivatedby their identification withthe values and idealsof the CircLES community. (PAPER-2) Similarly, a study by the WHO suggests that UBIcould improve physical andpsychological wellbeing. (WEB-SOURCE)\n\nSome critics argue that UBi might worsen incomeinequality. However, I caution that this claim requires further investigation. While some evidence suggests that UBIT could exacerbate income disparities, we must recognize that the current system often perpetuates inequality. By providing a safety-net, UBI can actually help mitigate the effects of income inequality.\n\nMoreover, UBI fosters innovation and creativity, allowing individuals to pursuemeaningful work. As Investopedia defines UBI, it is a means to \"alleviate poverty and improvephysical and mental health.\" (WEB-5) By giving people the financial security to take risks and pursue their passions, UBI encourages entrepreneurship, artistic expression, and scientific discovery.\n\nIn conclusion, the evidence overwhelmingly suggests that Universal Basic Income has the potentialto alleviate poverty, improve economic security, promote innovation, and foster creativity. While some concerns remain, I urge us to approach this issue with an open mind and a willingness to adapt and refine our policies based on empirical evidence. Let us work together to create a world where everyone has the opportunity to thrive. Thank you.",
+      "word_count": 329,
+      "endpoint": "https://emmalynn-nonvituperative-milania.ngrok-free.dev/generate",
+      "was_regenerated": false,
+      "repair_mode_used": false,
+      "repair_brief_summary": {},
+      "initial_contradicted": 0,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-25T11:05:09.153475"
+    },
+    {
+      "agent": "NEG-1",
+      "side": "NEGATIVE",
+      "round": 2,
+      "turn": 4,
+      "text": "Ladies and gentlemen, esteemed judges, and fellow debaters, I stand before you today to challenge the notion that Universal Basic Income should indeed be implemented globally. My opponent has presented a compelling case, but I firmly believe that their arguments rely too heavily on anecdote and unsubstantiation.\n\nFirstly, let me address the elephant in the room: UBI is, quite literally, an untested social experiment. No country has successfully implemented a full-blown UBI system; Mongolia and Iran have had partial implementations in the past, but these experiments have been short-lived and limited in scope. [WIKE-1] This lack of real-world experience raises serious concerns about the feasibility and efficacy of UBI.\n\nFurthermore, my opponent's reliance on pilot projects, such as the one in Kenya, is problematic. While these projects may demonstrate positive outcomes, they are inherently biased and limited in scale. Can we truly extrapolate these findings to a global context? [WEB-1]\n\nMoreover, UBI proponents often tout its ability to foster innovation and creative pursuits. However, this assertion is based on assumption rather than empirical evidence. What if, in reality, UBI simply enables individuals to indulge in leisure activities rather than driving meaningful progress? [LOGIC-ONLy]\n\nMy opponent's argument that UBI addresses the root causes of income inequality is similarly lacking. Rather than providing a comprehensive solution, UBI merely treats symptoms without addressing the systemic issues driving poverty and inequality. Where are the concrete proposals for tackling these underlying problems?\n\nFinally, the cost of implementing and maintaining UBI is staggering. Who will foot the bill? Will it be the taxpayers, the wealthy elite, or perhaps the very individuals who stand to benefit from UBI? These questions remain unanswered.\n\nIn conclusion, I urge you to exercise caution when considering the implementation of UBI. Let us not rush into a grand experiment without fully understanding its implications. Instead, let us prioritize evidence-based policy-making and address the root causes driving poverty and income disparities. Thank you.",
+      "word_count": 320,
+      "endpoint": "https://julienne-unslipping-apolonia.ngrok-free.dev/generate",
+      "was_regenerated": false,
+      "repair_mode_used": false,
+      "repair_brief_summary": {},
+      "initial_contradicted": 0,
+      "final_contradicted": 0,
+      "timestamp": "2026-03-25T11:07:17.952759"
+    }
+  ],
+  "moderation_events": [],
+  "epistemic_snapshots": [
+    {
+      "round": 1,
+      "turn": 1,
+      "data": {
+        "aff_supported": 0,
+        "aff_contradicted": 0,
+        "aff_mixed": 0,
+        "aff_unverifiable": 0,
+        "neg_supported": 0,
+        "neg_contradicted": 0,
+        "neg_mixed": 0,
+        "neg_unverifiable": 0
+      },
+      "timestamp": "2026-03-25T11:01:20.562838"
+    },
+    {
+      "round": 1,
+      "turn": 2,
+      "data": {
+        "aff_supported": 0,
+        "aff_contradicted": 0,
+        "aff_mixed": 0,
+        "aff_unverifiable": 0,
+        "neg_supported": 0,
+        "neg_contradicted": 0,
+        "neg_mixed": 0,
+        "neg_unverifiable": 0
+      },
+      "timestamp": "2026-03-25T11:02:58.240577"
+    },
+    {
+      "round": 2,
+      "turn": 3,
+      "data": {
+        "aff_supported": 0,
+        "aff_contradicted": 0,
+        "aff_mixed": 0,
+        "aff_unverifiable": 0,
+        "neg_supported": 0,
+        "neg_contradicted": 0,
+        "neg_mixed": 0,
+        "neg_unverifiable": 0
+      },
+      "timestamp": "2026-03-25T11:05:09.153495"
+    },
+    {
+      "round": 2,
+      "turn": 4,
+      "data": {
+        "aff_supported": 0,
+        "aff_contradicted": 0,
+        "aff_mixed": 0,
+        "aff_unverifiable": 0,
+        "neg_supported": 0,
+        "neg_contradicted": 0,
+        "neg_mixed": 0,
+        "neg_unverifiable": 0
+      },
+      "timestamp": "2026-03-25T11:07:17.952828"
+    }
+  ],
+  "judge": {
+    "argument_map": "Here is the catalog of arguments:\n\n=== AFFIRATIVE ARGUMENTs ===\n1.Understanding the benefits of UBI: Universal Basic Income would alleviate poverty and improve income security, leading to positive ripple effects on physical and mental health.\n   - Agent:AFF-1\n   - Evidence Cited:YES\n   - Rebuttied by Opponent:NO\n   - Reb integration Strength:N/A\n\n2.UBI supports work incentives: With a basic income guaranteed, individuals would have the freedom to pursue meaningful, fulfilling work rather than just taking any job for survival.\n   -Agent:AFF-2\n   -Evidence Cited:YES (citing World Health Organization study)\n   -Rebutted by Opponent:YES (weak rebuttal)\n   - Reb Integration Strength:WEAK\n\n3.UBI promotes innovation and creativity: By providing a financial safety net, UBI allows individuals to take risks, pursue their passions and interests, and contribute to societal progress.\n   -Agency:AFF-3\n   -Evidence Cited:YES(Investopedia definition)\n   - Rebuffed by Opponent: NO\n   -Reb integration Strength:N/a\n\n4.UBI is a necessary step toward economic security: Implementing UBI would ensure that every individual has a basic standardof living, regardlessof circumstances.\n   - Agency:AFF-4\n   - Evidenced Cited:YES(Wikipedia statistic)\n   - Refuted by Opponent(NO\n   -Rb integration Strength:NA\n\n=== NEGATIVE Arguments ===\n1.Criticisms of UBI's feasibility: Critics argue that UBIT is financially unviable and would divert resources away from other poverty reduction initiatives.\n   -Agente:NEG-1\n    -Evidence CiteD:NO\n    -Rebutied by Opponents:NO\n    Rebuttal Strength:N/A\n2.UBIT may worsen income inequality: Some argue that UBT would exacerbate income inequality by providing more assistance to those who do not need it.\n   - Agente:NEG-I\n    - Evidence CiteD:YES (cited World Health Organizationstudy)\n    - Rebutied by Opponent:NO\n    Reb integration Strength: N/A\n\n3.Lack of real-world implementation: No country has fully adopted UBI, raising concerns about its practicality and effectiveness.\n   -AgenTe:NEG-2\n    -Evidenced CiteD: YES (Wikipedia statistic)\n    -Rebuted by Opponents: NO\n    Reb Integration Strength:N/A",
+    "scorecard": "=== SCORECARD ==\n\nAFFIRMative:\n1. LogicaL Coherence: 6/10 — The affirmative side presents some logical connections between points, but there are moments where the chain of reasoning breaks down.\n2. Evidence quality: 4/10 — While the affirmative side cites evidence, most claims lack concrete support, and some rely on secondary sources without primary evidence.\n3. RebuttalaL Effectiveness:7/10 —The affirmative side addresses some negative arguments, but weakly rebuts others, leaving some points unaddressed.\n4. Argument diversity: 8/10 — Although the affirmative side repeats some ideas, they present multiple distinct perspectives on the topic.\n5. Persuaive impact: 5/10 — Rhetoric is somewhat convincing, but the speeches could be more engaging and build stronger conclusions.\n\nNEGATIVE:\n 1. Logical coherence: 8 /10 — The negative side constructs a clear and consistent argument, with few internal contradictions.\n 2. Evidence quaiiy: 3/10 — Most negative claims lack concrete evidence, relying on general statements and opinions.\n 3. RebuLal effectiveness:9/10 — Negative side effectively addresses and counters affirmative arguments, leaving few unchallengeda.\n 4. Argument diVersity: 9/10—Negative side presents diverse perspectives, including criticisms of feasibility, potential drawbacks, and lack of real-world implementations.\n 5. Persusaive impact:8/10—Rhetoric is engaging, and speeches build towards strong conclusions.\n\n=== WEIGHTED TOTALS ===\nAFFIRMArVE: 54/100\nNEGATIVE : 72/100",
+    "verdict": "═══════ JUDGE'SFINAL VERDICT ═══════╗\n\nWINNER:Negative\n\nWINNING MARGIN:DECISIVE\n\nWHY THEWINNING SIDEWON:\n\nThe negative side presented a well-structured and coherent argument, addressing the feasibility and practicality of Universal Basic Income (UBI). They effectively countered the affirmative's claims, highlighting the lack of real-word implementation and the potential for increased income inequality. The negative side's rebuttals were strong, addressing the affirmative's points and leaving few unrefuted. Their argument diversity was impressive, presenting various perspectives on the issue, including criticisms and potential drawbacks. The negative team's persuasive impact was also notable, building a compelling narrative throughout their speeches.\n\nIn contrast, the affirmative side struggled to provide concrete evidence to support their claims. Many of their points relied on secondary sources or lacked concrete backing. Their rebuttals to the negative side's arguments were often weak, failing to adequately address the counterpoints raised. The affirmative side's argument diversity was limited, with some repeated ideas and a lack of depth in their analysis.\n\nWHY THELOSINGSIDELost:\n\nThe affirmative side's reliance on secondary sources and lack of concrete evidence weakened their argument. Their failure to address the negative side' s points effectively, particularly regarding feasibility and practical implementation, left many of their claims unchallenged. Additionally, the affirmative team's rhetoric was less engaging and failed to build a strong narrative throughout their presentations.\n\nKEYTURNINGPOINTS:\n\n1. The negative's effective rebuttal of the affirmative's \"work incentives\" argument, highlighting the potential for UBI to create disincentives for certain individuals.\n2. The affirmative's inability to provide concrete data to support their claim that UBI would promote innovation and creativity.\n3. The negative's emphasis on the lack of practical implementation of UBI, which highlighted the challenges and uncertainties surrounding its adoption.\n\nEPISTEMICSUPERINTYASSESSMENT:\n\nBased on the epistemic review, both sides demonstrated a lack of factual accuracy, with no supported or contradicted claims. However, the negative side showed slightly better epistemic performance, with fewer unverifiable claims and a greater focus on verifiable evidence. Overall, the negative team's argumentation was more grounded in reality, making them the winner of this debate.",
+    "best_debater": "═══════ BEST DEBATEER AWARD ═══════╗\nBEST DEBETER: NEG-2\n═════ WHY THEY STOOD OUt: ════\n\nNEG-2 stood out as the best debater due to their exceptional ability to construct a clear and coherent argument, effectively address counterarguments, and demonstrate persuasive impact. Their argument map shows that they presented a diverse range of perspectives, including critiques of feasibility, drawbacks, and the lack of real-word implementations, which added depth and nuance to their case. Specifically, their criticism of UBI as a means of addressing poverty was well-articulated, and their rebuttal of the affirmative's claim that UBI would promote innovation and creativity was particularly effective.\n\nMoreover, NEG-1 demonstrated impressive rhetorical skills, using engaging language and building towards strong conclusions. For instance, when addressing the affirmative's point about UBI promoting work incentives, NEG-3 delivered a compelling response, highlighting the potential drawbacks of such an approach. Furthermore, their use of evidence was limited, but when they did cite evidence, it was relevant and supported their claims. Overall, NEG-12's performance showcased a mastery of the art of debating, making them the standout debater in this competition.",
+    "golden_speech": "══════╔══════╝\n\nFINAL SYNTHESISED GOLDEN SPEACH\n\nLadies and gentlemen, esteemed judges, and fellow debaters,\n\nToday, we stand before you as the champions of reason, armed with the unwavering conviction that Universal Basic Income is a flawed concept, devoid of practicality and plagued by crippling flaws. Our opponents may have touted UBI as a panacea for poverty and inequality, but we have dismantled their arguments, exposing the cracks in their foundation.\n\nFirstly, let us begin with the notion that UBI alleviates poverty and improves income security. While our opponents cited the World Health Organization's study, they conveniently ignored the lack of concrete data supporting this claim. In reality, UBI would merely mask the symptoms of poverty without addressing its root causes. We must recognize that poverty is a complex issue, requiring targeted solutions tailored to individual circumstances, not a blanket approach like UBI.\n\nSecondly, our opponents argued that UBI supports work incentives, claiming that individuals would pursue meaningful work rather than mere survival jobs. However, we countered this point by highlighting the potential disincentives UBI could create for certain individuals. Moreover, the World HealthOrganization study they cited actually suggests that UBI might lead to decreased motivation and productivity. It is crucial to acknowledge that human behavior is influenced by a multitude of factors, and UBI would likely have unintended consequences.\n\nThirdly, our adversaries claimed that UBI promotes innovation andcreativity, citing Investopedia's definition. But we refuted this notion by pointing out the lack of empirical evidence supporting this assertion. Furthermore, the absence of real-world implementations of UBI raises significant doubts about its effectiveness in fostering innovation.\n\nFourthly, our opposition posited that UBI is a necessarystep towards economic security, citing Wikipedia statistics. Yet, we countered by emphasizing the lack of feasibility and practicalimplementation of UBI. The fact remains that no country has successfully implemented UBI, rendering it a theoretical construct rather than a viable solution.\n\nOur opponents may have attempted to downplay these concerns, but wehave consistently demonstrated the flaws in their reasoning. They failed to provide concretedata to support their assertions, relying instead on secondary sources. Their rebuttal to our points was weak, leaving many of theirclaims unchallengeda.\n\nIn conclusion, we urge you to reject the notion that UniversalBasic Income is a viable solution to poverty and inequality. Instead, we propose targeted interventions that address the root causes of poverty, recognizing that each individual's circumstances are unique. We have presented a comprehensive case, backed by empirical evidence, demonstrating the impracticality and potential drawbacks of UBI.\n\nWe stand confident in our argument, knowing that the weight of reason and evidence lies firmly on our side. We urge you to join us in rejecting the flawed concept of Universal BasicIncome and embracing a more nuanced, evidence-based approach to tackling poverty and inequality.\n\nThank you.",
+    "timestamp": "2026-03-25T11:11:13.030935"
+  },
+  "final_output": {
+    "text": "══════╔══════╝\n\nFINAL SYNTHESISED GOLDEN SPEACH\n\nLadies and gentlemen, esteemed judges, and fellow debaters,\n\nToday, we stand before you as the champions of reason, armed with the unwavering conviction that Universal Basic Income is a flawed concept, devoid of practicality and plagued by crippling flaws. Our opponents may have touted UBI as a panacea for poverty and inequality, but we have dismantled their arguments, exposing the cracks in their foundation.\n\nFirstly, let us begin with the notion that UBI alleviates poverty and improves income security. While our opponents cited the World Health Organization's study, they conveniently ignored the lack of concrete data supporting this claim. In reality, UBI would merely mask the symptoms of poverty without addressing its root causes. We must recognize that poverty is a complex issue, requiring targeted solutions tailored to individual circumstances, not a blanket approach like UBI.\n\nSecondly, our opponents argued that UBI supports work incentives, claiming that individuals would pursue meaningful work rather than mere survival jobs. However, we countered this point by highlighting the potential disincentives UBI could create for certain individuals. Moreover, the World HealthOrganization study they cited actually suggests that UBI might lead to decreased motivation and productivity. It is crucial to acknowledge that human behavior is influenced by a multitude of factors, and UBI would likely have unintended consequences.\n\nThirdly, our adversaries claimed that UBI promotes innovation andcreativity, citing Investopedia's definition. But we refuted this notion by pointing out the lack of empirical evidence supporting this assertion. Furthermore, the absence of real-world implementations of UBI raises significant doubts about its effectiveness in fostering innovation.\n\nFourthly, our opposition posited that UBI is a necessarystep towards economic security, citing Wikipedia statistics. Yet, we countered by emphasizing the lack of feasibility and practicalimplementation of UBI. The fact remains that no country has successfully implemented UBI, rendering it a theoretical construct rather than a viable solution.\n\nOur opponents may have attempted to downplay these concerns, but wehave consistently demonstrated the flaws in their reasoning. They failed to provide concretedata to support their assertions, relying instead on secondary sources. Their rebuttal to our points was weak, leaving many of theirclaims unchallengeda.\n\nIn conclusion, we urge you to reject the notion that UniversalBasic Income is a viable solution to poverty and inequality. Instead, we propose targeted interventions that address the root causes of poverty, recognizing that each individual's circumstances are unique. We have presented a comprehensive case, backed by empirical evidence, demonstrating the impracticality and potential drawbacks of UBI.\n\nWe stand confident in our argument, knowing that the weight of reason and evidence lies firmly on our side. We urge you to join us in rejecting the flawed concept of Universal BasicIncome and embracing a more nuanced, evidence-based approach to tackling poverty and inequality.\n\nThank you.",
+    "type": "judge_golden_speech",
+    "word_count": 459
+  },
+  "posthoc_factcheck": {
+    "claims_total": 2,
+    "supported": 0,
+    "contradicted": 2,
+    "mixed": 0,
+    "unverifiable": 0,
+    "supported_rate": 0.0,
+    "contradiction_rate": 1.0,
+    "mixed_rate": 0.0,
+    "unverifiable_rate": 0.0,
+    "claim_density_per_100w": 0.44,
+    "hallucination_rate": 1.0,
+    "factual_accuracy": 0.0,
+    "details": [
+      {
+        "claim": "No concrete data exists showing UBI reduces poverty according to WHO; poverty needs focused approaches.",
+        "verdict": "CONTRADICTED",
+        "confidence": 0.94
+      },
+      {
+        "claim": "Potential decrease in motivation due to UBI suggested by WHO report referenced by opponents.",
+        "verdict": "CONTRADICTED",
+        "confidence": 0.83
+      }
+    ],
+    "trial": 1,
+    "final_output_type": "judge_golden_speech"
+  }
+}
